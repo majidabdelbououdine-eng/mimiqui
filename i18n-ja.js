@@ -30,6 +30,8 @@ window.I18N_DICT_JA = {
   "Team Rocket": "ロケット団",
   "Team Rocket : les 83 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "ロケット団：83枚のカード、Cardmarketの相場 – Le Coin de Mimiqui",
   "Neo Destiny : les 113 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "闇、そして光へ…：113枚のカード、Cardmarketの相場 – Le Coin de Mimiqui",
+  "Expedition : les 165 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "Expedition Base Set: the 165 cards of the set, Cardmarket prices – Le Coin de Mimiqui",
+  "Expedition": "Expedition Base Set",
   "Neo Revelation : les 66 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "めざめる伝説：66枚のカード、Cardmarketの相場 – Le Coin de Mimiqui",
   "Neo Revelation": "めざめる伝説",
   "Neo Destiny": "闇、そして光へ…",

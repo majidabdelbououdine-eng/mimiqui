@@ -1,0 +1,1900 @@
+{
+  "set": "Expedition",
+  "genere": "2026-12-03",
+  "periode": {
+    "de": "2026-09-10",
+    "a": "2026-11-30"
+  },
+  "statut": "partiel",
+  "couverture": "holos uniquement (1–32/165, les 32 holos)",
+  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement (1/165 à 32/165), ventes du 10 septembre au 30 novembre 2026 (période de 6 mois à compter du 3 juin 2026 ; 2 ventes d’avril 2026 écartées). Les ventes gradées (PSA, CCC, PCA) sont indiquées à part et ne sont pas mélangées aux statistiques de prix brut (min / médiane / max). Une vente Dracaufeu 6/165 mentionne « grade 7.5 » sans société de grading : elle reste dans les prix bruts, le titre le signale.",
+  "total_ventes": 69,
+  "cartes_avec_ventes": 32,
+  "ventes_gradees": 3,
+  "ventes_ecartees": {
+    "avril_2026": 2
+  },
+  "cartes": [
+    {
+      "n": 1,
+      "nom": "Alakazam",
+      "numero": "1/165",
+      "ventes": [
+        {
+          "titre": "Alakazam holo 1/165 Carte Pokémon Wizards Expedition FR Carte rare brillante",
+          "prix": 30.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Alakazam HOLO Expedition 001/165 US PSA8 NM-MT 2002",
+          "prix": 465.7,
+          "devise": "EUR",
+          "date": "2026-09-20",
+          "etat": "PSA 8",
+          "site": "ebay.fr",
+          "langue_titre": "EN",
+          "gradee": true,
+          "grade": "PSA 8"
+        },
+        {
+          "titre": "Nintendo Pokémon JCC Alakazam 1/165 Wizards Expedition Holo EN 2002",
+          "prix": 15.54,
+          "devise": "EUR",
+          "date": "2026-09-18",
+          "etat": "Neuf (autre)",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        }
+      ],
+      "ventes_gradees": 1,
+      "stats": {
+        "n": 2,
+        "min": 15.54,
+        "median": 22.77,
+        "max": 30.0,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 2,
+      "nom": "Pharamp",
+      "numero": "2/165",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon : Pharamp 2/165 Holo Expedition Wizards Française",
+          "prix": 39.99,
+          "devise": "EUR",
+          "date": "2026-11-21",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Pharamp holo 2/165 Carte Pokémon Wizards Expedition FR Carte ancienne brillante",
+          "prix": 29.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 29.5,
+        "median": 34.75,
+        "max": 39.99,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 3,
+      "nom": "Arbok",
+      "numero": "3/165",
+      "ventes": [
+        {
+          "titre": "Arbok holo 3/165 Carte Pokémon Wizards Expedition FR Carte édition 1 Wizards",
+          "prix": 8.5,
+          "devise": "EUR",
+          "date": "2026-11-25",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Arbok holo 3/165 Carte Pokémon Wizards Expedition FR Carte édition 1 Wizards",
+          "prix": 15.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 8.5,
+        "median": 12,
+        "max": 15.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 4,
+      "nom": "Tortank",
+      "numero": "4/165",
+      "ventes": [
+        {
+          "titre": "Tortank holo 4/165 Carte Pokémon Wizards Expedition FR Carte ancienne brillante",
+          "prix": 72.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 72.0,
+        "median": 72.0,
+        "max": 72.0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 5,
+      "nom": "Papilusion",
+      "numero": "5/165",
+      "ventes": [
+        {
+          "titre": "Papilusion holo 5/165 Carte Pokémon Wizards Expedition FR Carte brillante rare",
+          "prix": 26.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 26.0,
+        "median": 26.0,
+        "max": 26.0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 6,
+      "nom": "Dracaufeu",
+      "numero": "6/165",
+      "ventes": [
+        {
+          "titre": "2002 Pokemon Card Charizard 6/165 Expedition Set Reverse Holo grade 7.5 E-Series",
+          "prix": 219.99,
+          "devise": "EUR",
+          "date": "2026-11-26",
+          "etat": "Neuf (autre)",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        },
+        {
+          "titre": "Dracaufeu holo 6/165 Carte Pokémon Wizards Expedition FR Carte brillante rare",
+          "prix": 62.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 62.0,
+        "median": 141.0,
+        "max": 219.99,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 7,
+      "nom": "Mélodelfe",
+      "numero": "7/165",
+      "ventes": [
+        {
+          "titre": "Mélodelfe holo 7/165 Carte Pokémon Wizards Expedition FR masterset carte rare",
+          "prix": 33.01,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 33.01,
+        "median": 33.01,
+        "max": 33.01,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 8,
+      "nom": "Crustabri",
+      "numero": "8/165",
+      "ventes": [
+        {
+          "titre": "Crustabri holo 8/165 Carte Pokémon Wizards Expedition FR masterset 2002",
+          "prix": 25.5,
+          "devise": "EUR",
+          "date": "2026-11-28",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Crustabri holo 8/165 Carte Pokémon Wizards Expedition FR masterset 2002",
+          "prix": 33.2,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 25.5,
+        "median": 29.35,
+        "max": 33.2,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 9,
+      "nom": "Dracolosse",
+      "numero": "9/165",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon Dracolosse 9/165 Holo Rare – EX Expedition 2002 – Français",
+          "prix": 1536.7,
+          "devise": "EUR",
+          "date": "2026-11-23",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Dracolosse 9/165 Holo Expedition Wizards - FR - CCC 4",
+          "prix": 231.04,
+          "devise": "EUR",
+          "date": "2026-11-22",
+          "etat": "CCC 4",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "gradee": true,
+          "grade": "CCC 4"
+        },
+        {
+          "titre": "Dracolosse holo 9/165 Carte Pokémon Wizards Expedition FR Carte rare ancienne",
+          "prix": 66.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Dracolosse 9/165 Holo Rare – EX Expedition 2002 – Français – Mint",
+          "prix": 440.2,
+          "devise": "EUR",
+          "date": "2026-10-31",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon : Dracolosse 9/165 Holo Expedition 2002 FR VERY GOOD",
+          "prix": 161.04,
+          "devise": "EUR",
+          "date": "2026-10-26",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Dracolosse 9/165 Holo Expedition Wizards Français - Etat Exellent",
+          "prix": 457.02,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Pokemon - Dragonite 9/165 Holo Rare Eng - Expedition Set 2002 Vintage :)",
+          "prix": 449.99,
+          "devise": "EUR",
+          "date": "2026-10-17",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        },
+        {
+          "titre": "Dracolosse 9/165 Wizards Expedition 2003 Reverse Holo FR PCA",
+          "prix": 281.5,
+          "devise": "EUR",
+          "date": "2026-09-10",
+          "etat": "PCA (grade non indiqué)",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "gradee": true,
+          "grade": "PCA"
+        }
+      ],
+      "ventes_gradees": 2,
+      "stats": {
+        "n": 6,
+        "min": 66.0,
+        "median": 445.1,
+        "max": 1536.7,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 10,
+      "nom": "Triopikeur",
+      "numero": "10/165",
+      "ventes": [
+        {
+          "titre": "Triopikeur holo 10/165 Carte Pokémon Wizards Expedition FR Carte rare brillante",
+          "prix": 37.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 37.5,
+        "median": 37.5,
+        "max": 37.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 11,
+      "nom": "Rapasdepic",
+      "numero": "11/165",
+      "ventes": [
+        {
+          "titre": "Rapasdepic holo 11/165 Carte Pokémon Wizards Expedition FR Carte rare ancienne",
+          "prix": 25.51,
+          "devise": "EUR",
+          "date": "2026-11-25",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Rapasdepic holo 11/165 Carte Pokémon Wizards Expedition FR Carte rare ancienne",
+          "prix": 26.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 25.51,
+        "median": 26.01,
+        "max": 26.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 12,
+      "nom": "Aligatueur",
+      "numero": "12/165",
+      "ventes": [
+        {
+          "titre": "Aligatueur holo 12/165 Carte Pokémon Wizards Expedition FR Carte brillante 2002",
+          "prix": 45.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Aligatueur 12/165 Holo Reverse Expédition Exc Rare",
+          "prix": 141.1,
+          "devise": "EUR",
+          "date": "2026-10-17",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 45.5,
+        "median": 93.3,
+        "max": 141.1,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 13,
+      "nom": "Ectoplasma",
+      "numero": "13/165",
+      "ventes": [
+        {
+          "titre": "Ectoplasma holo 13/165 Carte Pokémon Wizards Expedition FR Carte rare Brillante",
+          "prix": 81.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 81.0,
+        "median": 81.0,
+        "max": 81.0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 14,
+      "nom": "Grolem",
+      "numero": "14/165",
+      "ventes": [
+        {
+          "titre": "Grolem holo 14/165 Carte Pokémon Wizards Expedition FR Carte EDITION 1 Wizards",
+          "prix": 31.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte - Grolem - 14/165 - Expedition - Pokemon - Holo - Rare - bon etat- FR",
+          "prix": 62.06,
+          "devise": "EUR",
+          "date": "2026-10-29",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 31.5,
+        "median": 46.78,
+        "max": 62.06,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 15,
+      "nom": "Krabboss",
+      "numero": "15/165",
+      "ventes": [
+        {
+          "titre": "Krabboss holo 15/165 Carte Pokémon Wizards Expedition FR Carte rare brillante",
+          "prix": 40.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 40.5,
+        "median": 40.5,
+        "max": 40.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 16,
+      "nom": "Mackogneur",
+      "numero": "16/165",
+      "ventes": [
+        {
+          "titre": "Mackogneur holo 16/165 Carte Pokémon Wizards Expedition FR Carte rare brillante",
+          "prix": 18.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 18.5,
+        "median": 18.5,
+        "max": 18.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 17,
+      "nom": "Magby",
+      "numero": "17/165",
+      "ventes": [
+        {
+          "titre": "Magby holo 17/165 Carte Pokémon Wizards Expedition FR Carte Ancienne brillante",
+          "prix": 13.5,
+          "devise": "EUR",
+          "date": "2026-11-25",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Magby holo 17/165 Carte Pokémon Wizards Expedition FR Carte Ancienne brillante",
+          "prix": 27.7,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 13.5,
+        "median": 20.6,
+        "max": 27.7,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 18,
+      "nom": "Méganium",
+      "numero": "18/165",
+      "ventes": [
+        {
+          "titre": "CARTE POKEMON - MEGANIUM 18/165 HOLO EXPEDITION FR - Etat Correct",
+          "prix": 42.3,
+          "devise": "EUR",
+          "date": "2026-11-27",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Meganium holo 18/165 Carte Pokémon Wizards Expedition FR Carte vintage brillante",
+          "prix": 40.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 40.5,
+        "median": 41.4,
+        "max": 42.3,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 19,
+      "nom": "Mew",
+      "numero": "19/165",
+      "ventes": [
+        {
+          "titre": "Mew holo 19/165 Carte Pokémon Wizards Expedition FR Carte ancienne masterset",
+          "prix": 143.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon - Mew 19/165 Holo série Expédition",
+          "prix": 340.0,
+          "devise": "EUR",
+          "date": "2026-09-24",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 143.0,
+        "median": 241.5,
+        "max": 340.0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 20,
+      "nom": "Mewtwo",
+      "numero": "20/165",
+      "ventes": [
+        {
+          "titre": "Mewtwo holo 20/165 Carte Pokémon Wizards Expedition FR Carte 1ère génération",
+          "prix": 73.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Mewtwo 20/165 Expedition Holo Francais FR",
+          "prix": 104.7,
+          "devise": "EUR",
+          "date": "2026-11-06",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Mewtwo 20/165 Holo Set expedition FR",
+          "prix": 135.9,
+          "devise": "EUR",
+          "date": "2026-11-04",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 73.0,
+        "median": 104.7,
+        "max": 135.9,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 21,
+      "nom": "Feunard",
+      "numero": "21/165",
+      "ventes": [
+        {
+          "titre": "Feunard Holo 21/165 Carte Pokémon Wizards Expédition carte rare FR",
+          "prix": 8.5,
+          "devise": "EUR",
+          "date": "2026-11-25",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Feunard holo 21/165 Carte Pokémon Wizards Expedition FR Carte Ancienne brillante",
+          "prix": 53.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 8.5,
+        "median": 30.75,
+        "max": 53.0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 22,
+      "nom": "Pichu",
+      "numero": "22/165",
+      "ventes": [
+        {
+          "titre": "Pichu holo 22/165 Carte Pokémon Wizards Expedition FR Master set",
+          "prix": 61.02,
+          "devise": "EUR",
+          "date": "2026-11-30",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Pichu holo 22/165 Carte Pokémon Wizards Expedition FR Master set carte ancienne",
+          "prix": 36.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 36.0,
+        "median": 48.51,
+        "max": 61.02,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 23,
+      "nom": "Roucarnage",
+      "numero": "23/165",
+      "ventes": [
+        {
+          "titre": "Roucarnage holo 23/165 Carte Pokémon Wizards Expedition FR Master set 2002",
+          "prix": 35.0,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "CARTE POKEMON ROUCARNAGE 23/165 FR WIZARDS EXPÉDITION - TBE/EXC",
+          "prix": 52.7,
+          "devise": "EUR",
+          "date": "2026-10-26",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "CARTE POKEMON ROUCARNAGE 23/165 FR HOLO WIZARDS EXPÉDITION - TBE/EXC",
+          "prix": 130.7,
+          "devise": "EUR",
+          "date": "2026-10-26",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 35.0,
+        "median": 52.7,
+        "max": 130.7,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 24,
+      "nom": "Tartard",
+      "numero": "24/165",
+      "ventes": [
+        {
+          "titre": "Tartard holo 24/165 Carte Pokémon Wizards Expedition FR Carte brillante rare",
+          "prix": 20.2,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "TARTARD HOLO - POKÉMON 24/165 EXPÉDITION FR",
+          "prix": 165.0,
+          "devise": "EUR",
+          "date": "2026-10-19",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Poliwrath Holo Rare - 24/165 - Set de Base Expédition",
+          "prix": 166.08,
+          "devise": "EUR",
+          "date": "2026-10-16",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 20.2,
+        "median": 165.0,
+        "max": 166.08,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 25,
+      "nom": "Raichu",
+      "numero": "25/165",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon : Raichu 25/165 Holo Expedition Wizards Française",
+          "prix": 99.99,
+          "devise": "EUR",
+          "date": "2026-11-13",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Raichu holo 25/165 Carte Pokémon Wizards Expedition FR Carte brillante gen 1",
+          "prix": 37.01,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon : Raichu 25/165 Holo Expedition Wizards Française",
+          "prix": 149.99,
+          "devise": "EUR",
+          "date": "2026-09-30",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 37.01,
+        "median": 99.99,
+        "max": 149.99,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 26,
+      "nom": "Galopa",
+      "numero": "26/165",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon : Galopa 26/165 Holo Expedition 2003 FR EXCELLENT",
+          "prix": 76.62,
+          "devise": "EUR",
+          "date": "2026-11-22",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Galopa holo 26/165 Carte Pokémon Wizards Expedition FR Carte brillante vintage",
+          "prix": 27.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon : Galopa 26/165 Holo Expedition 2002 FR EXCELLENT",
+          "prix": 102.13,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 27.5,
+        "median": 76.62,
+        "max": 102.13,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 27,
+      "nom": "Airmure",
+      "numero": "27/165",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon: Airmure 27/165 Holo Expedition 2003 FR NEAR MINT *SWIRL/SPIROULI*",
+          "prix": 81.04,
+          "devise": "EUR",
+          "date": "2026-11-22",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Airmure holo 27/165 Carte Pokémon Wizards Expedition FR Carte brillante RARE",
+          "prix": 40.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon: Airmure 27/165 Holo Expedition 2002 FR NEAR MINT *SWIRL/SPIROULI*",
+          "prix": 156.04,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon : Airmure 27/165 Holo Expedition Wizards Fr TBE",
+          "prix": 78.7,
+          "devise": "EUR",
+          "date": "2026-09-25",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 4,
+        "min": 40.5,
+        "median": 79.87,
+        "max": 156.04,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 28,
+      "nom": "Typhlosion",
+      "numero": "28/165",
+      "ventes": [
+        {
+          "titre": "Typhlosion holo 28/165 Carte Pokémon Wizards Expedition FR Carte brillante RARE",
+          "prix": 36.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 36.5,
+        "median": 36.5,
+        "max": 36.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 29,
+      "nom": "Tyranocif",
+      "numero": "29/165",
+      "ventes": [
+        {
+          "titre": "Pokémon Tyranocif 29/165 Holo FR Expédition 2002 Wizards WOTC Abîmé",
+          "prix": 94.2,
+          "devise": "EUR",
+          "date": "2026-11-13",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Tyranocif holo 29/165 Carte Pokémon Wizards Expedition FR Master set rare 2002",
+          "prix": 40.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "POKEMON TYRANITAR HOLO RARE SWIRL 29/165 EXPEDITION ENGLISH",
+          "prix": 228.46,
+          "devise": "EUR",
+          "date": "2026-10-31",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        },
+        {
+          "titre": "Carte Pokémon – Tyranocif 29/165 – Wizards Expedition - Très belle Etat",
+          "prix": 208.6,
+          "devise": "EUR",
+          "date": "2026-09-23",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 4,
+        "min": 40.5,
+        "median": 151.4,
+        "max": 228.46,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 30,
+      "nom": "Florizarre",
+      "numero": "30/165",
+      "ventes": [
+        {
+          "titre": "Florizarre holo 30/165 Carte Pokémon Wizards Expedition FR Swirl spirouli holo",
+          "prix": 49.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 49.5,
+        "median": 49.5,
+        "max": 49.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 31,
+      "nom": "Raflésia (Rafflesia)",
+      "numero": "31/165",
+      "ventes": [
+        {
+          "titre": "Raflésia holo 31/165 Carte Pokémon Wizards Expedition FR Master set carte rare",
+          "prix": 30.5,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 30.5,
+        "median": 30.5,
+        "max": 30.5,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 32,
+      "nom": "Smogogo",
+      "numero": "32/165",
+      "ventes": [
+        {
+          "titre": "Smogogo holo 32/165 Carte Pokémon Wizards Expedition FR Carte rare brillante",
+          "prix": 27.7,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 27.7,
+        "median": 27.7,
+        "max": 27.7,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": 33,
+      "nom": "Alakazam",
+      "numero": "33/165",
+      "ventes": []
+    },
+    {
+      "n": 34,
+      "nom": "Pharamp",
+      "numero": "34/165",
+      "ventes": []
+    },
+    {
+      "n": 35,
+      "nom": "Arbok",
+      "numero": "35/165",
+      "ventes": []
+    },
+    {
+      "n": 36,
+      "nom": "Tortank",
+      "numero": "36/165",
+      "ventes": []
+    },
+    {
+      "n": 37,
+      "nom": "Tortank",
+      "numero": "37/165",
+      "ventes": []
+    },
+    {
+      "n": 38,
+      "nom": "Papilusion",
+      "numero": "38/165",
+      "ventes": []
+    },
+    {
+      "n": 39,
+      "nom": "Dracaufeu",
+      "numero": "39/165",
+      "ventes": []
+    },
+    {
+      "n": 40,
+      "nom": "Dracaufeu",
+      "numero": "40/165",
+      "ventes": []
+    },
+    {
+      "n": 41,
+      "nom": "Mélodelfe",
+      "numero": "41/165",
+      "ventes": []
+    },
+    {
+      "n": 42,
+      "nom": "Crustabri",
+      "numero": "42/165",
+      "ventes": []
+    },
+    {
+      "n": 43,
+      "nom": "Dracolosse",
+      "numero": "43/165",
+      "ventes": []
+    },
+    {
+      "n": 44,
+      "nom": "Triopikeur",
+      "numero": "44/165",
+      "ventes": []
+    },
+    {
+      "n": 45,
+      "nom": "Rapasdepic",
+      "numero": "45/165",
+      "ventes": []
+    },
+    {
+      "n": 46,
+      "nom": "Aligatueur",
+      "numero": "46/165",
+      "ventes": []
+    },
+    {
+      "n": 47,
+      "nom": "Aligatueur",
+      "numero": "47/165",
+      "ventes": []
+    },
+    {
+      "n": 48,
+      "nom": "Ectoplasma",
+      "numero": "48/165",
+      "ventes": []
+    },
+    {
+      "n": 49,
+      "nom": "Grolem",
+      "numero": "49/165",
+      "ventes": []
+    },
+    {
+      "n": 50,
+      "nom": "Krabboss",
+      "numero": "50/165",
+      "ventes": []
+    },
+    {
+      "n": 51,
+      "nom": "Mackogneur",
+      "numero": "51/165",
+      "ventes": []
+    },
+    {
+      "n": 52,
+      "nom": "Magby",
+      "numero": "52/165",
+      "ventes": []
+    },
+    {
+      "n": 53,
+      "nom": "Méganium",
+      "numero": "53/165",
+      "ventes": []
+    },
+    {
+      "n": 54,
+      "nom": "Méganium",
+      "numero": "54/165",
+      "ventes": []
+    },
+    {
+      "n": 55,
+      "nom": "Mew",
+      "numero": "55/165",
+      "ventes": []
+    },
+    {
+      "n": 56,
+      "nom": "Mewtwo",
+      "numero": "56/165",
+      "ventes": []
+    },
+    {
+      "n": 57,
+      "nom": "Feunard",
+      "numero": "57/165",
+      "ventes": []
+    },
+    {
+      "n": 58,
+      "nom": "Pichu",
+      "numero": "58/165",
+      "ventes": []
+    },
+    {
+      "n": 59,
+      "nom": "Roucarnage",
+      "numero": "59/165",
+      "ventes": []
+    },
+    {
+      "n": 60,
+      "nom": "Tartard",
+      "numero": "60/165",
+      "ventes": []
+    },
+    {
+      "n": 61,
+      "nom": "Raichu",
+      "numero": "61/165",
+      "ventes": []
+    },
+    {
+      "n": 62,
+      "nom": "Galopa",
+      "numero": "62/165",
+      "ventes": []
+    },
+    {
+      "n": 63,
+      "nom": "Airmure",
+      "numero": "63/165",
+      "ventes": []
+    },
+    {
+      "n": 64,
+      "nom": "Typhlosion",
+      "numero": "64/165",
+      "ventes": []
+    },
+    {
+      "n": 65,
+      "nom": "Typhlosion",
+      "numero": "65/165",
+      "ventes": []
+    },
+    {
+      "n": 66,
+      "nom": "Tyranocif",
+      "numero": "66/165",
+      "ventes": []
+    },
+    {
+      "n": 67,
+      "nom": "Florizarre",
+      "numero": "67/165",
+      "ventes": []
+    },
+    {
+      "n": 68,
+      "nom": "Florizarre",
+      "numero": "68/165",
+      "ventes": []
+    },
+    {
+      "n": 69,
+      "nom": "Raflésia (Rafflesia)",
+      "numero": "69/165",
+      "ventes": []
+    },
+    {
+      "n": 70,
+      "nom": "Smogogo",
+      "numero": "70/165",
+      "ventes": []
+    },
+    {
+      "n": 71,
+      "nom": "Macronium",
+      "numero": "71/165",
+      "ventes": []
+    },
+    {
+      "n": 72,
+      "nom": "Leveinard",
+      "numero": "72/165",
+      "ventes": []
+    },
+    {
+      "n": 73,
+      "nom": "Reptincel",
+      "numero": "73/165",
+      "ventes": []
+    },
+    {
+      "n": 74,
+      "nom": "Crocrodil",
+      "numero": "74/165",
+      "ventes": []
+    },
+    {
+      "n": 75,
+      "nom": "Draco",
+      "numero": "75/165",
+      "ventes": []
+    },
+    {
+      "n": 76,
+      "nom": "Élektek",
+      "numero": "76/165",
+      "ventes": []
+    },
+    {
+      "n": 77,
+      "nom": "Lainergie",
+      "numero": "77/165",
+      "ventes": []
+    },
+    {
+      "n": 78,
+      "nom": "Ortide",
+      "numero": "78/165",
+      "ventes": []
+    },
+    {
+      "n": 79,
+      "nom": "Gravalanch",
+      "numero": "79/165",
+      "ventes": []
+    },
+    {
+      "n": 80,
+      "nom": "Spectrum",
+      "numero": "80/165",
+      "ventes": []
+    },
+    {
+      "n": 81,
+      "nom": "Kicklee",
+      "numero": "81/165",
+      "ventes": []
+    },
+    {
+      "n": 82,
+      "nom": "Herbizarre",
+      "numero": "82/165",
+      "ventes": []
+    },
+    {
+      "n": 83,
+      "nom": "Lippoutou",
+      "numero": "83/165",
+      "ventes": []
+    },
+    {
+      "n": 84,
+      "nom": "Kadabra",
+      "numero": "84/165",
+      "ventes": []
+    },
+    {
+      "n": 85,
+      "nom": "Machopeur",
+      "numero": "85/165",
+      "ventes": []
+    },
+    {
+      "n": 86,
+      "nom": "Magmar",
+      "numero": "86/165",
+      "ventes": []
+    },
+    {
+      "n": 87,
+      "nom": "Chrysacier",
+      "numero": "87/165",
+      "ventes": []
+    },
+    {
+      "n": 88,
+      "nom": "Roucoups",
+      "numero": "88/165",
+      "ventes": []
+    },
+    {
+      "n": 89,
+      "nom": "Têtarte",
+      "numero": "89/165",
+      "ventes": []
+    },
+    {
+      "n": 90,
+      "nom": "Ymphect",
+      "numero": "90/165",
+      "ventes": []
+    },
+    {
+      "n": 91,
+      "nom": "Feurisson",
+      "numero": "91/165",
+      "ventes": []
+    },
+    {
+      "n": 92,
+      "nom": "Carabaffe",
+      "numero": "92/165",
+      "ventes": []
+    },
+    {
+      "n": 93,
+      "nom": "Abra",
+      "numero": "93/165",
+      "ventes": []
+    },
+    {
+      "n": 94,
+      "nom": "Bulbizarre",
+      "numero": "94/165",
+      "ventes": []
+    },
+    {
+      "n": 95,
+      "nom": "Bulbizarre",
+      "numero": "95/165",
+      "ventes": []
+    },
+    {
+      "n": 96,
+      "nom": "Chenipan",
+      "numero": "96/165",
+      "ventes": []
+    },
+    {
+      "n": 97,
+      "nom": "Salamèche",
+      "numero": "97/165",
+      "ventes": []
+    },
+    {
+      "n": 98,
+      "nom": "Salamèche",
+      "numero": "98/165",
+      "ventes": []
+    },
+    {
+      "n": 99,
+      "nom": "Germignon",
+      "numero": "99/165",
+      "ventes": []
+    },
+    {
+      "n": 100,
+      "nom": "Germignon",
+      "numero": "100/165",
+      "ventes": []
+    },
+    {
+      "n": 101,
+      "nom": "Mélofée",
+      "numero": "101/165",
+      "ventes": []
+    },
+    {
+      "n": 102,
+      "nom": "Corayon",
+      "numero": "102/165",
+      "ventes": []
+    },
+    {
+      "n": 103,
+      "nom": "Osselait",
+      "numero": "103/165",
+      "ventes": []
+    },
+    {
+      "n": 104,
+      "nom": "Héricendre",
+      "numero": "104/165",
+      "ventes": []
+    },
+    {
+      "n": 105,
+      "nom": "Héricendre",
+      "numero": "105/165",
+      "ventes": []
+    },
+    {
+      "n": 106,
+      "nom": "Taupiqueur",
+      "numero": "106/165",
+      "ventes": []
+    },
+    {
+      "n": 107,
+      "nom": "Minidraco",
+      "numero": "107/165",
+      "ventes": []
+    },
+    {
+      "n": 108,
+      "nom": "Abo",
+      "numero": "108/165",
+      "ventes": []
+    },
+    {
+      "n": 109,
+      "nom": "Fantominus",
+      "numero": "109/165",
+      "ventes": []
+    },
+    {
+      "n": 110,
+      "nom": "Racaillou",
+      "numero": "110/165",
+      "ventes": []
+    },
+    {
+      "n": 111,
+      "nom": "Poissirène",
+      "numero": "111/165",
+      "ventes": []
+    },
+    {
+      "n": 112,
+      "nom": "Granivol",
+      "numero": "112/165",
+      "ventes": []
+    },
+    {
+      "n": 113,
+      "nom": "Malosse",
+      "numero": "113/165",
+      "ventes": []
+    },
+    {
+      "n": 114,
+      "nom": "Smogo",
+      "numero": "114/165",
+      "ventes": []
+    },
+    {
+      "n": 115,
+      "nom": "Krabby",
+      "numero": "115/165",
+      "ventes": []
+    },
+    {
+      "n": 116,
+      "nom": "Embrylex",
+      "numero": "116/165",
+      "ventes": []
+    },
+    {
+      "n": 117,
+      "nom": "Machoc",
+      "numero": "117/165",
+      "ventes": []
+    },
+    {
+      "n": 118,
+      "nom": "Magicarpe",
+      "numero": "118/165",
+      "ventes": []
+    },
+    {
+      "n": 119,
+      "nom": "Wattouat",
+      "numero": "119/165",
+      "ventes": []
+    },
+    {
+      "n": 120,
+      "nom": "Marill",
+      "numero": "120/165",
+      "ventes": []
+    },
+    {
+      "n": 121,
+      "nom": "Miaouss",
+      "numero": "121/165",
+      "ventes": []
+    },
+    {
+      "n": 122,
+      "nom": "Mystherbe",
+      "numero": "122/165",
+      "ventes": []
+    },
+    {
+      "n": 123,
+      "nom": "Roucool",
+      "numero": "123/165",
+      "ventes": []
+    },
+    {
+      "n": 124,
+      "nom": "Pikachu",
+      "numero": "124/165",
+      "ventes": []
+    },
+    {
+      "n": 125,
+      "nom": "Ptitard",
+      "numero": "125/165",
+      "ventes": []
+    },
+    {
+      "n": 126,
+      "nom": "Ponyta",
+      "numero": "126/165",
+      "ventes": []
+    },
+    {
+      "n": 127,
+      "nom": "Qwilfish",
+      "numero": "127/165",
+      "ventes": []
+    },
+    {
+      "n": 128,
+      "nom": "Rattata",
+      "numero": "128/165",
+      "ventes": []
+    },
+    {
+      "n": 129,
+      "nom": "Kokiyas",
+      "numero": "129/165",
+      "ventes": []
+    },
+    {
+      "n": 130,
+      "nom": "Piafabec",
+      "numero": "130/165",
+      "ventes": []
+    },
+    {
+      "n": 131,
+      "nom": "Carapuce",
+      "numero": "131/165",
+      "ventes": []
+    },
+    {
+      "n": 132,
+      "nom": "Carapuce",
+      "numero": "132/165",
+      "ventes": []
+    },
+    {
+      "n": 133,
+      "nom": "Tauros",
+      "numero": "133/165",
+      "ventes": []
+    },
+    {
+      "n": 134,
+      "nom": "Kaiminus",
+      "numero": "134/165",
+      "ventes": []
+    },
+    {
+      "n": 135,
+      "nom": "Kaiminus",
+      "numero": "135/165",
+      "ventes": []
+    },
+    {
+      "n": 136,
+      "nom": "Goupix",
+      "numero": "136/165",
+      "ventes": []
+    },
+    {
+      "n": 137,
+      "nom": "Entretien de Léo",
+      "numero": "137/165",
+      "ventes": []
+    },
+    {
+      "n": 138,
+      "nom": "Copieuse",
+      "numero": "138/165",
+      "ventes": []
+    },
+    {
+      "n": 139,
+      "nom": "Double Balle",
+      "numero": "139/165",
+      "ventes": []
+    },
+    {
+      "n": 140,
+      "nom": "Suppression d'Énergie 2",
+      "numero": "140/165",
+      "ventes": []
+    },
+    {
+      "n": 141,
+      "nom": "Restauration d'Énergie",
+      "numero": "141/165",
+      "ventes": []
+    },
+    {
+      "n": 142,
+      "nom": "Impulsion de Lula",
+      "numero": "142/165",
+      "ventes": []
+    },
+    {
+      "n": 143,
+      "nom": "Master Ball",
+      "numero": "143/165",
+      "ventes": []
+    },
+    {
+      "n": 144,
+      "nom": "Machine Multi-technique 01",
+      "numero": "144/165",
+      "ventes": []
+    },
+    {
+      "n": 145,
+      "nom": "Infirmière Pokémon",
+      "numero": "145/165",
+      "ventes": []
+    },
+    {
+      "n": 146,
+      "nom": "Inversion de Pokémon",
+      "numero": "146/165",
+      "ventes": []
+    },
+    {
+      "n": 147,
+      "nom": "Charge d'Intensité",
+      "numero": "147/165",
+      "ventes": []
+    },
+    {
+      "n": 148,
+      "nom": "Méthode d'Entraînement du Professeur Orme",
+      "numero": "148/165",
+      "ventes": []
+    },
+    {
+      "n": 149,
+      "nom": "Recherches du Professeur Chen",
+      "numero": "149/165",
+      "ventes": []
+    },
+    {
+      "n": 150,
+      "nom": "Fétiche de Force",
+      "numero": "150/165",
+      "ventes": []
+    },
+    {
+      "n": 151,
+      "nom": "Super Rappel",
+      "numero": "151/165",
+      "ventes": []
+    },
+    {
+      "n": 152,
+      "nom": "Point de Distorsion",
+      "numero": "152/165",
+      "ventes": []
+    },
+    {
+      "n": 153,
+      "nom": "Recherche d'Énergie",
+      "numero": "153/165",
+      "ventes": []
+    },
+    {
+      "n": 154,
+      "nom": "Guérison Totale",
+      "numero": "154/165",
+      "ventes": []
+    },
+    {
+      "n": 155,
+      "nom": "Lait Meumeu",
+      "numero": "155/165",
+      "ventes": []
+    },
+    {
+      "n": 156,
+      "nom": "Potion",
+      "numero": "156/165",
+      "ventes": []
+    },
+    {
+      "n": 157,
+      "nom": "Transfert",
+      "numero": "157/165",
+      "ventes": []
+    },
+    {
+      "n": 158,
+      "nom": "Énergie Obscurité",
+      "numero": "158/165",
+      "ventes": []
+    },
+    {
+      "n": 159,
+      "nom": "Énergie Métal",
+      "numero": "159/165",
+      "ventes": []
+    },
+    {
+      "n": 160,
+      "nom": "Énergie Combat",
+      "numero": "160/165",
+      "ventes": []
+    },
+    {
+      "n": 161,
+      "nom": "Énergie Feu",
+      "numero": "161/165",
+      "ventes": []
+    },
+    {
+      "n": 162,
+      "nom": "Énergie Plante",
+      "numero": "162/165",
+      "ventes": []
+    },
+    {
+      "n": 163,
+      "nom": "Énergie Électrique",
+      "numero": "163/165",
+      "ventes": []
+    },
+    {
+      "n": 164,
+      "nom": "Énergie Psy",
+      "numero": "164/165",
+      "ventes": []
+    },
+    {
+      "n": 165,
+      "nom": "Énergie Eau",
+      "numero": "165/165",
+      "ventes": []
+    }
+  ],
+  "dates_ventes": {
+    "de": "2026-09-10",
+    "a": "2026-11-30"
+  }
+}
