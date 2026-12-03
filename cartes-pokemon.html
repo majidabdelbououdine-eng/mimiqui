@@ -364,7 +364,7 @@ function placerEntetes(){
 }
 function maj(){const v=q.value.toLowerCase().trim(),gv=+gs.value,G=GEN[gv-1];let k=0;
  cs.forEach(c=>{const n=+c.dataset.n,t=TP[n-1]||[];
-  const ok=(!v||c.textContent.toLowerCase().includes(v))&&(!G||(n>=G[2]&&n<=G[3]))&&(!tsel.size||t.some(x=>tsel.has(x)))&&(!fav.checked||favs.includes(n));
+  const ok=(!v||c.textContent.toLowerCase().includes(v)||((c.dataset.nomEn||'').toLowerCase().includes(v)))&&(!G||(n>=G[2]&&n<=G[3]))&&(!tsel.size||t.some(x=>tsel.has(x)))&&(!fav.checked||favs.includes(n))&&(!window.mimiquiFiltreTcg||window.mimiquiFiltreTcg(n));
   c.style.display=ok?'':'none';if(ok)k++});
  cpt.textContent=k+' Pokémon affiché'+(k>1?'s':'');
  g.querySelectorAll('.gen-tete').forEach(h=>{
@@ -373,17 +373,18 @@ function maj(){const v=q.value.toLowerCase().trim(),gv=+gs.value,G=GEN[gv-1];let
  remplirLegende(gv);
 }
 function trier(){const m=tri.value,a=cs.slice();
- a.sort((x,y)=>m=='nom'?x.dataset.nom.localeCompare(y.dataset.nom,'fr'):m=='nb'?nb(+y.dataset.n)-nb(+x.dataset.n):m=='prix'?(CD[+y.dataset.n-1]||[0,0,0,0])[3]-(CD[+x.dataset.n-1]||[0,0,0,0])[3]:x.dataset.n-y.dataset.n);
+ a.sort((x,y)=>m=='nom'?x.dataset.nom.localeCompare(y.dataset.nom,'fr'):m=='nb'?nb(+y.dataset.n)-nb(+x.dataset.n):m=='prix'?(CD[+y.dataset.n-1]||[0,0,0,0])[3]-(CD[+x.dataset.n-1]||[0,0,0,0])[3]:m=='date-tcg'?(window.mimiquiDateTcg(+x.dataset.n)||'9999').localeCompare(window.mimiquiDateTcg(+y.dataset.n)||'9999'):m=='cote-tcg'?(window.mimiquiCoteTcg(+y.dataset.n)-window.mimiquiCoteTcg(+x.dataset.n)):m=='rang-tcg'?(window.mimiquiRangTcg(+x.dataset.n)-window.mimiquiRangTcg(+y.dataset.n)):m=='indice-tcg'?(window.mimiquiIndiceTcg(+y.dataset.n)-window.mimiquiIndiceTcg(+x.dataset.n)):m=='hausse-tcg'?(window.mimiquiHausseTcg(+y.dataset.n)-window.mimiquiHausseTcg(+x.dataset.n)):x.dataset.n-y.dataset.n);
  a.forEach(c=>g.appendChild(c));
  placerEntetes();
  maj();
 }
 q.oninput=maj;gs.onchange=maj;fav.onchange=maj;tri.onchange=trier;
 document.getElementById('hasard').onclick=()=>location.href='pokemon.html?n='+(1+Math.floor(Math.random()*1025));
+window.mimiquiMajPokedex=maj;window.mimiquiTrierPokedex=trier;
 placerEntetes();
 const m=CD[777]||[0,0,0,0];
 document.getElementById('mimi').innerHTML='<img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png" alt="Mimiqui"><div><p class="etiquette">La mascotte du site</p><h2>Mimiqui <small style="font-size:1rem;color:#5a5a5a">n° 0778 · Spectre / Fée</small></h2><p>'+(m[0]+m[1]+m[2])+' cartes recensées (FR '+m[0]+' · JA '+m[1]+' · EN '+m[2]+')'+(m[3]?' · la plus chère : '+eur(m[3]):'')+'</p><a class="b" href="pokemon.html?n=778">Voir toutes ses cartes</a></div>';
 maj();
 })();
 </script>
-<script src="apparition-pokemon.js?v=20261126"></script><script src="site-commun.js?v=20261203h" defer></script><p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affili&eacute;s</a> &middot; <a href="mentions-legales.html">Mentions l&eacute;gales</a></p><style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style></body></html>
+<script src="apparition-pokemon.js?v=20261126"></script><script src="verrou-ventes.js?v=20261127p"></script><script src="data-pokemon-premiere-carte.js?v=20261203i"></script><script src="data-series-cartes-meta.js?v=20261203i"></script><script src="data-mes-prix.js?v=20261203i"></script><script src="data-tendances.js?v=20261203i"></script><script src="premiere-carte-tcg.js?v=20261203i"></script><script src="site-commun.js?v=20261203i" defer></script><p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affili&eacute;s</a> &middot; <a href="mentions-legales.html">Mentions l&eacute;gales</a></p><style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style></body></html>
