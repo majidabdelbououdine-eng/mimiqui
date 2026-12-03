@@ -271,7 +271,8 @@
         rang: null,
         indice: null,
         avis: avisIndice(null),
-        vente_poids: null
+        vente_poids: null,
+        vente_max: null
       };
     }
 
@@ -310,12 +311,15 @@
     var classes = [];
     for (n = 1; n <= 1025; n++) {
       var rec = parN[n];
-      var somP = 0, somW = 0, best = null;
+      var somP = 0, somW = 0, best = null, bestPrix = null;
       rec.cartes_prix.forEach(function (l) {
         somP += l.contrib;
         somW += l.poids;
         if (!best || l.poids > best.poids || (l.poids === best.poids && l.prix > best.prix)) best = l;
+        var d = (l.vente && l.vente.date) || "";
+        if (!bestPrix || l.prix > bestPrix.prix || (l.prix === bestPrix.prix && String(d) > String((bestPrix.vente && bestPrix.vente.date) || ""))) bestPrix = l;
       });
+      rec.vente_max = bestPrix;
       if (somW > 0) {
         rec.cote = somP / somW;
         rec.vente_poids = best;
@@ -567,12 +571,20 @@
       "#accueil-programme-compte{font-size:.85rem;color:#5a5a5a;margin-left:auto}",
       ".tcg-apercu{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:90;background:#fff;border:1px solid #111;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.18);max-height:min(70vh,440px);overflow:auto;padding:6px;text-align:left}",
       ".tcg-apercu[hidden]{display:none!important}",
-      ".tcg-apercu .tcg-sugg{display:flex;align-items:center;gap:10px;width:100%;margin:0;padding:8px 10px;border:0;border-radius:10px;background:transparent;cursor:pointer;font:inherit;color:inherit;text-align:left;min-height:48px}",
+      ".tcg-apercu .tcg-sugg{display:flex;align-items:center;gap:8px;width:100%;margin:0 0 4px;padding:6px 8px;border:0;border-radius:10px;background:transparent;box-sizing:border-box}",
       ".tcg-apercu .tcg-sugg:hover,.tcg-apercu .tcg-sugg[aria-selected='true']{background:#f6f5f2}",
+      ".tcg-apercu .tcg-sugg-top{background:#fff8f0;border:1px solid #d0021b;margin-bottom:8px}",
+      ".tcg-apercu .tcg-sugg-top:hover,.tcg-apercu .tcg-sugg-top[aria-selected='true']{background:#ffefe6}",
+      ".tcg-apercu .tcg-sugg-main{display:flex;align-items:center;gap:10px;flex:1 1 auto;min-width:0;margin:0;padding:4px 2px;border:0;border-radius:8px;background:transparent;cursor:pointer;font:inherit;color:inherit;text-align:left;min-height:48px}",
       ".tcg-apercu .tcg-sugg img{width:40px;height:40px;object-fit:contain;flex:none;background:#f3f3f3;border-radius:8px}",
       ".tcg-apercu .tcg-sugg-txt{display:flex;flex-direction:column;gap:2px;min-width:0}",
+      ".tcg-apercu .tcg-sugg-kicker{font:700 .68rem/1.2 'Source Sans 3',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d0021b}",
       ".tcg-apercu .tcg-sugg-txt b{font:700 1rem 'Source Sans 3',Arial,sans-serif}",
       ".tcg-apercu .tcg-sugg-txt span{font-size:.78rem;color:#5a5a5a;line-height:1.3}",
+      ".tcg-apercu .tcg-sugg-vente{color:#7a1c1c!important;font-weight:600}",
+      ".tcg-apercu .tcg-sugg-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 10px;border-radius:999px;background:#0b3d91!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font:700 .72rem/1.2 'Source Sans 3',Arial,sans-serif;text-decoration:none;white-space:nowrap}",
+      ".tcg-apercu .tcg-sugg-btn:hover,.tcg-apercu .tcg-sugg-btn:focus-visible{background:#072e6e!important}",
+      "@media (max-width:640px){.tcg-apercu .tcg-sugg{flex-wrap:wrap;align-items:flex-start}.tcg-apercu .tcg-sugg-main{flex:1 1 100%}.tcg-apercu .tcg-sugg-btn{margin-left:50px}}",
       ".tcg-apercu .tcg-apercu-vide{padding:10px 12px;color:#5a5a5a;font-size:.9rem}",
       "#outils{position:relative}",
       "#outils .tcg-apercu{left:0;right:0}",
@@ -969,13 +981,14 @@
     });
   }
 
-  function hitsRecherche(q, max, avecFiltres) {
+  function hitsRecherche(q, max, avecFiltres, elargir) {
     q = String(q || "").trim();
     if (!q) return [];
     max = max || 12;
     var norm = normNom(q);
     var out = [];
     var estNum = /^\d{1,4}$/.test(q);
+    var racine = (!estNum && norm.length >= 3) ? norm.slice(0, 2) : "";
     for (var n = 1; n <= 1025; n++) {
       if (avecFiltres && !filtreExtra(n)) continue;
       var rec = etat.parN[n] || premiereDe(n);
@@ -991,6 +1004,7 @@
         if (nfr === norm || nen === norm) score = 130;
         else if (nfr.indexOf(norm) === 0 || nen.indexOf(norm) === 0) score = 120;
         else if (nfr.indexOf(norm) >= 0 || nen.indexOf(norm) >= 0) score = 100;
+        else if (elargir && racine && (nfr.indexOf(racine) === 0 || nen.indexOf(racine) === 0)) score = 70;
       }
       if (!score) continue;
       var l = lignePremiere(rec.premiere);
@@ -1144,15 +1158,65 @@
     }
     [an, rg, ir, tri].forEach(function (el) { el.addEventListener("change", maj); });
   }
-  function htmlSuggestion(h) {
+  function labelSerie(slug) {
+    if (!slug) return "";
+    var meta = metaDe(slug);
+    if (meta && (meta.nom_tcgdex || meta.nom || meta.serie)) return meta.nom_tcgdex || meta.nom || meta.serie;
+    var labs = w.SERIES_LABELS || [];
+    for (var i = 0; i < labs.length; i++) if (labs[i][0] === slug) return labs[i][1];
+    return slug;
+  }
+  function recDeHit(h) {
+    return etat.parN[+h.n] || premiereDe(+h.n) || {};
+  }
+  function plusGrosseVenteParmi(hits) {
+    var best = null, bestPrix = -1;
+    (hits || []).forEach(function (h) {
+      var rec = recDeHit(h);
+      var vm = rec && rec.vente_max;
+      var p = vm && isFinite(vm.prix) ? Number(vm.prix) : -1;
+      if (p > bestPrix) { bestPrix = p; best = h; }
+    });
+    return best || (hits && hits[0]) || null;
+  }
+  function htmlBtnVenteSugg(rec) {
+    var api = w.mimiquiVenteMax;
+    if (!api || !api.lienVenteRealisee) return "";
+    var l = rec && rec.vente_max;
+    var href = api.lienVenteRealisee(
+      { vente: (l && l.vente) || null, reserve: false },
+      { nom: (l && l.nom) || rec.nom_fr, numero: (l && l.numero) || "" },
+      { label: labelSerie(l && l.slug), customid: (l && l.slug) || "apercu" }
+    );
+    if (!href) return "";
+    return '<a class="btn-vente-realisee tcg-sugg-btn" href="' + esc(href) + '" target="_blank" rel="nofollow sponsored noopener">Vente réalisée</a>';
+  }
+  function ligneVenteMax(rec) {
+    var l = rec && rec.vente_max;
+    if (!l || !isFinite(l.prix)) return "aucune vente";
+    var d = l.vente && l.vente.date ? dateFR(l.vente.date) : "";
+    var bits = [euro(l.prix)];
+    if (d) bits.push(d);
+    if (l.nom) bits.push(l.nom);
+    var serie = labelSerie(l.slug);
+    if (serie) bits.push(serie);
+    if (l.numero) bits.push("n° " + l.numero);
+    return bits.join(" · ");
+  }
+  function htmlSuggestion(h, featured) {
     var n = +h.n;
-    var rec = etat.parN[n] || premiereDe(n) || {};
-    var date = rec.premiere && rec.premiere.date ? dateFR(rec.premiere.date) : "";
-    var cote = rec.cote != null ? euro(rec.cote) : "";
-    var meta = ["n° " + String(n).padStart(4, "0"), date || "1re carte : non trouvée", cote].filter(Boolean).join(" · ");
-    return '<button type="button" class="tcg-sugg" role="option" id="tcg-sugg-' + n + '" data-n="' + n + '">' +
+    var rec = recDeHit(h);
+    var cote = rec.cote != null ? "Cote : " + euro(rec.cote) : "";
+    var meta = ["n° " + String(n).padStart(4, "0"), cote].filter(Boolean).join(" · ");
+    var vente = ligneVenteMax(rec);
+    var kicker = featured ? '<span class="tcg-sugg-kicker">Plus grosse vente</span>' : "";
+    return '<div class="tcg-sugg' + (featured ? " tcg-sugg-top" : "") + '" role="option" id="tcg-sugg-' + (featured ? "top-" : "") + n + '" data-n="' + n + '">' +
+      '<button type="button" class="tcg-sugg-main" data-n="' + n + '">' +
       '<img alt="" width="40" height="40" src="' + spriteOfficiel(n) + '">' +
-      '<span class="tcg-sugg-txt"><b>' + esc(rec.nom_fr || h.pkmn || "") + "</b><span>" + esc(meta) + "</span></span></button>";
+      '<span class="tcg-sugg-txt">' + kicker + "<b>" + esc(rec.nom_fr || h.pkmn || "") + "</b>" +
+      "<span>" + esc(meta) + "</span>" +
+      '<span class="tcg-sugg-vente">' + esc(vente) + "</span></span></button>" +
+      htmlBtnVenteSugg(rec) + "</div>";
   }
   function brancherApercu(input, opts) {
     if (!input || input.dataset.tcgApercu) return;
@@ -1204,8 +1268,28 @@
     function rendre() {
       var q = input.value;
       if (!String(q).trim()) { fermer(); return; }
-      var res = hitsRecherche(q, 8, avecFiltres);
-      liste.innerHTML = res.length ? res.map(htmlSuggestion).join("") : '<div class="tcg-apercu-vide">Aucun Pokémon ne correspond.</div>';
+      var res = hitsRecherche(q, 16, avecFiltres, true);
+      var pool = hitsRecherche(q, 1025, avecFiltres, false);
+      if (!pool.length) pool = res;
+      if (!res.length) {
+        liste.innerHTML = '<div class="tcg-apercu-vide">Aucun Pokémon ne correspond.</div>';
+        liste.hidden = false;
+        actif = -1;
+        return;
+      }
+      var top = plusGrosseVenteParmi(pool);
+      var html = top ? htmlSuggestion(top, true) : "";
+      var seen = {};
+      if (top) seen[String(+top.n)] = 1;
+      var nAjout = 0;
+      res.forEach(function (h) {
+        if (nAjout >= 8) return;
+        if (seen[String(+h.n)]) return;
+        seen[String(+h.n)] = 1;
+        html += htmlSuggestion(h, false);
+        nAjout++;
+      });
+      liste.innerHTML = html;
       liste.hidden = false;
       actif = -1;
     }
@@ -1233,6 +1317,7 @@
       }
     });
     liste.addEventListener("mousedown", function (e) {
+      if (e.target.closest("a")) return;
       var b = e.target.closest(".tcg-sugg");
       if (!b) return;
       e.preventDefault();
