@@ -5,9 +5,9 @@
     "de": "2026-09-07",
     "a": "2026-11-30"
   },
-  "statut": "partiel",
-  "couverture": "holos uniquement (1, 2, 4–14 ; pas de 3/64 Celebi dans le relevé)",
-  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement pour l’instant (ventes du 7 septembre au 30 novembre 2026). Les ventes gradées (PCA, CCC, etc.) sont indiquées à part et ne sont pas mélangées aux statistiques de prix brut (min / médiane / max).",
+  "statut": "cumulatif",
+  "couverture": "toutes les cartes, toutes raretés (archive permanente, cumulative)",
+  "note": "Source : eBay.fr ventes terminées. Archive permanente et cumulative : les ventes déjà relevées sont conservées et les nouveaux relevés s’y ajoutent, sans suppression. Toutes les raretés (holographiques, rares, unco / peu communes, communes, dresseurs, énergies, secrètes le cas échéant) ont une archive. Les statistiques distinguent l’historique complet et les 6 derniers mois. Les ventes gradées (PSA, PCA, CCC, BGS, CGC, SGC, etc.) sont indiquées à part et ne sont pas mélangées aux prix bruts (min / médiane / max). Aucune vente n’a été inventée.",
   "total_ventes": 37,
   "cartes_avec_ventes": 13,
   "ventes_gradees": 2,
@@ -24,7 +24,9 @@
           "date": "2026-11-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Ampharos 1/64 - Holo 1st Edition Neo Revelation",
@@ -33,7 +35,9 @@
           "date": "2026-11-21",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Pharamp 1/64 Holo Neo Revelation 2002 FR NEAR MINT",
@@ -42,16 +46,28 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 66.04,
         "median": 69.99,
-        "max": 302.3,
+        "max": 302.3
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 66.04,
+        "median": 69.99,
+        "max": 302.3
       }
     },
     {
@@ -66,23 +82,41 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Leuphorie%202/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 45.53,
         "median": 45.53,
-        "max": 45.53,
+        "max": 45.53
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 45.53,
+        "median": 45.53,
+        "max": 45.53
       }
     },
     {
       "n": 3,
       "nom": "Celebi",
       "numero": "3/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 4,
@@ -96,16 +130,28 @@
           "date": "2026-11-05",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Nostenfer%204/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 45.0,
         "median": 45.0,
-        "max": 45.0,
+        "max": 45.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 45.0,
+        "median": 45.0,
+        "max": 45.0
       }
     },
     {
@@ -120,7 +166,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cadoizo%205/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Cadoizo 5/64 Holo Edition 2 Ed 2 Néo Révélation Wizards FR 1",
@@ -129,7 +177,9 @@
           "date": "2026-10-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cadoizo%205/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Cadoizo 5/64 Edition 1 FR Holo Neo Révélation exc/nm",
@@ -138,7 +188,9 @@
           "date": "2026-10-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cadoizo%205/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Cadoizo 5/64 Holo Ed 2 Néo Révélation - FR",
@@ -147,16 +199,28 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cadoizo%205/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
-        "min": 4.38,
-        "median": 195.995,
-        "max": 750.0,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 4.38,
+        "median": 196.0,
+        "max": 750.0
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 4.38,
+        "median": 196.0,
+        "max": 750.0
       }
     },
     {
@@ -171,7 +235,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "DE"
+          "langue_titre": "DE",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Entei 6/64 Holo - Neo Revelation FR (2000)",
@@ -180,7 +246,9 @@
           "date": "2026-10-22",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Entei - 6/64 - Pokemon Neo Revelation Unlimited Holo Rare Card",
@@ -189,7 +257,9 @@
           "date": "2026-10-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Entei 6/64 FR HOLO Néo Révélation be",
@@ -198,7 +268,9 @@
           "date": "2026-10-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Entei - 6/64 - Pokemon Neo Revelation Unlimited Holo Rare Card",
@@ -207,7 +279,9 @@
           "date": "2026-10-09",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Entei 6/64 FR HOLO Néo Révélation bon état",
@@ -216,7 +290,9 @@
           "date": "2026-10-03",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Holo Entei 6/64 Neo Révélation Édition 2",
@@ -225,16 +301,28 @@
           "date": "2026-09-07",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Entei%206/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 7,
+        "n_ventes": 7,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 68.3,
         "median": 104.7,
-        "max": 204.71,
+        "max": 204.71
+      },
+      "stats_6m": {
+        "n": 7,
+        "n_ventes": 7,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 68.3,
+        "median": 104.7,
+        "max": 204.71
       }
     },
     {
@@ -249,7 +337,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ho-Oh%207/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Nintendo Pokémon JCC Ho-oh Holo 7/64 Neo révélation Carte Française",
@@ -258,7 +348,9 @@
           "date": "2026-10-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ho-Oh%207/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2002 Pokemon GERMAN Unlimited Neo Revelation Ho-oh Holo 7/64 VG-EX",
@@ -267,7 +359,9 @@
           "date": "2026-10-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "DE"
+          "langue_titre": "DE",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ho-Oh%207/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Ho-oh Holo 7/64 NEO révélation édition 1 WIZARD",
@@ -276,16 +370,28 @@
           "date": "2026-09-21",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ho-Oh%207/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 172.3,
         "median": 251.5,
-        "max": 1006.3,
+        "max": 1006.3
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 172.3,
+        "median": 251.5,
+        "max": 1006.3
       }
     },
     {
@@ -302,7 +408,9 @@
           "site": "ebay.fr",
           "langue_titre": "FR",
           "gradee": true,
-          "grade": "PCA 6"
+          "grade": "PCA 6",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%208/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Démolosse 8/64 Holo Neo Revelation DMG ✨",
@@ -311,7 +419,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%208/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Demolosse 8/64 HOLO Neo Revelation Edition 2 Exc. 🇫🇷🔥",
@@ -320,7 +430,9 @@
           "date": "2026-10-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%208/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Demolosse 8/64 FR ccc 8.5 Holo Neo Révélation",
@@ -331,18 +443,32 @@
           "site": "ebay.fr",
           "langue_titre": "FR",
           "gradee": true,
-          "grade": "CCC 8.5"
+          "grade": "CCC 8.5",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%208/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 2,
       "stats": {
         "n": 2,
+        "n_ventes": 4,
+        "ventes_gradees": 2,
+        "devise": "EUR",
         "min": 45.5,
         "median": 137.5,
         "max": 229.5,
-        "devise": "EUR",
         "hors_gradees": true
       },
-      "ventes_gradees": 2
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 4,
+        "ventes_gradees": 2,
+        "devise": "EUR",
+        "min": 45.5,
+        "median": 137.5,
+        "max": 229.5,
+        "hors_gradees": true
+      }
     },
     {
       "n": 9,
@@ -356,7 +482,9 @@
           "date": "2026-11-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%209/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Cotovol 9/64 neo revelation wizards Holo FR",
@@ -365,7 +493,9 @@
           "date": "2026-11-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%209/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Cotovol 9/64 FR HOLO Néo Révélation",
@@ -374,16 +504,28 @@
           "date": "2026-09-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%209/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 2.64,
         "median": 23.06,
-        "max": 65.0,
+        "max": 65.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 2.64,
+        "median": 23.06,
+        "max": 65.0
       }
     },
     {
@@ -398,7 +540,9 @@
           "date": "2026-10-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Magn%C3%A9ton%2010/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Magneton 10/64 Holo Edition 2 Néo Révélation Wizards FR",
@@ -407,7 +551,9 @@
           "date": "2026-10-16",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Magn%C3%A9ton%2010/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Magneton 10/64 Holo Ed 2 Néo Révélation Wizards FR",
@@ -416,16 +562,28 @@
           "date": "2026-10-01",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Magn%C3%A9ton%2010/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 16.75,
         "median": 83.9,
-        "max": 500.0,
+        "max": 500.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 16.75,
+        "median": 83.9,
+        "max": 500.0
       }
     },
     {
@@ -440,16 +598,28 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Feufor%C3%AAve%2011/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 28.52,
         "median": 28.52,
-        "max": 28.52,
+        "max": 28.52
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 28.52,
+        "median": 28.52,
+        "max": 28.52
       }
     },
     {
@@ -464,7 +634,9 @@
           "date": "2026-11-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "DE"
+          "langue_titre": "DE",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Porygon2%2012/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Porygon2 12/64 Holo Neo Revelation 2000 FR PLAYED",
@@ -473,16 +645,28 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Porygon2%2012/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
-        "min": 13.54,
-        "median": 29.265,
-        "max": 44.99,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 13.54,
+        "median": 29.27,
+        "max": 44.99
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 13.54,
+        "median": 29.27,
+        "max": 44.99
       }
     },
     {
@@ -497,7 +681,9 @@
           "date": "2026-11-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "DE"
+          "langue_titre": "DE",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raikou%2013/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Raikou 13/64 Holographique Néo Révélation Wizards FR 1",
@@ -506,7 +692,9 @@
           "date": "2026-10-09",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raikou%2013/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Raikou 13/64 HOLO Neo Revelation Edition 2 MP 🇫🇷🔥",
@@ -515,16 +703,28 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raikou%2013/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 99.99,
         "median": 151.0,
-        "max": 199.0,
+        "max": 199.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 99.99,
+        "median": 151.0,
+        "max": 199.0
       }
     },
     {
@@ -539,333 +739,658 @@
           "date": "2026-10-23",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Suicune%2014/64&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-revelation&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 260.7,
         "median": 260.7,
-        "max": 260.7,
+        "max": 260.7
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
         "devise": "EUR",
-        "hors_gradees": true
+        "min": 260.7,
+        "median": 260.7,
+        "max": 260.7
       }
     },
     {
       "n": 15,
       "nom": "Ptéra",
       "numero": "15/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 16,
       "nom": "Celebi",
       "numero": "16/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 17,
       "nom": "Entei",
       "numero": "17/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 18,
       "nom": "Ho-Oh",
       "numero": "18/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 19,
       "nom": "Hyporoi",
       "numero": "19/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 20,
       "nom": "Lugia",
       "numero": "20/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 21,
       "nom": "Raichu",
       "numero": "21/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 22,
       "nom": "Raikou",
       "numero": "22/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 23,
       "nom": "Airmure",
       "numero": "23/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 24,
       "nom": "Farfuret",
       "numero": "24/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 25,
       "nom": "Staross",
       "numero": "25/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 26,
       "nom": "Simularbre",
       "numero": "26/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 27,
       "nom": "Suicune",
       "numero": "27/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 28,
       "nom": "Lainergie",
       "numero": "28/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 29,
       "nom": "Nosferalto",
       "numero": "29/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 30,
       "nom": "Gravalanch",
       "numero": "30/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 31,
       "nom": "Lippoutou",
       "numero": "31/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 32,
       "nom": "Lanturn",
       "numero": "32/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 33,
       "nom": "Volcaropod",
       "numero": "33/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 34,
       "nom": "Octillery",
       "numero": "34/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 35,
       "nom": "Parasect",
       "numero": "35/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 36,
       "nom": "Cochignon",
       "numero": "36/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 37,
       "nom": "Poissoroy",
       "numero": "37/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 38,
       "nom": "Cerfrousse",
       "numero": "38/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 39,
       "nom": "Zarbi B",
       "numero": "39/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 40,
       "nom": "Zarbi Y",
       "numero": "40/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 41,
       "nom": "Capumain",
       "numero": "41/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 42,
       "nom": "Loupio",
       "numero": "42/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 43,
       "nom": "Canarticho",
       "numero": "43/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 44,
       "nom": "Racaillou",
       "numero": "44/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 45,
       "nom": "Poissirène",
       "numero": "45/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 46,
       "nom": "Cornèbre",
       "numero": "46/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 47,
       "nom": "Paras",
       "numero": "47/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 48,
       "nom": "Maraiste",
       "numero": "48/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 49,
       "nom": "Qwilfish",
       "numero": "49/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 50,
       "nom": "Rémoraid",
       "numero": "50/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 51,
       "nom": "Caratroc",
       "numero": "51/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 52,
       "nom": "Floravol",
       "numero": "52/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 53,
       "nom": "Limagma",
       "numero": "53/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 54,
       "nom": "Lippouti",
       "numero": "54/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 55,
       "nom": "Snubbull",
       "numero": "55/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 56,
       "nom": "Stari",
       "numero": "56/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 57,
       "nom": "Marcacrin",
       "numero": "57/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 58,
       "nom": "Zarbi K",
       "numero": "58/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 59,
       "nom": "Nosferapti",
       "numero": "59/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 60,
       "nom": "Baie Ballon",
       "numero": "60/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 61,
       "nom": "Champ de Guérison",
       "numero": "61/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 62,
       "nom": "Champs d'Élevage de Pokémon",
       "numero": "62/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 63,
       "nom": "Repaire des Rocket !",
       "numero": "63/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 64,
       "nom": "Canne",
       "numero": "64/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 65,
       "nom": "Léviator Brillant",
       "numero": "65/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 66,
       "nom": "Magicarpe Brillant",
       "numero": "66/64",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     }
   ],
   "dates_ventes": {
     "de": "2026-09-07",
     "a": "2026-11-30"
-  }
+  },
+  "cumulatif": true
 }

@@ -2,13 +2,13 @@
   "set": "Expedition",
   "genere": "2026-12-03",
   "periode": {
-    "de": "2026-09-10",
+    "de": "2026-04-23",
     "a": "2026-11-30"
   },
-  "statut": "partiel",
-  "couverture": "holos uniquement (1–32/165, les 32 holos)",
-  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement (1/165 à 32/165), ventes du 10 septembre au 30 novembre 2026 (période de 6 mois à compter du 3 juin 2026 ; 2 ventes d’avril 2026 écartées). Les ventes gradées (PSA, CCC, PCA) sont indiquées à part et ne sont pas mélangées aux statistiques de prix brut (min / médiane / max). Une vente Dracaufeu 6/165 mentionne « grade 7.5 » sans société de grading : elle reste dans les prix bruts, le titre le signale.",
-  "total_ventes": 69,
+  "statut": "cumulatif",
+  "couverture": "toutes les cartes, toutes raretés (archive permanente, cumulative)",
+  "note": "Source : eBay.fr ventes terminées. Archive permanente et cumulative : les ventes déjà relevées sont conservées et les nouveaux relevés s’y ajoutent, sans suppression. Toutes les raretés (holographiques, rares, unco / peu communes, communes, dresseurs, énergies, secrètes le cas échéant) ont une archive. Les statistiques distinguent l’historique complet et les 6 derniers mois. Les ventes gradées (PSA, PCA, CCC, BGS, CGC, SGC, etc.) sont indiquées à part et ne sont pas mélangées aux prix bruts (min / médiane / max). Aucune vente n’a été inventée.",
+  "total_ventes": 71,
   "cartes_avec_ventes": 32,
   "ventes_gradees": 3,
   "ventes_ecartees": {
@@ -27,7 +27,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%201/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Alakazam HOLO Expedition 001/165 US PSA8 NM-MT 2002",
@@ -38,7 +40,9 @@
           "site": "ebay.fr",
           "langue_titre": "EN",
           "gradee": true,
-          "grade": "PSA 8"
+          "grade": "PSA 8",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%201/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Nintendo Pokémon JCC Alakazam 1/165 Wizards Expedition Holo EN 2002",
@@ -47,16 +51,30 @@
           "date": "2026-09-18",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%201/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "ventes_gradees": 1,
       "stats": {
         "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 15.54,
         "median": 22.77,
         "max": 30.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
         "devise": "EUR",
+        "min": 15.54,
+        "median": 22.77,
+        "max": 30.0,
         "hors_gradees": true
       }
     },
@@ -72,7 +90,9 @@
           "date": "2026-11-21",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%202/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pharamp holo 2/165 Carte Pokémon Wizards Expedition FR Carte ancienne brillante",
@@ -81,15 +101,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%202/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 29.5,
         "median": 34.75,
-        "max": 39.99,
-        "devise": "EUR"
+        "max": 39.99
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 29.5,
+        "median": 34.75,
+        "max": 39.99
       }
     },
     {
@@ -104,7 +137,9 @@
           "date": "2026-11-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%203/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Arbok holo 3/165 Carte Pokémon Wizards Expedition FR Carte édition 1 Wizards",
@@ -113,15 +148,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%203/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 8.5,
         "median": 12,
-        "max": 15.5,
-        "devise": "EUR"
+        "max": 15.5
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 8.5,
+        "median": 12,
+        "max": 15.5
       }
     },
     {
@@ -136,15 +184,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tortank%204/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 72.0,
         "median": 72.0,
-        "max": 72.0,
-        "devise": "EUR"
+        "max": 72.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 72.0,
+        "median": 72.0,
+        "max": 72.0
       }
     },
     {
@@ -159,15 +220,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Papilusion%205/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 26.0,
         "median": 26.0,
-        "max": 26.0,
-        "devise": "EUR"
+        "max": 26.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 26.0,
+        "median": 26.0,
+        "max": 26.0
       }
     },
     {
@@ -182,7 +256,9 @@
           "date": "2026-11-26",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%206/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Dracaufeu holo 6/165 Carte Pokémon Wizards Expedition FR Carte brillante rare",
@@ -191,15 +267,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%206/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 62.0,
         "median": 141.0,
-        "max": 219.99,
-        "devise": "EUR"
+        "max": 219.99
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 62.0,
+        "median": 141.0,
+        "max": 219.99
       }
     },
     {
@@ -214,15 +303,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9lodelfe%207/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 33.01,
         "median": 33.01,
-        "max": 33.01,
-        "devise": "EUR"
+        "max": 33.01
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 33.01,
+        "median": 33.01,
+        "max": 33.01
       }
     },
     {
@@ -237,7 +339,9 @@
           "date": "2026-11-28",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Crustabri%208/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Crustabri holo 8/165 Carte Pokémon Wizards Expedition FR masterset 2002",
@@ -246,15 +350,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Crustabri%208/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 25.5,
         "median": 29.35,
-        "max": 33.2,
-        "devise": "EUR"
+        "max": 33.2
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 25.5,
+        "median": 29.35,
+        "max": 33.2
       }
     },
     {
@@ -269,7 +386,9 @@
           "date": "2026-11-23",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Dracolosse 9/165 Holo Expedition Wizards - FR - CCC 4",
@@ -280,7 +399,9 @@
           "site": "ebay.fr",
           "langue_titre": "FR",
           "gradee": true,
-          "grade": "CCC 4"
+          "grade": "CCC 4",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Dracolosse holo 9/165 Carte Pokémon Wizards Expedition FR Carte rare ancienne",
@@ -289,7 +410,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Dracolosse 9/165 Holo Rare – EX Expedition 2002 – Français – Mint",
@@ -298,7 +421,9 @@
           "date": "2026-10-31",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Dracolosse 9/165 Holo Expedition 2002 FR VERY GOOD",
@@ -307,7 +432,9 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Dracolosse 9/165 Holo Expedition Wizards Français - Etat Exellent",
@@ -316,7 +443,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokemon - Dragonite 9/165 Holo Rare Eng - Expedition Set 2002 Vintage :)",
@@ -325,7 +454,9 @@
           "date": "2026-10-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Dracolosse 9/165 Wizards Expedition 2003 Reverse Holo FR PCA",
@@ -336,16 +467,30 @@
           "site": "ebay.fr",
           "langue_titre": "FR",
           "gradee": true,
-          "grade": "PCA"
+          "grade": "PCA",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%209/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "ventes_gradees": 2,
       "stats": {
         "n": 6,
+        "n_ventes": 8,
+        "ventes_gradees": 2,
+        "devise": "EUR",
         "min": 66.0,
         "median": 445.1,
         "max": 1536.7,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 6,
+        "n_ventes": 8,
+        "ventes_gradees": 2,
         "devise": "EUR",
+        "min": 66.0,
+        "median": 445.1,
+        "max": 1536.7,
         "hors_gradees": true
       }
     },
@@ -361,15 +506,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Triopikeur%2010/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 37.5,
         "median": 37.5,
-        "max": 37.5,
-        "devise": "EUR"
+        "max": 37.5
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 37.5,
+        "median": 37.5,
+        "max": 37.5
       }
     },
     {
@@ -384,7 +542,9 @@
           "date": "2026-11-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Rapasdepic%2011/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Rapasdepic holo 11/165 Carte Pokémon Wizards Expedition FR Carte rare ancienne",
@@ -393,15 +553,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Rapasdepic%2011/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 25.51,
         "median": 26.01,
-        "max": 26.5,
-        "devise": "EUR"
+        "max": 26.5
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 25.51,
+        "median": 26.01,
+        "max": 26.5
       }
     },
     {
@@ -416,7 +589,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%2012/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Aligatueur 12/165 Holo Reverse Expédition Exc Rare",
@@ -425,15 +600,28 @@
           "date": "2026-10-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%2012/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 45.5,
         "median": 93.3,
-        "max": 141.1,
-        "devise": "EUR"
+        "max": 141.1
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 45.5,
+        "median": 93.3,
+        "max": 141.1
       }
     },
     {
@@ -448,15 +636,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%2013/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 81.0,
         "median": 81.0,
-        "max": 81.0,
-        "devise": "EUR"
+        "max": 81.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 81.0,
+        "median": 81.0,
+        "max": 81.0
       }
     },
     {
@@ -471,7 +672,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Grolem%2014/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte - Grolem - 14/165 - Expedition - Pokemon - Holo - Rare - bon etat- FR",
@@ -480,15 +683,28 @@
           "date": "2026-10-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Grolem%2014/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 31.5,
         "median": 46.78,
-        "max": 62.06,
-        "devise": "EUR"
+        "max": 62.06
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 31.5,
+        "median": 46.78,
+        "max": 62.06
       }
     },
     {
@@ -503,15 +719,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Krabboss%2015/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 40.5,
         "median": 40.5,
-        "max": 40.5,
-        "devise": "EUR"
+        "max": 40.5
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 40.5,
+        "median": 40.5,
+        "max": 40.5
       }
     },
     {
@@ -526,15 +755,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mackogneur%2016/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 18.5,
         "median": 18.5,
-        "max": 18.5,
-        "devise": "EUR"
+        "max": 18.5
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 18.5,
+        "median": 18.5,
+        "max": 18.5
       }
     },
     {
@@ -549,7 +791,9 @@
           "date": "2026-11-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Magby%2017/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Magby holo 17/165 Carte Pokémon Wizards Expedition FR Carte Ancienne brillante",
@@ -558,15 +802,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Magby%2017/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 13.5,
         "median": 20.6,
-        "max": 27.7,
-        "devise": "EUR"
+        "max": 27.7
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 13.5,
+        "median": 20.6,
+        "max": 27.7
       }
     },
     {
@@ -581,7 +838,9 @@
           "date": "2026-11-27",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2018/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Meganium holo 18/165 Carte Pokémon Wizards Expedition FR Carte vintage brillante",
@@ -590,15 +849,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2018/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 40.5,
         "median": 41.4,
-        "max": 42.3,
-        "devise": "EUR"
+        "max": 42.3
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 40.5,
+        "median": 41.4,
+        "max": 42.3
       }
     },
     {
@@ -613,7 +885,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mew%2019/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon - Mew 19/165 Holo série Expédition",
@@ -622,15 +896,28 @@
           "date": "2026-09-24",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mew%2019/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 143.0,
         "median": 241.5,
-        "max": 340.0,
-        "devise": "EUR"
+        "max": 340.0
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 143.0,
+        "median": 241.5,
+        "max": 340.0
       }
     },
     {
@@ -645,7 +932,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mewtwo%2020/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Mewtwo 20/165 Expedition Holo Francais FR",
@@ -654,7 +943,9 @@
           "date": "2026-11-06",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mewtwo%2020/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Mewtwo 20/165 Holo Set expedition FR",
@@ -663,15 +954,28 @@
           "date": "2026-11-04",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mewtwo%2020/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 73.0,
         "median": 104.7,
-        "max": 135.9,
-        "devise": "EUR"
+        "max": 135.9
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 73.0,
+        "median": 104.7,
+        "max": 135.9
       }
     },
     {
@@ -686,7 +990,9 @@
           "date": "2026-11-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Feunard%2021/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Feunard holo 21/165 Carte Pokémon Wizards Expedition FR Carte Ancienne brillante",
@@ -695,15 +1001,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Feunard%2021/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 8.5,
         "median": 30.75,
-        "max": 53.0,
-        "devise": "EUR"
+        "max": 53.0
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 8.5,
+        "median": 30.75,
+        "max": 53.0
       }
     },
     {
@@ -718,7 +1037,9 @@
           "date": "2026-11-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2022/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pichu holo 22/165 Carte Pokémon Wizards Expedition FR Master set carte ancienne",
@@ -727,15 +1048,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2022/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 36.0,
         "median": 48.51,
-        "max": 61.02,
-        "devise": "EUR"
+        "max": 61.02
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 36.0,
+        "median": 48.51,
+        "max": 61.02
       }
     },
     {
@@ -750,7 +1084,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Roucarnage%2023/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "CARTE POKEMON ROUCARNAGE 23/165 FR WIZARDS EXPÉDITION - TBE/EXC",
@@ -759,7 +1095,9 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Roucarnage%2023/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "CARTE POKEMON ROUCARNAGE 23/165 FR HOLO WIZARDS EXPÉDITION - TBE/EXC",
@@ -768,15 +1106,28 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Roucarnage%2023/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 35.0,
         "median": 52.7,
-        "max": 130.7,
-        "devise": "EUR"
+        "max": 130.7
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 35.0,
+        "median": 52.7,
+        "max": 130.7
       }
     },
     {
@@ -791,7 +1142,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tartard%2024/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "TARTARD HOLO - POKÉMON 24/165 EXPÉDITION FR",
@@ -800,7 +1153,9 @@
           "date": "2026-10-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tartard%2024/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Poliwrath Holo Rare - 24/165 - Set de Base Expédition",
@@ -809,15 +1164,39 @@
           "date": "2026-10-16",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tartard%2024/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
+        },
+        {
+          "titre": "Carte Pokemon TARTARD 24/165 HOLO Expédition Wizards FR",
+          "prix": 78.9,
+          "devise": "EUR",
+          "date": "2026-04-23",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tartard%2024/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 20.2,
+        "median": 121.95,
+        "max": 166.08
+      },
+      "stats_6m": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 20.2,
         "median": 165.0,
-        "max": 166.08,
-        "devise": "EUR"
+        "max": 166.08
       }
     },
     {
@@ -832,7 +1211,9 @@
           "date": "2026-11-13",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raichu%2025/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Raichu holo 25/165 Carte Pokémon Wizards Expedition FR Carte brillante gen 1",
@@ -841,7 +1222,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raichu%2025/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Raichu 25/165 Holo Expedition Wizards Française",
@@ -850,15 +1233,28 @@
           "date": "2026-09-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raichu%2025/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 37.01,
         "median": 99.99,
-        "max": 149.99,
-        "devise": "EUR"
+        "max": 149.99
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 37.01,
+        "median": 99.99,
+        "max": 149.99
       }
     },
     {
@@ -873,7 +1269,9 @@
           "date": "2026-11-22",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Galopa%2026/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Galopa holo 26/165 Carte Pokémon Wizards Expedition FR Carte brillante vintage",
@@ -882,7 +1280,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Galopa%2026/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Galopa 26/165 Holo Expedition 2002 FR EXCELLENT",
@@ -891,15 +1291,28 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Galopa%2026/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 27.5,
         "median": 76.62,
-        "max": 102.13,
-        "devise": "EUR"
+        "max": 102.13
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 27.5,
+        "median": 76.62,
+        "max": 102.13
       }
     },
     {
@@ -914,7 +1327,9 @@
           "date": "2026-11-22",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2027/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Airmure holo 27/165 Carte Pokémon Wizards Expedition FR Carte brillante RARE",
@@ -923,7 +1338,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2027/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon: Airmure 27/165 Holo Expedition 2002 FR NEAR MINT *SWIRL/SPIROULI*",
@@ -932,7 +1349,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2027/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Airmure 27/165 Holo Expedition Wizards Fr TBE",
@@ -941,15 +1360,28 @@
           "date": "2026-09-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2027/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 40.5,
         "median": 79.87,
-        "max": 156.04,
-        "devise": "EUR"
+        "max": 156.04
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 40.5,
+        "median": 79.87,
+        "max": 156.04
       }
     },
     {
@@ -964,15 +1396,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%2028/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 36.5,
         "median": 36.5,
-        "max": 36.5,
-        "devise": "EUR"
+        "max": 36.5
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 36.5,
+        "median": 36.5,
+        "max": 36.5
       }
     },
     {
@@ -987,7 +1432,9 @@
           "date": "2026-11-13",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%2029/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Tyranocif holo 29/165 Carte Pokémon Wizards Expedition FR Master set rare 2002",
@@ -996,7 +1443,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%2029/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "POKEMON TYRANITAR HOLO RARE SWIRL 29/165 EXPEDITION ENGLISH",
@@ -1005,7 +1454,9 @@
           "date": "2026-10-31",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%2029/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon – Tyranocif 29/165 – Wizards Expedition - Très belle Etat",
@@ -1014,15 +1465,28 @@
           "date": "2026-09-23",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%2029/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 40.5,
         "median": 151.4,
-        "max": 228.46,
-        "devise": "EUR"
+        "max": 228.46
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 40.5,
+        "median": 151.4,
+        "max": 228.46
       }
     },
     {
@@ -1037,15 +1501,28 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Florizarre%2030/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 49.5,
         "median": 49.5,
-        "max": 49.5,
-        "devise": "EUR"
+        "max": 49.5
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 49.5,
+        "median": 49.5,
+        "max": 49.5
       }
     },
     {
@@ -1060,15 +1537,39 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Rafl%C3%A9sia%20%28Rafflesia%29%2031/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
+        },
+        {
+          "titre": "Carte Pokemon RAFLESIA 31/165 HOLO Expédition Wizards FR",
+          "prix": 34.9,
+          "devise": "EUR",
+          "date": "2026-04-23",
+          "etat": "Occasion",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Rafl%C3%A9sia%20%28Rafflesia%29%2031/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 30.5,
+        "median": 32.7,
+        "max": 34.9
+      },
+      "stats_6m": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 30.5,
         "median": 30.5,
-        "max": 30.5,
-        "devise": "EUR"
+        "max": 30.5
       }
     },
     {
@@ -1083,818 +1584,1630 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Smogogo%2032/165&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=expedition&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 27.7,
         "median": 27.7,
-        "max": 27.7,
-        "devise": "EUR"
+        "max": 27.7
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 27.7,
+        "median": 27.7,
+        "max": 27.7
       }
     },
     {
       "n": 33,
       "nom": "Alakazam",
       "numero": "33/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 34,
       "nom": "Pharamp",
       "numero": "34/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 35,
       "nom": "Arbok",
       "numero": "35/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 36,
       "nom": "Tortank",
       "numero": "36/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 37,
       "nom": "Tortank",
       "numero": "37/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 38,
       "nom": "Papilusion",
       "numero": "38/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 39,
       "nom": "Dracaufeu",
       "numero": "39/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 40,
       "nom": "Dracaufeu",
       "numero": "40/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 41,
       "nom": "Mélodelfe",
       "numero": "41/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 42,
       "nom": "Crustabri",
       "numero": "42/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 43,
       "nom": "Dracolosse",
       "numero": "43/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 44,
       "nom": "Triopikeur",
       "numero": "44/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 45,
       "nom": "Rapasdepic",
       "numero": "45/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 46,
       "nom": "Aligatueur",
       "numero": "46/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 47,
       "nom": "Aligatueur",
       "numero": "47/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 48,
       "nom": "Ectoplasma",
       "numero": "48/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 49,
       "nom": "Grolem",
       "numero": "49/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 50,
       "nom": "Krabboss",
       "numero": "50/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 51,
       "nom": "Mackogneur",
       "numero": "51/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 52,
       "nom": "Magby",
       "numero": "52/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 53,
       "nom": "Méganium",
       "numero": "53/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 54,
       "nom": "Méganium",
       "numero": "54/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 55,
       "nom": "Mew",
       "numero": "55/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 56,
       "nom": "Mewtwo",
       "numero": "56/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 57,
       "nom": "Feunard",
       "numero": "57/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 58,
       "nom": "Pichu",
       "numero": "58/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 59,
       "nom": "Roucarnage",
       "numero": "59/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 60,
       "nom": "Tartard",
       "numero": "60/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 61,
       "nom": "Raichu",
       "numero": "61/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 62,
       "nom": "Galopa",
       "numero": "62/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 63,
       "nom": "Airmure",
       "numero": "63/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 64,
       "nom": "Typhlosion",
       "numero": "64/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 65,
       "nom": "Typhlosion",
       "numero": "65/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 66,
       "nom": "Tyranocif",
       "numero": "66/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 67,
       "nom": "Florizarre",
       "numero": "67/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 68,
       "nom": "Florizarre",
       "numero": "68/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 69,
       "nom": "Raflésia (Rafflesia)",
       "numero": "69/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 70,
       "nom": "Smogogo",
       "numero": "70/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 71,
       "nom": "Macronium",
       "numero": "71/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 72,
       "nom": "Leveinard",
       "numero": "72/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 73,
       "nom": "Reptincel",
       "numero": "73/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 74,
       "nom": "Crocrodil",
       "numero": "74/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 75,
       "nom": "Draco",
       "numero": "75/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 76,
       "nom": "Élektek",
       "numero": "76/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 77,
       "nom": "Lainergie",
       "numero": "77/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 78,
       "nom": "Ortide",
       "numero": "78/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 79,
       "nom": "Gravalanch",
       "numero": "79/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 80,
       "nom": "Spectrum",
       "numero": "80/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 81,
       "nom": "Kicklee",
       "numero": "81/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 82,
       "nom": "Herbizarre",
       "numero": "82/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 83,
       "nom": "Lippoutou",
       "numero": "83/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 84,
       "nom": "Kadabra",
       "numero": "84/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 85,
       "nom": "Machopeur",
       "numero": "85/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 86,
       "nom": "Magmar",
       "numero": "86/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 87,
       "nom": "Chrysacier",
       "numero": "87/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 88,
       "nom": "Roucoups",
       "numero": "88/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 89,
       "nom": "Têtarte",
       "numero": "89/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 90,
       "nom": "Ymphect",
       "numero": "90/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 91,
       "nom": "Feurisson",
       "numero": "91/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 92,
       "nom": "Carabaffe",
       "numero": "92/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 93,
       "nom": "Abra",
       "numero": "93/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 94,
       "nom": "Bulbizarre",
       "numero": "94/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 95,
       "nom": "Bulbizarre",
       "numero": "95/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 96,
       "nom": "Chenipan",
       "numero": "96/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 97,
       "nom": "Salamèche",
       "numero": "97/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 98,
       "nom": "Salamèche",
       "numero": "98/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 99,
       "nom": "Germignon",
       "numero": "99/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 100,
       "nom": "Germignon",
       "numero": "100/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 101,
       "nom": "Mélofée",
       "numero": "101/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 102,
       "nom": "Corayon",
       "numero": "102/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 103,
       "nom": "Osselait",
       "numero": "103/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 104,
       "nom": "Héricendre",
       "numero": "104/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 105,
       "nom": "Héricendre",
       "numero": "105/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 106,
       "nom": "Taupiqueur",
       "numero": "106/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 107,
       "nom": "Minidraco",
       "numero": "107/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 108,
       "nom": "Abo",
       "numero": "108/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 109,
       "nom": "Fantominus",
       "numero": "109/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 110,
       "nom": "Racaillou",
       "numero": "110/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 111,
       "nom": "Poissirène",
       "numero": "111/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 112,
       "nom": "Granivol",
       "numero": "112/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 113,
       "nom": "Malosse",
       "numero": "113/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 114,
       "nom": "Smogo",
       "numero": "114/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 115,
       "nom": "Krabby",
       "numero": "115/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 116,
       "nom": "Embrylex",
       "numero": "116/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 117,
       "nom": "Machoc",
       "numero": "117/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 118,
       "nom": "Magicarpe",
       "numero": "118/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 119,
       "nom": "Wattouat",
       "numero": "119/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 120,
       "nom": "Marill",
       "numero": "120/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 121,
       "nom": "Miaouss",
       "numero": "121/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 122,
       "nom": "Mystherbe",
       "numero": "122/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 123,
       "nom": "Roucool",
       "numero": "123/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 124,
       "nom": "Pikachu",
       "numero": "124/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 125,
       "nom": "Ptitard",
       "numero": "125/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 126,
       "nom": "Ponyta",
       "numero": "126/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 127,
       "nom": "Qwilfish",
       "numero": "127/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 128,
       "nom": "Rattata",
       "numero": "128/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 129,
       "nom": "Kokiyas",
       "numero": "129/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 130,
       "nom": "Piafabec",
       "numero": "130/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 131,
       "nom": "Carapuce",
       "numero": "131/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 132,
       "nom": "Carapuce",
       "numero": "132/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 133,
       "nom": "Tauros",
       "numero": "133/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 134,
       "nom": "Kaiminus",
       "numero": "134/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 135,
       "nom": "Kaiminus",
       "numero": "135/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 136,
       "nom": "Goupix",
       "numero": "136/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 137,
       "nom": "Entretien de Léo",
       "numero": "137/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 138,
       "nom": "Copieuse",
       "numero": "138/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 139,
       "nom": "Double Balle",
       "numero": "139/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 140,
       "nom": "Suppression d'Énergie 2",
       "numero": "140/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 141,
       "nom": "Restauration d'Énergie",
       "numero": "141/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 142,
       "nom": "Impulsion de Lula",
       "numero": "142/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 143,
       "nom": "Master Ball",
       "numero": "143/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 144,
       "nom": "Machine Multi-technique 01",
       "numero": "144/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 145,
       "nom": "Infirmière Pokémon",
       "numero": "145/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 146,
       "nom": "Inversion de Pokémon",
       "numero": "146/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 147,
       "nom": "Charge d'Intensité",
       "numero": "147/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 148,
       "nom": "Méthode d'Entraînement du Professeur Orme",
       "numero": "148/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 149,
       "nom": "Recherches du Professeur Chen",
       "numero": "149/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 150,
       "nom": "Fétiche de Force",
       "numero": "150/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 151,
       "nom": "Super Rappel",
       "numero": "151/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 152,
       "nom": "Point de Distorsion",
       "numero": "152/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 153,
       "nom": "Recherche d'Énergie",
       "numero": "153/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 154,
       "nom": "Guérison Totale",
       "numero": "154/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 155,
       "nom": "Lait Meumeu",
       "numero": "155/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 156,
       "nom": "Potion",
       "numero": "156/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 157,
       "nom": "Transfert",
       "numero": "157/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 158,
       "nom": "Énergie Obscurité",
       "numero": "158/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 159,
       "nom": "Énergie Métal",
       "numero": "159/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 160,
       "nom": "Énergie Combat",
       "numero": "160/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 161,
       "nom": "Énergie Feu",
       "numero": "161/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 162,
       "nom": "Énergie Plante",
       "numero": "162/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 163,
       "nom": "Énergie Électrique",
       "numero": "163/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 164,
       "nom": "Énergie Psy",
       "numero": "164/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 165,
       "nom": "Énergie Eau",
       "numero": "165/165",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     }
   ],
   "dates_ventes": {
-    "de": "2026-09-10",
+    "de": "2026-04-23",
     "a": "2026-11-30"
-  }
+  },
+  "cumulatif": true
 }

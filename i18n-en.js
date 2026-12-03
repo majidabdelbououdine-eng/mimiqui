@@ -32,6 +32,8 @@ window.I18N_DICT_EN = {
   "Neo Destiny : les 113 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "Neo Destiny: the 113 cards of the set, Cardmarket prices – Le Coin de Mimiqui",
   "Expedition : les 165 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "Expedition Base Set: the 165 cards of the set, Cardmarket prices – Le Coin de Mimiqui",
   "Expedition": "Expedition Base Set",
+  "Aquapolis : les 186 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "Aquapolis: the 186 cards of the set, Cardmarket prices – Le Coin de Mimiqui",
+  "Aquapolis": "Aquapolis",
   "Neo Revelation : les 66 cartes de la série, cotes Cardmarket – Le Coin de Mimiqui": "Neo Revelation: the 66 cards of the set, Cardmarket prices – Le Coin de Mimiqui",
   "Neo Revelation": "Neo Revelation",
   "Neo Destiny": "Neo Destiny",

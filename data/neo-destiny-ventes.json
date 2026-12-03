@@ -2,12 +2,12 @@
   "set": "Neo Destiny",
   "genere": "2026-12-03",
   "periode": {
-    "de": "2026-09-05",
-    "a": "2026-12-03"
+    "de": "2026-09-06",
+    "a": "2026-11-30"
   },
-  "statut": "partiel",
-  "couverture": "relevé du 5 septembre au 3 décembre 2026",
-  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026. Couverture des ventes : 5 septembre – 3 décembre 2026.",
+  "statut": "cumulatif",
+  "couverture": "toutes les cartes, toutes raretés (archive permanente, cumulative)",
+  "note": "Source : eBay.fr ventes terminées. Archive permanente et cumulative : les ventes déjà relevées sont conservées et les nouveaux relevés s’y ajoutent, sans suppression. Toutes les raretés (holographiques, rares, unco / peu communes, communes, dresseurs, énergies, secrètes le cas échéant) ont une archive. Les statistiques distinguent l’historique complet et les 6 derniers mois. Les ventes gradées (PSA, PCA, CCC, BGS, CGC, SGC, etc.) sont indiquées à part et ne sont pas mélangées aux prix bruts (min / médiane / max). Aucune vente n’a été inventée.",
   "total_ventes": 68,
   "cartes_avec_ventes": 21,
   "cartes": [
@@ -23,7 +23,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%20obscur%201/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon- Pharamp obscur Holo - Neo Destiny FR - 1/105 - PCA 9,5",
@@ -32,7 +34,11 @@
           "date": "2026-09-27",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%20obscur%201/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PCA 9.5"
         },
         {
           "titre": "Carte Pokemon PHARAMP OBSCUR - Holo Néo Destiny FR - 1/105",
@@ -41,15 +47,31 @@
           "date": "2026-09-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%20obscur%201/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 3,
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 46.06,
-        "median": 85.48,
-        "max": 618.7,
-        "devise": "EUR"
+        "median": 65.77,
+        "max": 85.48,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 46.06,
+        "median": 65.77,
+        "max": 85.48,
+        "hors_gradees": true
       }
     },
     {
@@ -64,7 +86,9 @@
           "date": "2026-11-22",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Nostenfer%20obscur%202/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Nostenfer obscur 2/105 HOLO Neo Destiny Edition 2 NM",
@@ -73,15 +97,28 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Nostenfer%20obscur%202/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 67.04,
         "median": 136.02,
-        "max": 205.0,
-        "devise": "EUR"
+        "max": 205.0
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 67.04,
+        "median": 136.02,
+        "max": 205.0
       }
     },
     {
@@ -96,15 +133,28 @@
           "date": "2026-10-28",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Donphan%20obscur%203/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 80.0,
         "median": 80.0,
-        "max": 80.0,
-        "devise": "EUR"
+        "max": 80.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 80.0,
+        "median": 80.0,
+        "max": 80.0
       }
     },
     {
@@ -119,7 +169,9 @@
           "date": "2026-11-14",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mentali%20obscur%204/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Mentali Obscur 4/105 Edition 2 Néo Destiny Wizards Française",
@@ -128,7 +180,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mentali%20obscur%204/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "POKEMON Dark Espeon Mentali Obscur 4/105 Holo Neo Destiny VG-EXC Swirl ENG",
@@ -137,15 +191,28 @@
           "date": "2026-09-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mentali%20obscur%204/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 260.6,
         "median": 326.02,
-        "max": 343.3,
-        "devise": "EUR"
+        "max": 343.3
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 260.6,
+        "median": 326.02,
+        "max": 343.3
       }
     },
     {
@@ -160,15 +227,27 @@
           "date": "2026-11-12",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%20obscur%205/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 3"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 1,
-        "min": 37.98,
-        "median": 37.98,
-        "max": 37.98,
-        "devise": "EUR"
+        "n": 0,
+        "n_ventes": 1,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 1,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "hors_gradees": true
       }
     },
     {
@@ -183,7 +262,11 @@
           "date": "2026-11-15",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%20obscur%206/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 9"
         },
         {
           "titre": "Carte Pokémon Ectoplasma obscur 6/105 FR Holo Néo Destiny tbe",
@@ -192,7 +275,9 @@
           "date": "2026-10-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%20obscur%206/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Ectoplasma Obscur 6/105 Néo Destiny Wizards Holo Rare FR",
@@ -201,7 +286,9 @@
           "date": "2026-09-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%20obscur%206/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Ectoplasma Obscur 6/105 Néo Destiny Holo Rare FR",
@@ -210,7 +297,9 @@
           "date": "2026-09-23",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%20obscur%206/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Ectoplasma Obscur 6/105 Néo Destiny Wizards Holo Rare FR",
@@ -219,7 +308,9 @@
           "date": "2026-09-09",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%20obscur%206/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Dark Gengar / Ectoplasma Obscur 6/105 – Neo Destiny – Holo – Vinta",
@@ -228,15 +319,31 @@
           "date": "2026-09-06",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Ectoplasma%20obscur%206/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 6,
+        "n": 5,
+        "n_ventes": 6,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 150.0,
-        "median": 394.495,
-        "max": 1536.7,
-        "devise": "EUR"
+        "median": 389.99,
+        "max": 491.2,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 5,
+        "n_ventes": 6,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 150.0,
+        "median": 389.99,
+        "max": 491.2,
+        "hors_gradees": true
       }
     },
     {
@@ -251,7 +358,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%20obscur%207/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Démolosse obscur 7/105 Holo Neo Destiny Exc",
@@ -260,7 +369,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%20obscur%207/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Démolosse Obscur 7/105 Holo Neo Destiny Wizards Français",
@@ -269,7 +380,9 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%20obscur%207/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Demolosse obscur 7/105 FR ccc 8 Holo Néo Destiny",
@@ -278,15 +391,33 @@
           "date": "2026-09-21",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=D%C3%A9molosse%20obscur%207/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "CCC 8"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 4,
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 101.0,
-        "median": 158.76999999999998,
-        "max": 599.0,
-        "devise": "EUR"
+        "median": 154.04,
+        "max": 163.5,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 101.0,
+        "median": 154.04,
+        "max": 163.5,
+        "hors_gradees": true
       }
     },
     {
@@ -301,7 +432,9 @@
           "date": "2026-11-03",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Porygon2%20obscur%208/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Porygon2 Obscur8/105NeoDest Wizards HoloRare LP Fr 2002 SWIRLS",
@@ -310,7 +443,9 @@
           "date": "2026-11-02",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Porygon2%20obscur%208/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "PORYGON 2 OBSCUR HOLO - CARTE POKÉMON 8/105 NEO DESTINY EDITION 2 FR",
@@ -319,15 +454,28 @@
           "date": "2026-09-14",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Porygon2%20obscur%208/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 19.0,
         "median": 94.3,
-        "max": 115.1,
-        "devise": "EUR"
+        "max": 115.1
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 19.0,
+        "median": 94.3,
+        "max": 115.1
       }
     },
     {
@@ -342,7 +490,9 @@
           "date": "2026-10-23",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cizayox%20obscur%209/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon: Cizayox obscur 9/105 Holo Neo Destiny 2002 FR GOOD SWIRL/SPIROULI",
@@ -351,15 +501,28 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cizayox%20obscur%209/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 57.04,
         "median": 58.45,
-        "max": 59.86,
-        "devise": "EUR"
+        "max": 59.86
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 57.04,
+        "median": 58.45,
+        "max": 59.86
       }
     },
     {
@@ -374,7 +537,9 @@
           "date": "2026-11-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%20obscur%2010/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Typhlosion obscur 10/105 Holo Neo Destiny Exc",
@@ -383,7 +548,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%20obscur%2010/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Typhlosion obscur 10/105 FR Holo Néo Destiny exc/nm",
@@ -392,7 +559,9 @@
           "date": "2026-10-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%20obscur%2010/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "PSA 8 2002 Pokemon Néo Destinée Typhlosion Sombre Holo 10/105",
@@ -401,15 +570,33 @@
           "date": "2026-09-14",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%20obscur%2010/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 4,
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 10.8,
-        "median": 95.495,
-        "max": 274.04,
-        "devise": "EUR"
+        "median": 89.99,
+        "max": 101.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 10.8,
+        "median": 89.99,
+        "max": 101.0,
+        "hors_gradees": true
       }
     },
     {
@@ -424,7 +611,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20obscur%2011/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokémon : Tyranocif obscur 11/105 Rare Holo Neo Destiny 2000 FR édition 1",
@@ -433,7 +622,9 @@
           "date": "2026-11-13",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20obscur%2011/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Tyranocif obscur 11/105 HOLO CCC 7 Neo Destiny Français",
@@ -442,7 +633,11 @@
           "date": "2026-10-25",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20obscur%2011/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "CCC 7"
         },
         {
           "titre": "Carte Pokémon : Tyranocif obscur 11/105 Rare Holo Neo Destiny 2000 FR",
@@ -451,7 +646,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20obscur%2011/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Rarissime Carte Pokémon FR Tyranocif Obscur 11/105 Holo - Néo Destiny Wizard",
@@ -460,15 +657,31 @@
           "date": "2026-09-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20obscur%2011/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 5,
+        "n": 4,
+        "n_ventes": 5,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 96.04,
-        "median": 180.0,
-        "max": 595.0,
-        "devise": "EUR"
+        "median": 155.5,
+        "max": 200.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 5,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 96.04,
+        "median": 155.5,
+        "max": 200.0,
+        "hors_gradees": true
       }
     },
     {
@@ -483,7 +696,9 @@
           "date": "2026-11-16",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arcanin%20lumineux%2012/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Arcanin lumineux 12/105 Holo Neo Destiny Exc",
@@ -492,7 +707,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arcanin%20lumineux%2012/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon 12/105 Arcanin Lumineux Holo Néo Destiny Wizard FR",
@@ -501,7 +718,9 @@
           "date": "2026-11-13",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arcanin%20lumineux%2012/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon 12/105 Arcanin Lumineux Holo Néo Destiny Wizard FR",
@@ -510,7 +729,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arcanin%20lumineux%2012/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon 12/105 Arcanin Lumineux Holo Néo Destiny Wizard FR",
@@ -519,15 +740,28 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arcanin%20lumineux%2012/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 5,
+        "n_ventes": 5,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 63.0,
         "median": 91.04,
-        "max": 464.63,
-        "devise": "EUR"
+        "max": 464.63
+      },
+      "stats_6m": {
+        "n": 5,
+        "n_ventes": 5,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 63.0,
+        "median": 91.04,
+        "max": 464.63
       }
     },
     {
@@ -542,7 +776,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Azumarill lumineux 13/105 Holo Neo Destiny Exc",
@@ -551,7 +787,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Azumarill Lumineux 13/105 Holo Neo Destiny Wizards ( ita )",
@@ -560,7 +798,9 @@
           "date": "2026-10-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "IT"
+          "langue_titre": "IT",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Azumarill lumineux 13/105 FR Holo",
@@ -569,7 +809,9 @@
           "date": "2026-10-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Light Azumarill 13/105 Holographic Pokemon Card",
@@ -578,7 +820,9 @@
           "date": "2026-10-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Wizards Azumarill lumineux 13/105 Neo Destiny 2002 FR Holo PCA 7",
@@ -587,7 +831,11 @@
           "date": "2026-09-30",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PCA 7"
         },
         {
           "titre": "Carte Pokémon Azumarill lumineux 13/105 Neo Destiny FR 2002 Holo PCA 9",
@@ -596,7 +844,11 @@
           "date": "2026-09-22",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PCA 9"
         },
         {
           "titre": "2002 Pokemon FRENCH Unlimited Neo Destiny Azumarill Lumineux Holo 13/105 PSA 6",
@@ -605,15 +857,33 @@
           "date": "2026-09-17",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%20lumineux%2013/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 6"
         }
       ],
+      "ventes_gradees": 3,
       "stats": {
-        "n": 8,
+        "n": 5,
+        "n_ventes": 8,
+        "ventes_gradees": 3,
+        "devise": "EUR",
         "min": 16.14,
-        "median": 24.575,
-        "max": 81.04,
-        "devise": "EUR"
+        "median": 20.43,
+        "max": 62.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 5,
+        "n_ventes": 8,
+        "ventes_gradees": 3,
+        "devise": "EUR",
+        "min": 16.14,
+        "median": 20.43,
+        "max": 62.0,
+        "hors_gradees": true
       }
     },
     {
@@ -628,7 +898,11 @@
           "date": "2026-11-20",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20lumineux%2014/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         },
         {
           "titre": "Carte Pokémon - Dracolosse lumineux - Holo - Neo Destiny - 14/105 - FR",
@@ -637,7 +911,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20lumineux%2014/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon DRACOLOSSE LUMINEUX - Holo Néo Destiny FR - 14/105",
@@ -646,15 +922,31 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20lumineux%2014/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 3,
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 57.04,
-        "median": 249.98,
-        "max": 1290.0,
-        "devise": "EUR"
+        "median": 153.51,
+        "max": 249.98,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 57.04,
+        "median": 153.51,
+        "max": 249.98,
+        "hors_gradees": true
       }
     },
     {
@@ -669,556 +961,1109 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Togetic%20lumineux%2015/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 112.09,
         "median": 112.09,
-        "max": 112.09,
-        "devise": "EUR"
+        "max": 112.09
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 112.09,
+        "median": 112.09,
+        "max": 112.09
       }
     },
     {
       "n": 16,
       "nom": "Énergie Miracle",
       "numero": "16/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 17,
       "nom": "Migalos obscur",
       "numero": "17/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 18,
       "nom": "Volcaropod obscur",
       "numero": "18/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 19,
       "nom": "Amonistar obscur",
       "numero": "19/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 20,
       "nom": "Roigada obscur",
       "numero": "20/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 21,
       "nom": "Ursaring obscur",
       "numero": "21/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 22,
       "nom": "Draco lumineux",
       "numero": "22/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 23,
       "nom": "Lanturn lumineux",
       "numero": "23/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 24,
       "nom": "Coxyclaque lumineux",
       "numero": "24/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 25,
       "nom": "Mackogneur lumineux",
       "numero": "25/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 26,
       "nom": "Cochignon lumineux",
       "numero": "26/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 27,
       "nom": "Zarbi G",
       "numero": "27/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 28,
       "nom": "Zarbi H",
       "numero": "28/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 29,
       "nom": "Zarbi W",
       "numero": "29/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 30,
       "nom": "Zarbi X",
       "numero": "30/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 31,
       "nom": "Leveinard",
       "numero": "31/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 32,
       "nom": "Crocrodil obscur",
       "numero": "32/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 33,
       "nom": "Noadkoko obscur",
       "numero": "33/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 34,
       "nom": "Lainergie obscur",
       "numero": "34/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 35,
       "nom": "Foretress obscur",
       "numero": "35/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 36,
       "nom": "Spectrum obscur",
       "numero": "36/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 37,
       "nom": "Amonita obscur",
       "numero": "37/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 38,
       "nom": "Ymphect obscur",
       "numero": "38/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 39,
       "nom": "Feurisson obscur",
       "numero": "39/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 40,
       "nom": "Grodoudou obscur",
       "numero": "40/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 41,
       "nom": "Scarhino",
       "numero": "41/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 42,
       "nom": "Kicklee",
       "numero": "42/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 43,
       "nom": "Malosse",
       "numero": "43/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 44,
       "nom": "Rondoudou",
       "numero": "44/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 45,
       "nom": "Lamantine lumineux",
       "numero": "45/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 46,
       "nom": "Pyroli lumineux",
       "numero": "46/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 47,
       "nom": "Akwakwak lumineux",
       "numero": "47/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 48,
       "nom": "Voltali lumineux",
       "numero": "48/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 49,
       "nom": "Machopeur lumineux",
       "numero": "49/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 50,
       "nom": "Feunard lumineux",
       "numero": "50/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 51,
       "nom": "Flagadoss lumineux",
       "numero": "51/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 52,
       "nom": "Aquali lumineux",
       "numero": "52/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 53,
       "nom": "Aéromite lumineux",
       "numero": "53/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 54,
       "nom": "Grodoudou lumineux",
       "numero": "54/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 55,
       "nom": "Insécateur",
       "numero": "55/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 56,
       "nom": "Togepi",
       "numero": "56/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 57,
       "nom": "Zarbi C",
       "numero": "57/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 58,
       "nom": "Zarbi P",
       "numero": "58/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 59,
       "nom": "Zarbi Q",
       "numero": "59/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 60,
       "nom": "Zarbi Z",
       "numero": "60/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 61,
       "nom": "Héricendre",
       "numero": "61/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 62,
       "nom": "Octillery obscur",
       "numero": "62/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 63,
       "nom": "Minidraco",
       "numero": "63/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 64,
       "nom": "Noeunoeuf (Noeufnoeuf)",
       "numero": "64/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 65,
       "nom": "Fantominus",
       "numero": "65/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 66,
       "nom": "Girafarig",
       "numero": "66/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 67,
       "nom": "Scorplane",
       "numero": "67/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 68,
       "nom": "Caninos",
       "numero": "68/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 69,
       "nom": "Tygnon",
       "numero": "69/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 70,
       "nom": "Embrylex",
       "numero": "70/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 71,
       "nom": "Coxy",
       "numero": "71/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 72,
       "nom": "Héliatronc lumineux",
       "numero": "72/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 73,
       "nom": "Machoc",
       "numero": "73/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 74,
       "nom": "Démanta",
       "numero": "74/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 75,
       "nom": "Wattouat",
       "numero": "75/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 76,
       "nom": "Phanpy",
       "numero": "76/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 77,
       "nom": "Pomdepik",
       "numero": "77/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 78,
       "nom": "Porygon",
       "numero": "78/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 79,
       "nom": "Psykokwak",
       "numero": "79/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 80,
       "nom": "Rémoraid",
       "numero": "80/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 81,
       "nom": "Otaria",
       "numero": "81/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 82,
       "nom": "Limagma",
       "numero": "82/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 83,
       "nom": "Tournegrin",
       "numero": "83/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 84,
       "nom": "Marcacrin",
       "numero": "84/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 85,
       "nom": "Kaiminus",
       "numero": "85/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 86,
       "nom": "Zarbi L",
       "numero": "86/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 87,
       "nom": "Zarbi S",
       "numero": "87/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 88,
       "nom": "Zarbi T",
       "numero": "88/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 89,
       "nom": "Zarbi V",
       "numero": "89/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 90,
       "nom": "Mimitoss",
       "numero": "90/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 91,
       "nom": "Goupix",
       "numero": "91/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 92,
       "nom": "Stade des terres brisées",
       "numero": "92/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 93,
       "nom": "Multi expédition",
       "numero": "93/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 94,
       "nom": "L'invention du faux professeur Chen",
       "numero": "94/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 95,
       "nom": "Tour Radio",
       "numero": "95/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 96,
       "nom": "Machine à ondes cérébrales",
       "numero": "96/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 97,
       "nom": "Griffes de défense",
       "numero": "97/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 98,
       "nom": "Amplificateur d'Énergie",
       "numero": "98/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 99,
       "nom": "Stade Énergie",
       "numero": "99/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 100,
       "nom": "Stade de la chance",
       "numero": "100/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 101,
       "nom": "Loupe",
       "numero": "101/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 102,
       "nom": "Test de personnalité des Pokémon",
       "numero": "102/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 103,
       "nom": "Mauvaises actions des Team Rocket",
       "numero": "103/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 104,
       "nom": "Poudre soin",
       "numero": "104/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 105,
       "nom": "Courrier de Léo",
       "numero": "105/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 106,
@@ -1232,7 +2077,11 @@
           "date": "2026-11-29",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Celebi%20Brillant%20106/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PCA 9.5"
         },
         {
           "titre": "Celebi brillant 106/105 PV 50 Holo FR Neo Destiny Carte Pokémon JCC",
@@ -1241,7 +2090,9 @@
           "date": "2026-11-27",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Celebi%20Brillant%20106/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Nintendo Pokémon JCC Celebi brillant 106/105 FR Holo PV 50 Neo Destiny 2000",
@@ -1250,7 +2101,9 @@
           "date": "2026-10-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Celebi%20Brillant%20106/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Nintendo Pokémon JCC Celebi brillant 106/105 FR Holo PV 50 Neo Destiny 2000",
@@ -1259,15 +2112,31 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Celebi%20Brillant%20106/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 4,
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 28.0,
-        "median": 35.51,
+        "median": 30.52,
         "max": 41.26,
-        "devise": "EUR"
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 28.0,
+        "median": 30.52,
+        "max": 41.26,
+        "hors_gradees": true
       }
     },
     {
@@ -1282,7 +2151,11 @@
           "date": "2026-11-26",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20Brillant%20107/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 5"
         },
         {
           "titre": "Carte Pokemon Dracaufeu Brillant 107/105 Holo Neo Destiny BECKETT BGS 8",
@@ -1291,7 +2164,11 @@
           "date": "2026-11-15",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20Brillant%20107/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "BGS 8"
         },
         {
           "titre": "Carte Pokemon Dracaufeu Brillant 107/105 Holo Neo Destiny Edition 1 HP",
@@ -1300,7 +2177,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20Brillant%20107/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Dracaufeu brillant 107/105 Neo Destiny FR – Shining Charizard Pokémon",
@@ -1309,22 +2188,44 @@
           "date": "2026-09-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20Brillant%20107/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 2,
       "stats": {
-        "n": 4,
+        "n": 2,
+        "n_ventes": 4,
+        "ventes_gradees": 2,
+        "devise": "EUR",
         "min": 259.66,
-        "median": 1526.85,
+        "median": 1334.83,
         "max": 2410.0,
-        "devise": "EUR"
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 4,
+        "ventes_gradees": 2,
+        "devise": "EUR",
+        "min": 259.66,
+        "median": 1334.83,
+        "max": 2410.0,
+        "hors_gradees": true
       }
     },
     {
       "n": 108,
       "nom": "Kabutops Brillant",
       "numero": "108/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 109,
@@ -1338,15 +2239,28 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mewtwo%20Brillant%20109/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 260.7,
         "median": 260.7,
-        "max": 260.7,
-        "devise": "EUR"
+        "max": 260.7
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 260.7,
+        "median": 260.7,
+        "max": 260.7
       }
     },
     {
@@ -1361,7 +2275,11 @@
           "date": "2026-10-28",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Noarfang%20Brillant%20110/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "BGS 9.5"
         },
         {
           "titre": "Carte Pokemon Noarfang Brillant 110/105 HOLO Neo Destiny Edition 2 NM",
@@ -1370,22 +2288,44 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Noarfang%20Brillant%20110/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 2,
+        "n": 1,
+        "n_ventes": 2,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 1151.0,
-        "median": 1241.3400000000001,
-        "max": 1331.68,
-        "devise": "EUR"
+        "median": 1151.0,
+        "max": 1151.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 2,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 1151.0,
+        "median": 1151.0,
+        "max": 1151.0,
+        "hors_gradees": true
       }
     },
     {
       "n": 111,
       "nom": "Raichu Brillant",
       "numero": "111/105",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 112,
@@ -1399,7 +2339,9 @@
           "date": "2026-11-05",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%20Brillant%20112/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Steelix Brillant 112/105 Holo Neo Destiny Exc",
@@ -1408,7 +2350,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%20Brillant%20112/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Steelix Brillant 112/105 HOLO Neo Destiny Edition 2 Exc.",
@@ -1417,15 +2361,28 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%20Brillant%20112/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 208.7,
         "median": 369.0,
-        "max": 566.63,
-        "devise": "EUR"
+        "max": 566.63
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 208.7,
+        "median": 369.0,
+        "max": 566.63
       }
     },
     {
@@ -1440,7 +2397,9 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20Brillant%20113/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Shining Tyranitar 113/105 Holo - Pokémon Neo Destiny PCA 3",
@@ -1449,7 +2408,11 @@
           "date": "2026-10-09",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20Brillant%20113/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PCA 3"
         },
         {
           "titre": "Carte Pokemon Tyranocif Brillant 113/105 HOLO Neo Destiny Edition 2 Exc.",
@@ -1458,20 +2421,38 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tyranocif%20Brillant%20113/105&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-destiny&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 3,
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 156.04,
-        "median": 617.68,
+        "median": 485.56,
         "max": 815.09,
-        "devise": "EUR"
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 156.04,
+        "median": 485.56,
+        "max": 815.09,
+        "hors_gradees": true
       }
     }
   ],
   "dates_ventes": {
     "de": "2026-09-06",
     "a": "2026-11-30"
-  }
+  },
+  "cumulatif": true,
+  "ventes_gradees": 15
 }

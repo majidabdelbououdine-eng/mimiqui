@@ -105,6 +105,7 @@ header.site{border-bottom:3px solid var(--ink);background:#111;color:#fff;positi
 }
 .ep-dep-in{padding:0 8px 8px;display:grid;gap:4px;color:#111}
 .ep-dep-in p{margin:0}
+.ep-grade{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:0 5px;border:1px solid #7a4a00;background:#fff4d6;color:#5a3400;border-radius:4px;vertical-align:middle;margin-right:4px}
 .ep-lang{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:0 5px;border:1px solid var(--ink);border-radius:4px;vertical-align:middle}
 .ep-ventes{margin:4px 0;padding-left:1.1rem}
 .ep-ventes li{margin:0 0 4px}
@@ -124,7 +125,7 @@ header.site{border-bottom:3px solid var(--ink);background:#111;color:#fff;positi
     <h1>Neo Destiny</h1>
     <p>Les 113 cartes de la série Neo Destiny, édition française. Pokécardex liste 105 cartes numérotées de 1/105 à 105/105, plus huit cartes secrètes : 106/105 Celebi Brillant, 107/105 Dracaufeu Brillant, 108/105 Kabutops Brillant, 109/105 Mewtwo Brillant, 110/105 Noarfang Brillant, 111/105 Raichu Brillant, 112/105 Steelix Brillant et 113/105 Tyranocif Brillant. Noms, numéros, raretés et images proviennent uniquement de Pokécardex. Aucune date d’édition n’est indiquée sur cette page source, elle n’est donc pas reprise ici.</p>
     <p class="ep-src">Source des cartes : <a href="https://www.pokecardex.com/series/N4" target="_blank" rel="noopener">Pokécardex, série Neo Destiny (N4)</a>. Images : scans Pokécardex. Cotes Cardmarket (tendance, prix moyen, « De ») via TCGdex, mises à jour le 3 décembre 2026, avec un lien vers la fiche produit Cardmarket.</p>
-    <p class="ep-src" id="note-ventes-ebay">Ventes eBay : source eBay.fr ventes terminées, relevé le 3/12/2026, couverture du 5 septembre au 3 décembre 2026. Chaque carte a une archive pliable (nombre, min / médiane / max, liste avec langue) et un lien « Ventes terminées ». Aucune vente n’a été inventée.</p>
+    <p class="ep-src" id="note-ventes-ebay">Ventes eBay : archive permanente et cumulative (source eBay.fr, ventes terminées). Les relevés s’ajoutent sans rien retirer. Toutes les raretés ont une archive pliable (historique complet, plus récente d’abord, statistiques sur tout l’historique et sur les 6 derniers mois). Les ventes gradées sont indiquées à part et exclues des prix bruts. Chaque carte a un lien « Ventes terminées ». Aucune vente n’a été inventée.</p>
     <p class="ep-avis" role="note"><strong>Avant tout achat, regardez bien la carte et son état (photos, bords, coins, surface).</strong></p>
   </header>
   <div class="ep-bar">
@@ -157,7 +158,7 @@ header.site{border-bottom:3px solid var(--ink);background:#111;color:#fff;positi
 @media (max-width:520px){.cookie-info{flex-direction:column;align-items:stretch}}
 </style>
 
-<script src="data-neo-destiny-ventes.js?v=20261203e"></script>
+<script src="data-neo-destiny-ventes.js?v=20261203h"></script>
 <script>
 (function(){
   var CAMP=("5339"+"225196");
@@ -196,31 +197,80 @@ header.site{border-bottom:3px solid var(--ink);background:#111;color:#fff;positi
     h+="</p>";
     return h;
   }
+  function cutoff6m(){
+    var d=new Date();
+    var m=d.getMonth()-6, y=d.getFullYear();
+    if(m<0){m+=12;y-=1;}
+    var day=d.getDate();
+    var dt=new Date(y,m,day);
+    if(dt.getMonth()!==m) dt=new Date(y,m+1,0);
+    var mm=String(dt.getMonth()+1).padStart(2,"0"), dd=String(dt.getDate()).padStart(2,"0");
+    return dt.getFullYear()+"-"+mm+"-"+dd;
+  }
+  function prixBruts(ventes, depuis){
+    var t=[];
+    (ventes||[]).forEach(function(v){
+      if(depuis && (!v.date || v.date<depuis)) return;
+      if(v.gradee) return;
+      if(v.prix===null||v.prix===undefined||v.prix==="") return;
+      var x=Number(v.prix);
+      if(!isNaN(x)) t.push(x);
+    });
+    return t;
+  }
+  function statsPrix(vals){
+    if(!vals||!vals.length) return null;
+    var a=vals.slice().sort(function(x,y){return x-y;});
+    var n=a.length, med;
+    if(n%2) med=a[(n-1)/2];
+    else med=(a[n/2-1]+a[n/2])/2;
+    return {n:n,min:a[0],median:med,max:a[n-1]};
+  }
+  function ligneVente(v){
+    var lang=v.langue_titre&&v.langue_titre!=="non précisée"?v.langue_titre:"";
+    var flag=lang?'<span class="ep-lang">'+e(lang)+'</span> ':'';
+    var grade=v.gradee?('<span class="ep-grade">gradée'+(v.grade?(' '+e(v.grade)):'')+'</span> '):'';
+    var montant=(v.prix!==null&&v.prix!==undefined&&v.prix!=="")?eur(v.prix):(v.prix||"");
+    var ligne=flag+grade+'<span class="ep-v-titre">'+e(v.titre||"Vente")+'</span> — '+montant+(v.date?" · "+e(v.date):"")+(v.etat?" · "+e(v.etat):"");
+    if(v.lien) return '<li><a href="'+e(v.lien)+'" target="_blank" rel="sponsored noopener">'+ligne+'</a></li>';
+    return '<li>'+ligne+'</li>';
+  }
   function blocVentes(c){
-    var a=V[c.n], nb=(a&&a.ventes)?a.ventes.length:0;
+    var a=V[c.n];
+    if(!a && c.numero){
+      for(var k in V){ if(V[k]&&V[k].numero===c.numero){a=V[k];break;} }
+    }
+    var ventes=(a&&a.ventes)?a.ventes.slice():[];
+    ventes.sort(function(x,y){return String(y.date||"").localeCompare(String(x.date||""));});
+    var nb=ventes.length;
     var h="";
+    var cut=cutoff6m();
     if(nb===0){
-      h='<p>Aucune vente archivée pour les 6 derniers mois.</p>';
-      h+='<p>'+e(ARCH.note||"Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement pour l’instant.")+'</p>';
+      h='<p>Aucune vente relevée pour l’instant.</p>';
+      if(a&&a.note) h+='<p>'+e(a.note)+'</p>';
+      h+='<p>'+e(ARCH.note||"Source : eBay.fr ventes terminées. Archive permanente et cumulative.")+'</p>';
       h+='<p><a href="'+ebayUrl(c,true)+'" target="_blank" rel="sponsored noopener">Ventes terminées sur eBay</a></p>';
     } else {
-      var s=a.stats||null;
-      h='<p>'+nb+' vente'+(nb>1?"s":"")+' archivée'+(nb>1?"s":"")+' (eBay.fr, relevé le 3/12/2026, couverture du 5 septembre au 3 décembre 2026).</p>';
-      if(s&&s.n){
-        h+='<p>Min <strong>'+eur(s.min)+'</strong> · médiane <strong>'+eur(s.median)+'</strong> · max <strong>'+eur(s.max)+'</strong></p>';
+      var gcount=ventes.filter(function(v){return v.gradee;}).length;
+      var all=statsPrix(prixBruts(ventes,null));
+      var last=ventes.filter(function(v){return v.date&&v.date>=cut;});
+      var s6=statsPrix(prixBruts(ventes,cut));
+      var g6=last.filter(function(v){return v.gradee;}).length;
+      h='<p>'+nb+' vente'+(nb>1?"s":"")+' archivée'+(nb>1?"s":"")+' (historique complet, plus récente d’abord).</p>';
+      if(a&&a.note) h+='<p>'+e(a.note)+'</p>';
+      if(all){
+        h+='<p>Historique : min <strong>'+eur(all.min)+'</strong> · médiane <strong>'+eur(all.median)+'</strong> · max <strong>'+eur(all.max)+'</strong> <span class="ep-src">('+all.n+' prix brut'+(all.n>1?"s":"")+(gcount?(", hors "+gcount+" vente"+(gcount>1?"s":"")+" gradée"+(gcount>1?"s":"")):"")+")</span></p>";
+      }
+      if(s6){
+        h+='<p>6 derniers mois : min <strong>'+eur(s6.min)+'</strong> · médiane <strong>'+eur(s6.median)+'</strong> · max <strong>'+eur(s6.max)+'</strong> <span class="ep-src">('+s6.n+' prix brut'+(s6.n>1?"s":"")+" / "+last.length+" vente"+(last.length>1?"s":"")+(g6?(", hors "+g6+" gradée"+(g6>1?"s":"")):"")+")</span></p>";
+      } else {
+        h+='<p>6 derniers mois : aucune vente relevée sur cette période.</p>';
       }
       h+='<ul class="ep-ventes">';
-      a.ventes.forEach(function(v){
-        var lang=v.langue_titre&&v.langue_titre!=="non précisée"?v.langue_titre:"";
-        var flag=lang?'<span class="ep-lang">'+e(lang)+'</span> ':'';
-        var montant=(v.prix!==null&&v.prix!==undefined&&v.prix!=="")?eur(v.prix):(v.prix||"");
-        var ligne=flag+'<span class="ep-v-titre">'+e(v.titre||"Vente")+'</span> — '+montant+(v.date?" · "+e(v.date):"")+(v.etat?" · "+e(v.etat):"");
-        if(v.lien) h+='<li><a href="'+e(v.lien)+'" target="_blank" rel="sponsored noopener">'+ligne+'</a></li>';
-        else h+='<li>'+ligne+'</li>';
-      });
+      ventes.forEach(function(v){ h+=ligneVente(v); });
       h+='</ul><p><a href="'+ebayUrl(c,true)+'" target="_blank" rel="sponsored noopener">Toutes les ventes terminées sur eBay</a></p>';
     }
-    return '<details class="ep-dep"><summary>Ventes des 6 derniers mois ('+nb+')</summary><div class="ep-dep-in">'+h+'</div></details>';
+    return '<details class="ep-dep"><summary>Ventes eBay ('+nb+')</summary><div class="ep-dep-in">'+h+'</div></details>';
   }
   var q=document.getElementById("ep-q");
   var r=document.getElementById("ep-r");
@@ -274,7 +324,7 @@ header.site{border-bottom:3px solid var(--ink);background:#111;color:#fff;positi
 })();
 </script>
 <script>(function(){var b=document.getElementById("cookie-info");if(!b)return;var k="coin-mimiqui-info-cookies",vu=false;try{vu=localStorage.getItem(k)==="1"}catch(e){}if(!vu)b.hidden=false;document.getElementById("cookie-ok").addEventListener("click",function(){b.hidden=true;try{localStorage.setItem(k,"1")}catch(e){}});})();</script>
-<script src="site-commun.js?v=20261203f" defer></script>
+<script src="site-commun.js?v=20261203h" defer></script>
 <p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affiliés</a> &middot; <a href="mentions-legales.html">Mentions légales</a></p>
 <style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style>
 </body></html>

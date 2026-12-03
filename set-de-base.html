@@ -16,6 +16,8 @@
 @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format("woff2")}
+.ep-grade{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:0 5px;border:1px solid #7a4a00;background:#fff4d6;color:#5a3400;border-radius:4px;vertical-align:middle;margin-right:4px}
+.ep-ventes{margin:0.4rem 0 0.2rem;padding-left:1.1rem}
 </style>
 <style>
 /* Page cookies et vie privée : colonne de lecture */
@@ -284,34 +286,65 @@ function liensEbay(c){
 }
 function dep(c){
   var o=VE[c.n], nb=o?(o.brut.length+o.grade.length):0, h;
+  function isoDe(fr){
+    var m=String(fr||"").match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    return m? (m[3]+"-"+m[2]+"-"+m[1]) : String(fr||"");
+  }
+  function cutoff6m(){
+    var d=new Date();
+    var m=d.getMonth()-6, y=d.getFullYear();
+    if(m<0){m+=12;y-=1;}
+    var day=d.getDate();
+    var dt=new Date(y,m,day);
+    if(dt.getMonth()!==m) dt=new Date(y,m+1,0);
+    var mm=String(dt.getMonth()+1).padStart(2,"0"), dd=String(dt.getDate()).padStart(2,"0");
+    return dt.getFullYear()+"-"+mm+"-"+dd;
+  }
   if(!nb){
-    h='<p>Aucune vente relevée</p><p><a href="'+ebaySold(c)+'" target="_blank" rel="sponsored noopener">Voir les ventes terminées sur eBay</a></p>';
-    return '<details class="ep-dep"><summary>Ventes eBay relevées (0)</summary><div class="ep-dep-in">'+h+'</div></details>';
+    h='<p>Aucune vente relevée pour l’instant.</p><p><a href="'+ebaySold(c)+'" target="_blank" rel="sponsored noopener">Ventes terminées sur eBay</a></p>';
+    return '<details class="ep-dep"><summary>Ventes eBay (0)</summary><div class="ep-dep-in">'+h+'</div></details>';
   }
-  var b=o.brut.slice().sort(function(x,y){return y.p-x.p});
-  var L=function(x){return '<a href="'+x.u+'" target="_blank" rel="sponsored noopener">'+fpMontant(x.p,x.dev)+'</a> <small>('+x.d+(x.ed&&x.ed!=="?"?" · "+(x.ed==="1st"?"1re éd.":x.ed==="unl"?"illimité":x.ed):"")+')</small>'};
-  h='<p>'+nb+' vente'+(nb>1?'s':'')+' relevée'+(nb>1?'s':'')+' · chaque montant dans sa devise (USD ou €), sans conversion</p>';
-  if(b.length){
-    var dates=b.map(function(x){return x.d}).sort(function(x,y){return x.split("/").reverse().join("")<y.split("/").reverse().join("")?-1:1});
-    var fromto=dates.filter(function(x,i,a){return i===0||i===a.length-1}).join(" au ");
-    if(b.length>1) h+='<p>'+b.length+' ventes non gradées'+(fromto?' · '+fromto:'')+'</p>';
-    var byDev={};
-    b.forEach(function(x){var d=String(x.dev||"USD").toUpperCase();(byDev[d]=byDev[d]||[]).push(x);});
-    var devs=Object.keys(byDev);
-    devs.forEach(function(d){
-      var g=byDev[d].slice().sort(function(x,y){return y.p-x.p});
-      var tag=devs.length>1?(" ("+d+")"):"";
-      if(g.length===1) h+='<p>Prix (non gradée'+tag+') : '+L(g[0])+'</p>';
-      else h+='<p>Plus haut'+tag+' : '+L(g[0])+'</p><p>Plus bas'+tag+' : '+L(g[g.length-1])+'</p>';
+  var all=[];
+  (o.brut||[]).forEach(function(x){ all.push({p:x.p,d:x.d,iso:isoDe(x.d),u:x.u,dev:x.dev,ed:x.ed}); });
+  (o.grade||[]).forEach(function(x){ all.push({p:x.p,d:x.d,iso:isoDe(x.d),u:x.u,dev:x.dev,ed:x.ed,g:x.g,gradee:true}); });
+  all.sort(function(a,b){return String(b.iso||"").localeCompare(String(a.iso||""));});
+  var cut=cutoff6m();
+  function statsParDevise(list){
+    var by={};
+    list.forEach(function(x){ if(x.gradee) return; var d=String(x.dev||"USD").toUpperCase(); (by[d]=by[d]||[]).push(Number(x.p)); });
+    return by;
+  }
+  function fmtStats(by, label, extra){
+    var keys=Object.keys(by), s="";
+    keys.forEach(function(d){
+      var a=by[d].slice().sort(function(x,y){return x-y;});
+      if(!a.length) return;
+      var n=a.length, med=n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2;
+      var tag=keys.length>1?(" ("+d+")"):"";
+      s+='<p>'+label+tag+' : min <strong>'+fpMontant(a[0],d)+'</strong> · médiane <strong>'+fpMontant(med,d)+'</strong> · max <strong>'+fpMontant(a[n-1],d)+'</strong> <span class="ep-src">('+n+' prix brut'+(n>1?"s":"")+(extra||"")+")</span></p>";
     });
+    return s;
   }
-  o.grade.slice().sort(function(x,y){return y.p-x.p}).forEach(function(g){
-    h+='<p><span class="ep-gr">'+String(g.g||"Gradée").replace(/[&<>"]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]})+'</span> '+L(g)+'</p>';
-  });
-  h+='<p><small>Source : eBay (ventes terminées relevées)</small></p>';
+  var gcount=all.filter(function(x){return x.gradee;}).length;
+  var last=all.filter(function(x){return x.iso&&x.iso>=cut;});
+  var g6=last.filter(function(x){return x.gradee;}).length;
+  h='<p>'+nb+' vente'+(nb>1?"s":"")+' archivée'+(nb>1?"s":"")+' (historique complet, plus récente d’abord). Chaque montant reste dans sa devise, sans conversion.</p>';
+  h+=fmtStats(statsParDevise(all), "Historique", gcount?(", hors "+gcount+" vente"+(gcount>1?"s":"")+" gradée"+(gcount>1?"s":"")):"");
+  var s6=fmtStats(statsParDevise(last), "6 derniers mois", g6?(", hors "+g6+" gradée"+(g6>1?"s":"")):"");
+  h+=s6||'<p>6 derniers mois : aucune vente relevée sur cette période.</p>';
+  var L=function(x){
+    var grade=x.gradee?('<span class="ep-grade">gradée'+(x.g?(' '+String(x.g).replace(/[&<>"]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]})):'')+'</span> '):'';
+    var ed=(x.ed&&x.ed!=="?"?(" · "+(x.ed==="1st"?"1re éd.":x.ed==="unl"?"illimité":x.ed)):"");
+    return grade+'<a href="'+x.u+'" target="_blank" rel="sponsored noopener">'+fpMontant(x.p,x.dev)+'</a> <small>('+x.d+ed+')</small>';
+  };
+  h+='<ul class="ep-ventes">';
+  all.forEach(function(x){ h+='<li>'+L(x)+'</li>'; });
+  h+='</ul>';
+  h+='<p><small>Source : eBay (ventes terminées relevées). Archive permanente et cumulative.</small></p>';
   h+='<p><a href="'+ebaySold(c)+'" target="_blank" rel="sponsored noopener">Toutes les ventes terminées sur eBay</a></p>';
-  return '<details class="ep-dep"><summary>Ventes eBay relevées ('+nb+')</summary><div class="ep-dep-in">'+h+'</div></details>';
+  return '<details class="ep-dep"><summary>Ventes eBay ('+nb+')</summary><div class="ep-dep-in">'+h+'</div></details>';
 }
+
 var C=[{"n":"001","nom":"Alakazam","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/1/low.webp","dex":65},{"n":"002","nom":"Tortank","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/2/low.webp","dex":9},{"n":"003","nom":"Leveinard","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/3/low.webp","dex":113},{"n":"004","nom":"Dracaufeu","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/4/low.webp","dex":6},{"n":"005","nom":"Mélofée","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/5/low.webp","dex":35},{"n":"006","nom":"Léviator","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/6/low.webp","dex":130},{"n":"007","nom":"Tygnon","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/7/low.webp","dex":107},{"n":"008","nom":"Mackogneur","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/8/low.webp","dex":68},{"n":"009","nom":"Magnéton","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/9/low.webp","dex":82},{"n":"010","nom":"Mewtwo","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/10/low.webp","dex":150},{"n":"011","nom":"Nidoking","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/11/low.webp","dex":34},{"n":"012","nom":"Feunard","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/12/low.webp","dex":38},{"n":"013","nom":"Tartard","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/13/low.webp","dex":62},{"n":"014","nom":"Raichu","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/14/low.webp","dex":26},{"n":"015","nom":"Florizarre","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/15/low.webp","dex":3},{"n":"016","nom":"Électhor","r":"Holographique rare","img":"https://assets.tcgdex.net/fr/base/base1/16/low.webp","dex":145},{"n":"017","nom":"Dardargnan","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/17/low.webp","dex":15},{"n":"018","nom":"Draco","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/18/low.webp","dex":148},{"n":"019","nom":"Triopikeur","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/19/low.webp","dex":51},{"n":"020","nom":"Élektek","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/20/low.webp","dex":125},{"n":"021","nom":"Électrode","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/21/low.webp","dex":101},{"n":"022","nom":"Roucoups","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/22/low.webp","dex":17},{"n":"023","nom":"Arcanin","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/23/low.webp","dex":59},{"n":"024","nom":"Reptincel","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/24/low.webp","dex":5},{"n":"025","nom":"Lamantine","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/25/low.webp","dex":87},{"n":"026","nom":"Minidraco","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/26/low.webp","dex":147},{"n":"027","nom":"Canarticho","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/27/low.webp","dex":83},{"n":"028","nom":"Caninos","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/28/low.webp","dex":58},{"n":"029","nom":"Spectrum","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/29/low.webp","dex":93},{"n":"030","nom":"Herbizarre","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/30/low.webp","dex":2},{"n":"031","nom":"Lippoutou","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/31/low.webp","dex":124},{"n":"032","nom":"Kadabra","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/32/low.webp","dex":64},{"n":"033","nom":"Coconfort","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/33/low.webp","dex":14},{"n":"034","nom":"Machopeur","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/34/low.webp","dex":67},{"n":"035","nom":"Magicarpe","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/35/low.webp","dex":129},{"n":"036","nom":"Magmar","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/36/low.webp","dex":126},{"n":"037","nom":"Nidorino","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/37/low.webp","dex":33},{"n":"038","nom":"Têtarte","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/38/low.webp","dex":61},{"n":"039","nom":"Porygon","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/39/low.webp","dex":137},{"n":"040","nom":"Rattatac","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/40/low.webp","dex":20},{"n":"041","nom":"Otaria","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/41/low.webp","dex":86},{"n":"042","nom":"Carabaffe","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/42/low.webp","dex":8},{"n":"043","nom":"Abra","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/43/low.webp","dex":63},{"n":"044","nom":"Bulbizarre","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/44/low.webp","dex":1},{"n":"045","nom":"Chenipan","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/45/low.webp","dex":10},{"n":"046","nom":"Salamèche","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/46/low.webp","dex":4},{"n":"047","nom":"Taupiqueur","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/47/low.webp","dex":50},{"n":"048","nom":"Doduo","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/48/low.webp","dex":84},{"n":"049","nom":"Soporifik","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/49/low.webp","dex":96},{"n":"050","nom":"Fantominus","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/50/low.webp","dex":92},{"n":"051","nom":"Smogo","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/51/low.webp","dex":109},{"n":"052","nom":"Machoc","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/52/low.webp","dex":66},{"n":"053","nom":"Magnéti","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/53/low.webp","dex":81},{"n":"054","nom":"Chrysacier","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/54/low.webp","dex":11},{"n":"055","nom":"Nidoran ♂","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/55/low.webp","dex":32},{"n":"056","nom":"Onix","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/56/low.webp","dex":95},{"n":"057","nom":"Roucool","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/57/low.webp","dex":16},{"n":"058","nom":"Pikachu","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/58/low.webp","dex":25},{"n":"059","nom":"Ptitard","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/59/low.webp","dex":60},{"n":"060","nom":"Ponyta","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/60/low.webp","dex":77},{"n":"061","nom":"Rattata","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/61/low.webp","dex":19},{"n":"062","nom":"Sabelette","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/62/low.webp","dex":27},{"n":"063","nom":"Carapuce","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/63/low.webp","dex":7},{"n":"064","nom":"Staross","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/64/low.webp","dex":121},{"n":"065","nom":"Stari","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/65/low.webp","dex":120},{"n":"066","nom":"Saquedeneu","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/66/low.webp","dex":114},{"n":"067","nom":"Voltorbe","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/67/low.webp","dex":100},{"n":"068","nom":"Goupix","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/68/low.webp","dex":37},{"n":"069","nom":"Aspicot","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/69/low.webp","dex":13},{"n":"070","nom":"Peluche Mélofée","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/70/low.webp"},{"n":"071","nom":"Recherche informatique","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/71/low.webp"},{"n":"072","nom":"Vaporisateur rétrograde","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/72/low.webp"},{"n":"073","nom":"Faux Professeur Chen","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/73/low.webp"},{"n":"074","nom":"Récupérateur","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/74/low.webp"},{"n":"075","nom":"Fillette","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/75/low.webp"},{"n":"076","nom":"Éleveur de Pokémon","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/76/low.webp"},{"n":"077","nom":"Marchand de Pokémon","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/77/low.webp"},{"n":"078","nom":"Rappel","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/78/low.webp"},{"n":"079","nom":"Double Suppression d'Énergie","r":"Rare","img":"https://assets.tcgdex.net/fr/base/base1/79/low.webp"},{"n":"080","nom":"Défenseur","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/80/low.webp"},{"n":"081","nom":"Sauvegarde d'Énergie","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/81/low.webp"},{"n":"082","nom":"Guérison Totale","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/82/low.webp"},{"n":"083","nom":"Entretien","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/83/low.webp"},{"n":"084","nom":"PlusPower","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/84/low.webp"},{"n":"085","nom":"Centre Pokémon","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/85/low.webp"},{"n":"086","nom":"Flûte Pokémon","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/86/low.webp"},{"n":"087","nom":"Pokédex","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/87/low.webp"},{"n":"088","nom":"Professeur Chen","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/88/low.webp"},{"n":"089","nom":"Réanimation","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/89/low.webp"},{"n":"090","nom":"Super Potion","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/90/low.webp"},{"n":"091","nom":"Léo","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/91/low.webp"},{"n":"092","nom":"Suppression d'Énergie","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/92/low.webp"},{"n":"093","nom":"Rafale de vent","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/93/low.webp"},{"n":"094","nom":"Potion","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/94/low.webp"},{"n":"095","nom":"Transfert","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/95/low.webp"},{"n":"096","nom":"Double Énergie Incolore","r":"Peu commune","img":"https://assets.tcgdex.net/fr/base/base1/96/low.webp"},{"n":"097","nom":"Énergie Combat","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/97/low.webp"},{"n":"098","nom":"Énergie Feu","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/98/low.webp"},{"n":"099","nom":"Énergie Plante","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/99/low.webp"},{"n":"100","nom":"Énergie Électrique","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/100/low.webp"},{"n":"101","nom":"Énergie Psy","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/101/low.webp"},{"n":"102","nom":"Énergie Eau","r":"Commune","img":"https://assets.tcgdex.net/fr/base/base1/102/low.webp"}];
 function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 var g=document.getElementById("ep-grid"),q=document.getElementById("ep-q"),r=document.getElementById("ep-r"),nb=document.getElementById("ep-nb");
@@ -416,4 +449,4 @@ document.addEventListener("keydown",function(ev){
 @media (max-width:520px){.cookie-info{flex-direction:column;align-items:stretch}}
 </style>
 <script>(function(){var b=document.getElementById("cookie-info");if(!b)return;var k="coin-mimiqui-info-cookies",vu=false;try{vu=localStorage.getItem(k)==="1"}catch(e){}if(!vu)b.hidden=false;document.getElementById("cookie-ok").addEventListener("click",function(){b.hidden=true;try{localStorage.setItem(k,"1")}catch(e){}});})();</script>
-<script src="site-commun.js?v=20261203f" defer></script><p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affili&eacute;s</a> &middot; <a href="mentions-legales.html">Mentions l&eacute;gales</a></p><style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style></body></html>
+<script src="site-commun.js?v=20261203h" defer></script><p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affili&eacute;s</a> &middot; <a href="mentions-legales.html">Mentions l&eacute;gales</a></p><style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style></body></html>

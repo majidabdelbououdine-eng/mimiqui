@@ -1,0 +1,2248 @@
+{
+  "set": "Aquapolis",
+  "genere": "2026-12-03",
+  "periode": null,
+  "statut": "vide",
+  "couverture": "toutes les cartes, toutes raretés (archive permanente, cumulative)",
+  "note": "Source : eBay.fr ventes terminées. Archive permanente et cumulative : les ventes déjà relevées sont conservées et les nouveaux relevés s’y ajoutent, sans suppression. Toutes les raretés (holographiques, rares, unco / peu communes, communes, dresseurs, énergies, secrètes le cas échéant) ont une archive. Les statistiques distinguent l’historique complet et les 6 derniers mois. Les ventes gradées (PSA, PCA, CCC, BGS, CGC, SGC, etc.) sont indiquées à part et ne sont pas mélangées aux prix bruts (min / médiane / max). Aucune vente n’a été inventée. Pour Lugia 149/147, les rééditions 30e anniversaire de 2026 sont exclues du relevé.",
+  "total_ventes": 0,
+  "cartes_avec_ventes": 0,
+  "ventes_gradees": 0,
+  "cartes": [
+    {
+      "n": "1",
+      "nom": "Pharamp",
+      "numero": "1/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "2",
+      "nom": "Arcanin",
+      "numero": "2/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "3",
+      "nom": "Migalos",
+      "numero": "3/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "4",
+      "nom": "Azumarill",
+      "numero": "4/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "5",
+      "nom": "Joliflor",
+      "numero": "5/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "6",
+      "nom": "Leuphorie",
+      "numero": "6/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "7",
+      "nom": "Donphan",
+      "numero": "7/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "8",
+      "nom": "Électrode",
+      "numero": "8/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "9",
+      "nom": "Élekid",
+      "numero": "9/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "10",
+      "nom": "Entei",
+      "numero": "10/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "11",
+      "nom": "Mentali",
+      "numero": "11/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "12",
+      "nom": "Noadkoko",
+      "numero": "12/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "13",
+      "nom": "Noadkoko",
+      "numero": "13/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "14",
+      "nom": "Démolosse",
+      "numero": "14/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "15",
+      "nom": "Démolosse",
+      "numero": "15/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "16",
+      "nom": "Hypnomade",
+      "numero": "16/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "17",
+      "nom": "Cotovol",
+      "numero": "17/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "18",
+      "nom": "Lippoutou",
+      "numero": "18/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "19",
+      "nom": "Hyporoi",
+      "numero": "19/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "20",
+      "nom": "Lanturn",
+      "numero": "20/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "21",
+      "nom": "Lanturn",
+      "numero": "21/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "22",
+      "nom": "Magnéton",
+      "numero": "22/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "23",
+      "nom": "Grotadmorv",
+      "numero": "23/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "24",
+      "nom": "Nidoking",
+      "numero": "24/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "25",
+      "nom": "Feunard",
+      "numero": "25/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "26",
+      "nom": "Octillery",
+      "numero": "26/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "27",
+      "nom": "Parasect",
+      "numero": "27/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "28",
+      "nom": "Porygon2",
+      "numero": "28/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "29",
+      "nom": "Colossinge",
+      "numero": "29/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "30",
+      "nom": "Maraiste",
+      "numero": "30/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "31",
+      "nom": "Galopa",
+      "numero": "31/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "32",
+      "nom": "Cizayox",
+      "numero": "32/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "33",
+      "nom": "Flagadoss",
+      "numero": "33/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "34",
+      "nom": "Roigada",
+      "numero": "34/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "35",
+      "nom": "Steelix",
+      "numero": "35/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "36",
+      "nom": "Simularbre",
+      "numero": "36/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "37",
+      "nom": "Suicune",
+      "numero": "37/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "38",
+      "nom": "Tentacruel",
+      "numero": "38/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "39",
+      "nom": "Togetic",
+      "numero": "39/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "40",
+      "nom": "Tyranocif",
+      "numero": "40/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "41",
+      "nom": "Noctali",
+      "numero": "41/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "42",
+      "nom": "Empiflor",
+      "numero": "42/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "43",
+      "nom": "Rafflesia",
+      "numero": "43/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "44",
+      "nom": "Électhor",
+      "numero": "44/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "45",
+      "nom": "Chétiflor",
+      "numero": "45/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "46",
+      "nom": "Dodrio",
+      "numero": "46/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "47",
+      "nom": "Lainergie",
+      "numero": "47/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "48",
+      "nom": "Fouinar",
+      "numero": "48/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "49",
+      "nom": "Ortide",
+      "numero": "49/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "50a",
+      "nom": "Akwakwak",
+      "numero": "50a",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "50b",
+      "nom": "Akwakwak",
+      "numero": "50b",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "51",
+      "nom": "Caninos",
+      "numero": "51/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "52",
+      "nom": "Magnéti",
+      "numero": "52/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "53",
+      "nom": "Marill",
+      "numero": "53/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "54",
+      "nom": "Ossatueur",
+      "numero": "54/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "55",
+      "nom": "Nidorino",
+      "numero": "55/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "56",
+      "nom": "Ymphect",
+      "numero": "56/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "57",
+      "nom": "Insécateur",
+      "numero": "57/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "58",
+      "nom": "Hypocéan",
+      "numero": "58/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "59",
+      "nom": "Poissoroy",
+      "numero": "59/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "60",
+      "nom": "Floravol",
+      "numero": "60/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "61",
+      "nom": "Lippouti",
+      "numero": "61/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "62",
+      "nom": "Mimigal",
+      "numero": "62/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "63",
+      "nom": "Débugant",
+      "numero": "63/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "64",
+      "nom": "Voltorbe",
+      "numero": "64/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "65",
+      "nom": "Boustiflor",
+      "numero": "65/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "66",
+      "nom": "Axoloto",
+      "numero": "66/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "67",
+      "nom": "Capumain",
+      "numero": "67/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "68",
+      "nom": "Chétiflor",
+      "numero": "68/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "69",
+      "nom": "Leveinard",
+      "numero": "69/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "70",
+      "nom": "Loupio",
+      "numero": "70/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "71",
+      "nom": "Loupio",
+      "numero": "71/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "72",
+      "nom": "Osselait",
+      "numero": "72/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "73",
+      "nom": "Doduo",
+      "numero": "73/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "74a",
+      "nom": "Soporifik",
+      "numero": "74a",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "74b",
+      "nom": "Soporifik",
+      "numero": "74b",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "75",
+      "nom": "Évoli",
+      "numero": "75/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "76",
+      "nom": "Noeunoeuf (Noeufnoeuf)",
+      "numero": "76/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "77",
+      "nom": "Noeunoeuf (Noeufnoeuf)",
+      "numero": "77/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "78",
+      "nom": "Poissirène",
+      "numero": "78/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "79",
+      "nom": "Tadmorv",
+      "numero": "79/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "80",
+      "nom": "Caninos",
+      "numero": "80/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "81",
+      "nom": "Tygnon",
+      "numero": "81/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "82",
+      "nom": "Kapoera",
+      "numero": "82/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "83",
+      "nom": "Granivol",
+      "numero": "83/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "84",
+      "nom": "Hypotrempe",
+      "numero": "84/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "85",
+      "nom": "Hypotrempe",
+      "numero": "85/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "86",
+      "nom": "Malosse",
+      "numero": "86/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "87",
+      "nom": "Malosse",
+      "numero": "87/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "88",
+      "nom": "Kangourex",
+      "numero": "88/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "89",
+      "nom": "Embrylex",
+      "numero": "89/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "90",
+      "nom": "Excelangue",
+      "numero": "90/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "91",
+      "nom": "Magnéti",
+      "numero": "91/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "92",
+      "nom": "Férosinge",
+      "numero": "92/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "93",
+      "nom": "Wattouat",
+      "numero": "93/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "94",
+      "nom": "Écrémeuh",
+      "numero": "94/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "95a",
+      "nom": "M. Mime",
+      "numero": "95a",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "95b",
+      "nom": "M. Mime",
+      "numero": "95b",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "96",
+      "nom": "Nidoran ♂",
+      "numero": "96/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "97",
+      "nom": "Mystherbe",
+      "numero": "97/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "98",
+      "nom": "Onix",
+      "numero": "98/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "99",
+      "nom": "Paras",
+      "numero": "99/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "100",
+      "nom": "Phanpy",
+      "numero": "100/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "101",
+      "nom": "Scarabrute",
+      "numero": "101/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "102",
+      "nom": "Ponyta",
+      "numero": "102/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "103a",
+      "nom": "Porygon",
+      "numero": "103a",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "103b",
+      "nom": "Porygon",
+      "numero": "103b",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "104",
+      "nom": "Psykokwak",
+      "numero": "104/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "105",
+      "nom": "Rémoraid",
+      "numero": "105/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "106",
+      "nom": "Insécateur",
+      "numero": "106/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "107",
+      "nom": "Fouinette",
+      "numero": "107/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "108",
+      "nom": "Ramoloss",
+      "numero": "108/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "109",
+      "nom": "Queulorior",
+      "numero": "109/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "110",
+      "nom": "Farfuret",
+      "numero": "110/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "111",
+      "nom": "Mimigal",
+      "numero": "111/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "112",
+      "nom": "Saquedeneu",
+      "numero": "112/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "113",
+      "nom": "Tentacool",
+      "numero": "113/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "114",
+      "nom": "Togepi",
+      "numero": "114/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "115",
+      "nom": "Voltorbe",
+      "numero": "115/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "116",
+      "nom": "Goupix",
+      "numero": "116/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "117",
+      "nom": "Axoloto",
+      "numero": "117/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "118",
+      "nom": "Forêt de Noigrumes",
+      "numero": "118/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "119",
+      "nom": "Cube d'Obscurité 01",
+      "numero": "119/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "120",
+      "nom": "Échange d'Énergie",
+      "numero": "120/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "121",
+      "nom": "Cube de Combat 01",
+      "numero": "121/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "122",
+      "nom": "Cube de Feu 01",
+      "numero": "122/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "123",
+      "nom": "Gardien de la Forêt",
+      "numero": "123/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "124",
+      "nom": "Cube de plante 01",
+      "numero": "124/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "125",
+      "nom": "Baie de Soin",
+      "numero": "125/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "126",
+      "nom": "Jongleur",
+      "numero": "126/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "127",
+      "nom": "Cube Électrik 01",
+      "numero": "127/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "128",
+      "nom": "Baie de Mémoire",
+      "numero": "128/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "129",
+      "nom": "Cube de Métal 01",
+      "numero": "129/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "130",
+      "nom": "Fan Club Pokémon",
+      "numero": "130/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "131",
+      "nom": "Parc Pokémon",
+      "numero": "131/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "132",
+      "nom": "Cube Psy 01",
+      "numero": "132/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "133",
+      "nom": "Superviseur",
+      "numero": "133/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "134",
+      "nom": "Super Suppression d'Énergie 2",
+      "numero": "134/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "135",
+      "nom": "Écharde temporelle",
+      "numero": "135/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "136",
+      "nom": "Volontaires de la ville",
+      "numero": "136/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "137",
+      "nom": "Représentant de Commerce",
+      "numero": "137/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "138",
+      "nom": "Ruines Sous-marines",
+      "numero": "138/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "139",
+      "nom": "Centrale d'Énergie",
+      "numero": "139/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "140",
+      "nom": "Cube d'Eau 01",
+      "numero": "140/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "141",
+      "nom": "Garde faiblesse",
+      "numero": "141/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "142",
+      "nom": "Énergie Obscurité",
+      "numero": "142/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "143",
+      "nom": "Énergie Métal",
+      "numero": "143/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "144",
+      "nom": "Énergie Multicolore",
+      "numero": "144/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "145",
+      "nom": "Énergie Super",
+      "numero": "145/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "146",
+      "nom": "Énergie Cristal",
+      "numero": "146/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "147",
+      "nom": "Énergie de Distorsion",
+      "numero": "147/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "148",
+      "nom": "Hyporoi",
+      "numero": "148/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "149",
+      "nom": "Lugia",
+      "numero": "149/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      },
+      "note": "Les rééditions 30e anniversaire de 2026 sont exclues de ce relevé."
+    },
+    {
+      "n": "150",
+      "nom": "Nidoking",
+      "numero": "150/147",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H1",
+      "nom": "Pharamp",
+      "numero": "H1/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H2",
+      "nom": "Arcanin",
+      "numero": "H2/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H3",
+      "nom": "Migalos",
+      "numero": "H3/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H4",
+      "nom": "Azumarill",
+      "numero": "H4/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H5",
+      "nom": "Joliflor",
+      "numero": "H5/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H6",
+      "nom": "Leuphorie",
+      "numero": "H6/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H7",
+      "nom": "Électrode",
+      "numero": "H7/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H8",
+      "nom": "Entei",
+      "numero": "H8/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H9",
+      "nom": "Mentali",
+      "numero": "H9/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H10",
+      "nom": "Noadkoko",
+      "numero": "H10/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H11",
+      "nom": "Démolosse",
+      "numero": "H11/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H12",
+      "nom": "Hypnomade",
+      "numero": "H12/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H13",
+      "nom": "Cotovol",
+      "numero": "H13/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H14",
+      "nom": "Hyporoi",
+      "numero": "H14/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H15",
+      "nom": "Lanturn",
+      "numero": "H15/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H16",
+      "nom": "Magnéton",
+      "numero": "H16/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H17",
+      "nom": "Grotadmorv",
+      "numero": "H17/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H18",
+      "nom": "Nidoking",
+      "numero": "H18/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H19",
+      "nom": "Feunard",
+      "numero": "H19/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H20",
+      "nom": "Octillery",
+      "numero": "H20/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H21",
+      "nom": "Cizayox",
+      "numero": "H21/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H22",
+      "nom": "Roigada",
+      "numero": "H22/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H23",
+      "nom": "Steelix",
+      "numero": "H23/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H24",
+      "nom": "Simularbre",
+      "numero": "H24/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H25",
+      "nom": "Suicune",
+      "numero": "H25/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H26",
+      "nom": "Tentacruel",
+      "numero": "H26/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H27",
+      "nom": "Togetic",
+      "numero": "H27/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H28",
+      "nom": "Tyranocif",
+      "numero": "H28/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H29",
+      "nom": "Noctali",
+      "numero": "H29/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H30",
+      "nom": "Empiflor",
+      "numero": "H30/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H31",
+      "nom": "Rafflesia",
+      "numero": "H31/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    },
+    {
+      "n": "H32",
+      "nom": "Électhor",
+      "numero": "H32/H32",
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
+    }
+  ],
+  "cumulatif": true,
+  "dates_ventes": null
+}

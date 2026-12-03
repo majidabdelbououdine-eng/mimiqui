@@ -2,12 +2,12 @@
   "set": "Team Rocket",
   "genere": "2026-12-03",
   "periode": {
-    "de": "2026-06-03",
-    "a": "2026-12-03"
+    "de": "2026-10-16",
+    "a": "2026-12-02"
   },
-  "statut": "partiel",
-  "couverture": "holos uniquement",
-  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement pour l’instant.",
+  "statut": "cumulatif",
+  "couverture": "toutes les cartes, toutes raretés (archive permanente, cumulative)",
+  "note": "Source : eBay.fr ventes terminées. Archive permanente et cumulative : les ventes déjà relevées sont conservées et les nouveaux relevés s’y ajoutent, sans suppression. Toutes les raretés (holographiques, rares, unco / peu communes, communes, dresseurs, énergies, secrètes le cas échéant) ont une archive. Les statistiques distinguent l’historique complet et les 6 derniers mois. Les ventes gradées (PSA, PCA, CCC, BGS, CGC, SGC, etc.) sont indiquées à part et ne sont pas mélangées aux prix bruts (min / médiane / max). Aucune vente n’a été inventée.",
   "total_ventes": 56,
   "cartes_avec_ventes": 18,
   "cartes": [
@@ -23,7 +23,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%20obscur%201/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Alakazam Obscur Holo 1/82 Set Team Rocket (2000) FR - EX/NM",
@@ -32,7 +34,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%20obscur%201/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Alakazam obscur 1/82 Holo Team Rocket Edition 1 LP ✨",
@@ -41,7 +45,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%20obscur%201/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Dark Alakazam Holo 1/82 Team Rocket 2000 PSA 7",
@@ -50,15 +56,33 @@
           "date": "2026-10-26",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Alakazam%20obscur%201/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 7"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 4,
-        "min": 91.0,
-        "median": 119.80000000000001,
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 104.7,
+        "median": 134.9,
         "max": 231.0,
-        "devise": "EUR"
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 104.7,
+        "median": 134.9,
+        "max": 231.0,
+        "hors_gradees": true
       }
     },
     {
@@ -73,7 +97,9 @@
           "date": "2026-11-27",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%20obscur%202/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Arbok Obscur / Dark Arbok Holo 2/82 - Team Rocket 2000 - WOTC - FR - EX/LP",
@@ -82,7 +108,9 @@
           "date": "2026-11-21",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%20obscur%202/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon ARBOK OBSCUR (Holo) - Wizards Team Rocket 2/82",
@@ -91,7 +119,9 @@
           "date": "2026-11-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%20obscur%202/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Arbok obscur 2/82 Holo Team Rocket Edition 1 Exc ✨",
@@ -100,7 +130,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%20obscur%202/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Arbok Obscur 2/82 Rare Holo Vintage Wizard VF / Team Rocket",
@@ -109,7 +141,9 @@
           "date": "2026-11-06",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%20obscur%202/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Arbok Obscur 2/82 Rare Holo Vintage Wizard VF / Team Rocket",
@@ -118,15 +152,28 @@
           "date": "2026-11-04",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Arbok%20obscur%202/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 6,
+        "n_ventes": 6,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 19.0,
         "median": 19.45,
-        "max": 273.0,
-        "devise": "EUR"
+        "max": 273.0
+      },
+      "stats_6m": {
+        "n": 6,
+        "n_ventes": 6,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 19.0,
+        "median": 19.45,
+        "max": 273.0
       }
     },
     {
@@ -141,7 +188,9 @@
           "date": "2026-11-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tortank%20obscur%203/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Tortank obscur 3/82 Holo Team Rocket Edition 1 NM ✨",
@@ -150,7 +199,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tortank%20obscur%203/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Tortank Obscur Holo FR Team Rocket 3/82 Wizard",
@@ -159,15 +210,28 @@
           "date": "2026-10-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Tortank%20obscur%203/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 41.5,
         "median": 152.55,
-        "max": 1210.0,
-        "devise": "EUR"
+        "max": 1210.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 41.5,
+        "median": 152.55,
+        "max": 1210.0
       }
     },
     {
@@ -182,7 +246,9 @@
           "date": "2026-12-02",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Dracaufeu obscur 4/82 Holo Team Rocket Edition 1 Exc ✨",
@@ -191,7 +257,9 @@
           "date": "2026-11-12",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon DRACAUFEU OBSCUR 4/82 Holo Team Rocket Wizards FR",
@@ -200,7 +268,9 @@
           "date": "2026-11-10",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Dracaufeu obscur 4/82 Holo Team Rocket Edition 1 Exc ✨",
@@ -209,7 +279,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Dark Charizard 4/82 Anglais Holo Vintage Set Team Rocket",
@@ -218,7 +290,9 @@
           "date": "2026-11-01",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokemon Card 1st Édition Dark Charizard 4/82 Team Rocket English Non Holo 🔥1999",
@@ -227,7 +301,9 @@
           "date": "2026-10-27",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Dracaufeu obscur 4/82 Holo Team Rocket 2000 FR GOOD",
@@ -236,7 +312,9 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Française - Dracaufeu Obscur Holo 4/82 Edition 1 - Team Rocket",
@@ -245,7 +323,9 @@
           "date": "2026-10-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon HOLO Dracaufeu Obscur 4/82 Team Rocket Edition 2 Wizards FR 🇫🇷",
@@ -254,15 +334,28 @@
           "date": "2026-10-21",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracaufeu%20obscur%204/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 9,
+        "n_ventes": 9,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 103.66,
         "median": 539.77,
-        "max": 2240.0,
-        "devise": "EUR"
+        "max": 2240.0
+      },
+      "stats_6m": {
+        "n": 9,
+        "n_ventes": 9,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 103.66,
+        "median": 539.77,
+        "max": 2240.0
       }
     },
     {
@@ -277,7 +370,9 @@
           "date": "2026-11-28",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20obscur%205/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Nintendo Pokémon JCC Dracolosse obscur 5/82 Holo FR 1999",
@@ -286,7 +381,9 @@
           "date": "2026-11-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20obscur%205/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Dracolosse obscur 5/82 Holo 70 PV Pokémon JCC FR Team Rocket",
@@ -295,7 +392,9 @@
           "date": "2026-11-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20obscur%205/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Dracolosse obscur 5/82 Holo Team Rocket Edition 1 MP ✨",
@@ -304,7 +403,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20obscur%205/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Dracolosse obscur 5/82 HOLO Team Rocket Edition 1 🇫🇷",
@@ -313,15 +414,28 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Dracolosse%20obscur%205/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 5,
+        "n_ventes": 5,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 99.5,
         "median": 303.04,
-        "max": 351.0,
-        "devise": "EUR"
+        "max": 351.0
+      },
+      "stats_6m": {
+        "n": 5,
+        "n_ventes": 5,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 99.5,
+        "median": 303.04,
+        "max": 351.0
       }
     },
     {
@@ -336,7 +450,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Triopikeur%20obscur%206/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Triopikeur obscur 6/82 Holo Team Rocket Edition 1 Exc ✨",
@@ -345,7 +461,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Triopikeur%20obscur%206/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokémon Dark Dugtrio 6/82 Holo – Team Rocket 2000 – Vintage WOTC – English",
@@ -354,7 +472,9 @@
           "date": "2026-10-31",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Triopikeur%20obscur%206/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Triopikeur Obscur 6/82 Holo Edition 2 Team Rocket Wizards FR",
@@ -363,15 +483,28 @@
           "date": "2026-10-27",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Triopikeur%20obscur%206/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 11.54,
-        "median": 189.92000000000002,
-        "max": 281.0,
-        "devise": "EUR"
+        "median": 189.92,
+        "max": 281.0
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 11.54,
+        "median": 189.92,
+        "max": 281.0
       }
     },
     {
@@ -386,7 +519,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Nosferalto%20obscur%207/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "WIZARDS NOSFERALTO OBSCUR HOLO - POKÉMON JCC 7/82 TEAM ROCKET FR",
@@ -395,7 +530,9 @@
           "date": "2026-11-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Nosferalto%20obscur%207/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Nosferalto Obscur Holo 7/82 Set Team Rocket (2000) FR - EX/NM",
@@ -404,15 +541,28 @@
           "date": "2026-11-09",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Nosferalto%20obscur%207/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 68.52,
         "median": 69.9,
-        "max": 115.1,
-        "devise": "EUR"
+        "max": 115.1
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 68.52,
+        "median": 69.9,
+        "max": 115.1
       }
     },
     {
@@ -427,7 +577,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=L%C3%A9viator%20obscur%208/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Léviator Obscur Holo 8/82 Set Team Rocket (2000) FR - EX/NM",
@@ -436,7 +588,9 @@
           "date": "2026-11-16",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=L%C3%A9viator%20obscur%208/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokémon JCC Team Rocket Léviator obscur 8/82 Holo Francais Celebrations 25 ans",
@@ -445,7 +599,9 @@
           "date": "2026-11-12",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=L%C3%A9viator%20obscur%208/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon: Léviator obscur 8/82 Team Rocket",
@@ -454,15 +610,28 @@
           "date": "2026-10-31",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=L%C3%A9viator%20obscur%208/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 19.9,
-        "median": 122.49000000000001,
-        "max": 239.9,
-        "devise": "EUR"
+        "median": 122.49,
+        "max": 239.9
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 19.9,
+        "median": 122.49,
+        "max": 239.9
       }
     },
     {
@@ -477,7 +646,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hypnomade%20obscur%209/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Hypnomade obscur 9/82 Holo Team Rocket NM ✨",
@@ -486,7 +657,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hypnomade%20obscur%209/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2000 Pokemon GERMAN Unlimited Rocket Dunkles-Dark Hypno Holo 9/82 PSA 8 NM-MT",
@@ -495,15 +668,33 @@
           "date": "2026-10-31",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hypnomade%20obscur%209/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 3,
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 89.9,
-        "median": 119.0,
+        "median": 124.94,
         "max": 159.98,
-        "devise": "EUR"
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 3,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 89.9,
+        "median": 124.94,
+        "max": 159.98,
+        "hors_gradees": true
       }
     },
     {
@@ -518,7 +709,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mackogneur%20obscur%2010/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokémon Wizards Mackogneur obscur 10/82 Holo FR Team Rocket",
@@ -527,15 +720,28 @@
           "date": "2026-10-28",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Mackogneur%20obscur%2010/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 146.29,
-        "median": 164.14499999999998,
-        "max": 182.0,
-        "devise": "EUR"
+        "median": 164.14,
+        "max": 182.0
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 146.29,
+        "median": 164.14,
+        "max": 182.0
       }
     },
     {
@@ -550,15 +756,28 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Magn%C3%A9ton%20obscur%2011/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 351.0,
         "median": 351.0,
-        "max": 351.0,
-        "devise": "EUR"
+        "max": 351.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 351.0,
+        "median": 351.0,
+        "max": 351.0
       }
     },
     {
@@ -573,7 +792,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Flagadoss%20obscur%2012/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Flagadoss Obscur 12/82 Holo Edition 2 Team Rocket Wizards FR",
@@ -582,7 +803,9 @@
           "date": "2026-10-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Flagadoss%20obscur%2012/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon wizard Flagadoss Obscur Rare Holo 12/82 team rocket",
@@ -591,15 +814,28 @@
           "date": "2026-10-24",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Flagadoss%20obscur%2012/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 25.52,
         "median": 144.07,
-        "max": 167.1,
-        "devise": "EUR"
+        "max": 167.1
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 25.52,
+        "median": 144.07,
+        "max": 167.1
       }
     },
     {
@@ -614,15 +850,28 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Rafflesia%20obscur%2013/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 129.0,
         "median": 129.0,
-        "max": 129.0,
-        "devise": "EUR"
+        "max": 129.0
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 129.0,
+        "median": 129.0,
+        "max": 129.0
       }
     },
     {
@@ -637,7 +886,9 @@
           "date": "2026-11-09",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Smogogo%20obscur%2014/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Smogogo obscur 14/82 Holo Team Rocket Edition 1 Exc ✨",
@@ -646,7 +897,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Smogogo%20obscur%2014/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Smogogo obscur 14/82 FR Holo Team Rocket exc/nm",
@@ -655,15 +908,28 @@
           "date": "2026-10-31",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Smogogo%20obscur%2014/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 29.99,
         "median": 51.9,
-        "max": 261.0,
-        "devise": "EUR"
+        "max": 261.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 29.99,
+        "median": 51.9,
+        "max": 261.0
       }
     },
     {
@@ -678,7 +944,9 @@
           "date": "2026-11-02",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Et%20voil%C3%A0%20les%20Team%20Rocket%20%21%2015/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "ET VOILA LES TEAM ROCKET ! HOLO - POKEMON 15/82 CELEBRATION 25 ANS FR",
@@ -687,15 +955,28 @@
           "date": "2026-10-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Et%20voil%C3%A0%20les%20Team%20Rocket%20%21%2015/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 2.24,
         "median": 4.57,
-        "max": 6.9,
-        "devise": "EUR"
+        "max": 6.9
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 2.24,
+        "median": 4.57,
+        "max": 6.9
       }
     },
     {
@@ -710,15 +991,28 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Attaque%20sournoise%20des%20Rocket%2016/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 524.07,
         "median": 524.07,
-        "max": 524.07,
-        "devise": "EUR"
+        "max": 524.07
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 524.07,
+        "median": 524.07,
+        "max": 524.07
       }
     },
     {
@@ -733,406 +1027,809 @@
           "date": "2026-11-09",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=%C3%89nergie%20Multicolore%2017/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 54.9,
         "median": 54.9,
-        "max": 54.9,
-        "devise": "EUR"
+        "max": 54.9
+      },
+      "stats_6m": {
+        "n": 1,
+        "n_ventes": 1,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 54.9,
+        "median": 54.9,
+        "max": 54.9
       }
     },
     {
       "n": 18,
       "nom": "Alakazam obscur",
       "numero": "18/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 19,
       "nom": "Arbok obscur",
       "numero": "19/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 20,
       "nom": "Tortank obscur",
       "numero": "20/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 21,
       "nom": "Dracaufeu obscur",
       "numero": "21/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 22,
       "nom": "Dracolosse obscur",
       "numero": "22/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 23,
       "nom": "Triopikeur obscur",
       "numero": "23/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 24,
       "nom": "Nosferalto obscur",
       "numero": "24/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 25,
       "nom": "Léviator obscur",
       "numero": "25/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 26,
       "nom": "Hypnomade obscur",
       "numero": "26/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 27,
       "nom": "Mackogneur obscur",
       "numero": "27/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 28,
       "nom": "Magnéton obscur",
       "numero": "28/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 29,
       "nom": "Flagadoss obscur",
       "numero": "29/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 30,
       "nom": "Rafflesia obscur",
       "numero": "30/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 31,
       "nom": "Smogogo obscur",
       "numero": "31/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 32,
       "nom": "Reptincel obscur",
       "numero": "32/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 33,
       "nom": "Draco obscur",
       "numero": "33/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 34,
       "nom": "Électrode obscur",
       "numero": "34/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 35,
       "nom": "Pyroli obscur",
       "numero": "35/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 36,
       "nom": "Ortide obscur",
       "numero": "36/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 37,
       "nom": "Akwakwak obscur",
       "numero": "37/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 38,
       "nom": "Voltali obscur",
       "numero": "38/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 39,
       "nom": "Kadabra obscur",
       "numero": "39/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 40,
       "nom": "Machopeur obscur",
       "numero": "40/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 41,
       "nom": "Grotadmorv obscur",
       "numero": "41/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 42,
       "nom": "Persian obscur",
       "numero": "42/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 43,
       "nom": "Colossinge obscur",
       "numero": "43/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 44,
       "nom": "Galopa obscur",
       "numero": "44/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 45,
       "nom": "Aquali obscur",
       "numero": "45/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 46,
       "nom": "Carabaffe obscur",
       "numero": "46/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 47,
       "nom": "Magicarpe",
       "numero": "47/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 48,
       "nom": "Porygon",
       "numero": "48/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 49,
       "nom": "Abra",
       "numero": "49/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 50,
       "nom": "Salamèche",
       "numero": "50/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 51,
       "nom": "Rattatac obscur",
       "numero": "51/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 52,
       "nom": "Taupiqueur",
       "numero": "52/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 53,
       "nom": "Minidraco",
       "numero": "53/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 54,
       "nom": "Soporifik",
       "numero": "54/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 55,
       "nom": "Évoli",
       "numero": "55/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 56,
       "nom": "Abo",
       "numero": "56/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 57,
       "nom": "Tadmorv",
       "numero": "57/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 58,
       "nom": "Smogo",
       "numero": "58/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 59,
       "nom": "Machoc",
       "numero": "59/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 60,
       "nom": "Magnéti",
       "numero": "60/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 61,
       "nom": "Férosinge",
       "numero": "61/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 62,
       "nom": "Miaouss",
       "numero": "62/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 63,
       "nom": "Mystherbe",
       "numero": "63/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 64,
       "nom": "Ponyta",
       "numero": "64/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 65,
       "nom": "Psykokwak",
       "numero": "65/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 66,
       "nom": "Rattata",
       "numero": "66/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 67,
       "nom": "Ramoloss",
       "numero": "67/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 68,
       "nom": "Carapuce",
       "numero": "68/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 69,
       "nom": "Voltorbe",
       "numero": "69/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 70,
       "nom": "Nosferapti",
       "numero": "70/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 71,
       "nom": "Et voilà les Team Rocket !",
       "numero": "71/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 72,
       "nom": "Attaque sournoise des Rocket",
       "numero": "72/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 73,
       "nom": "À la façon du Boss",
       "numero": "73/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 74,
       "nom": "Défi !",
       "numero": "74/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 75,
       "nom": "Excavatrice (Machine secrète des Rocket)",
       "numero": "75/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 76,
       "nom": "La revanche de Chen, l'imposteur",
       "numero": "76/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 77,
       "nom": "Raid nocturne dans les poubelles (Machine secrète des Rocket)",
       "numero": "77/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 78,
       "nom": "Attaque au gaz gluant",
       "numero": "78/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 79,
       "nom": "Bonne nuit, les petits ! (Machine secrète des Rocket)",
       "numero": "79/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 80,
       "nom": "Énergie Multicolore",
       "numero": "80/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 81,
       "nom": "Énergie Guérisseuse",
       "numero": "81/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 82,
       "nom": "Énergie Potion",
       "numero": "82/82",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 83,
@@ -1146,20 +1843,34 @@
           "date": "2026-10-16",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Raichu%20obscur%2083/82&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=team-rocket&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "BGS 9"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 1,
-        "min": 822.7,
-        "median": 822.7,
-        "max": 822.7,
-        "devise": "EUR"
+        "n": 0,
+        "n_ventes": 1,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 1,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "hors_gradees": true
       }
     }
   ],
   "dates_ventes": {
     "de": "2026-10-16",
     "a": "2026-12-02"
-  }
+  },
+  "cumulatif": true,
+  "ventes_gradees": 3
 }

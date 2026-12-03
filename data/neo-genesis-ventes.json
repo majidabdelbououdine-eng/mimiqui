@@ -3,11 +3,11 @@
   "genere": "2026-12-03",
   "periode": {
     "de": "2026-06-03",
-    "a": "2026-12-03"
+    "a": "2026-11-29"
   },
-  "statut": "partiel",
-  "couverture": "holos uniquement",
-  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement pour l’instant.",
+  "statut": "cumulatif",
+  "couverture": "toutes les cartes, toutes raretés (archive permanente, cumulative)",
+  "note": "Source : eBay.fr ventes terminées. Archive permanente et cumulative : les ventes déjà relevées sont conservées et les nouveaux relevés s’y ajoutent, sans suppression. Toutes les raretés (holographiques, rares, unco / peu communes, communes, dresseurs, énergies, secrètes le cas échéant) ont une archive. Les statistiques distinguent l’historique complet et les 6 derniers mois. Les ventes gradées (PSA, PCA, CCC, BGS, CGC, SGC, etc.) sont indiquées à part et ne sont pas mélangées aux prix bruts (min / médiane / max). Aucune vente n’a été inventée.",
   "total_ventes": 95,
   "cartes_avec_ventes": 15,
   "cartes": [
@@ -23,7 +23,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pharamp Holo - 1/111 - Carte Pokémon Française",
@@ -32,7 +34,9 @@
           "date": "2026-10-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokemon Ampharos 1/111 Rara Holo ",
@@ -41,7 +45,9 @@
           "date": "2026-10-16",
           "etat": "Neo Genesis English",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Ampharos 1/111 - Holo Neo Genesis - First edition",
@@ -50,15 +56,28 @@
           "date": "2026-10-07",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pharamp%201/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 6.02,
         "median": 31.2,
-        "max": 203.5,
-        "devise": "EUR"
+        "max": 203.5
+      },
+      "stats_6m": {
+        "n": 4,
+        "n_ventes": 4,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 6.02,
+        "median": 31.2,
+        "max": 203.5
       }
     },
     {
@@ -73,7 +92,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Azumarill HOLO (US) 🇬🇧 Neo Genesis 2/111 very good",
@@ -82,7 +103,9 @@
           "date": "2026-11-09",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Azumarill 2/111 Holo Edition 2 Néo Génésis Wizards FR 2",
@@ -91,7 +114,9 @@
           "date": "2026-11-05",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Azumarill 2/111 Neo Genesis FR PL",
@@ -100,7 +125,9 @@
           "date": "2026-11-02",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Azumarill 2/111 edition 1 Holo Neo Genesis 2001 FR GOOD",
@@ -109,7 +136,9 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "CARTE POKEMON AZUMARILL HOLO 2/111 NEO GENESIS PSA 7",
@@ -118,7 +147,11 @@
           "date": "2026-09-29",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 7"
         },
         {
           "titre": "2001 Pokemon SPANISH Unlimited Neo Genesis Azumarill Holo 2/111 EX",
@@ -127,7 +160,9 @@
           "date": "2026-09-27",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon wizard neo genesis Azumarill Rare Holo 2/111 très bon état",
@@ -136,7 +171,9 @@
           "date": "2026-09-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Azumarill Neo Genesis 2/111 Unlimited Vintage Holo Rare",
@@ -145,15 +182,31 @@
           "date": "2026-09-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Azumarill%202/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 9,
+        "n": 8,
+        "n_ventes": 9,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 15.74,
-        "median": 27.99,
-        "max": 115.1,
-        "devise": "EUR"
+        "median": 27.34,
+        "max": 98.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 8,
+        "n_ventes": 9,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 15.74,
+        "median": 27.34,
+        "max": 98.0,
+        "hors_gradees": true
       }
     },
     {
@@ -168,7 +221,9 @@
           "date": "2026-10-14",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Joliflor%203/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon SPANISH Unlimited Neo Genesis Bellossom Holo 3/111 EX #2",
@@ -177,15 +232,28 @@
           "date": "2026-09-06",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Joliflor%203/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 31.9,
-        "median": 33.445,
-        "max": 34.99,
-        "devise": "EUR"
+        "median": 33.45,
+        "max": 34.99
+      },
+      "stats_6m": {
+        "n": 2,
+        "n_ventes": 2,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 31.9,
+        "median": 33.45,
+        "max": 34.99
       }
     },
     {
@@ -200,7 +268,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%204/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon GERMAN Unlimited Neo Genesis Impergator-Feraligatr Holo 4/111 EX",
@@ -209,7 +279,9 @@
           "date": "2026-11-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%204/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Nintendo Pokémon JCC Aligatueur Holo 100 PV 4/111 FR Neo Genesis 2001",
@@ -218,7 +290,9 @@
           "date": "2026-11-07",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%204/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Aligatueur 4/111 edition 1 Holo Neo Genesis 2001 FR EXCELLENT",
@@ -227,7 +301,9 @@
           "date": "2026-10-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%204/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Aligatueur 4/111 FR Holo Néo Genesis",
@@ -236,7 +312,9 @@
           "date": "2026-10-03",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%204/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Feraligatr HOLO Neo genesis 4/111",
@@ -245,22 +323,41 @@
           "date": "2026-09-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Aligatueur%204/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 6,
+        "n_ventes": 6,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 16.15,
-        "median": 74.015,
-        "max": 211.04,
-        "devise": "EUR"
+        "median": 74.02,
+        "max": 211.04
+      },
+      "stats_6m": {
+        "n": 6,
+        "n_ventes": 6,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 16.15,
+        "median": 74.02,
+        "max": 211.04
       }
     },
     {
       "n": 5,
       "nom": "Aligatueur",
       "numero": "5/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 6,
@@ -274,7 +371,9 @@
           "date": "2026-11-04",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Scarhino%206/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Scarhino Brillant Holo 6/111 - Neo Genesis - WOTC 2001 - Édition 1",
@@ -283,7 +382,9 @@
           "date": "2026-10-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Scarhino%206/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon FRENCH Unlimited Neo Genesis Scarhino-Heracross Holo 6/111 PSA 6",
@@ -292,7 +393,11 @@
           "date": "2026-10-24",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Scarhino%206/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 6"
         },
         {
           "titre": "Carte Pokemon Scarhino 6/111 HOLO Neo Genesis Edition 2 LP 🇫🇷🔥",
@@ -301,15 +406,31 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Scarhino%206/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 4,
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 30.5,
-        "median": 55.3,
-        "max": 89.99,
-        "devise": "EUR"
+        "median": 31.9,
+        "max": 78.7,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 4,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 30.5,
+        "median": 31.9,
+        "max": 78.7,
+        "hors_gradees": true
       }
     },
     {
@@ -324,7 +445,9 @@
           "date": "2026-11-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Cotovol 7/111 Holo Neo Genesis Exc ✨",
@@ -333,7 +456,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "COTOVOL HOLO - POKÉMON 7/111 NEO GENESIS EDITION 2 NEUF FR",
@@ -342,7 +467,9 @@
           "date": "2026-10-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon wizard neo genesis Cotovol Rare Holo 7/111 très bon état",
@@ -351,7 +478,9 @@
           "date": "2026-09-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon wizard neo genesis Cotovol Rare Holo 7/111 très bon état",
@@ -360,7 +489,9 @@
           "date": "2026-09-11",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Cotovol 7/111 Holo Unlimited Ed 2 Néo Génésis Wizards FR 4",
@@ -369,7 +500,9 @@
           "date": "2026-09-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Cotovol 7/111 Holo Neo Genesis Wizards FR",
@@ -378,15 +511,28 @@
           "date": "2026-09-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Cotovol%207/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 7,
+        "n_ventes": 7,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 3.58,
         "median": 11.49,
-        "max": 79.85,
-        "devise": "EUR"
+        "max": 79.85
+      },
+      "stats_6m": {
+        "n": 7,
+        "n_ventes": 7,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 3.58,
+        "median": 11.49,
+        "max": 79.85
       }
     },
     {
@@ -401,7 +547,9 @@
           "date": "2026-11-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Hyporoi 8/111 Holo Neo Genesis Exc ✨",
@@ -410,7 +558,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Hyporoi 8/111 Holo Neo Genesis 2001 FR VERY GOOD",
@@ -419,7 +569,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Hyporoi 8/111 Holo Unlimited Ed 2 Néo Génésis Wizards FR 1",
@@ -428,7 +580,9 @@
           "date": "2026-09-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Hyporoi 8/111 HOLO Neo Genesis Edition 2 HP 🇫🇷🔥",
@@ -437,7 +591,9 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Kingdra - 8/111 - Pokemon Neo Genesis 1st Edition Holo Rare Card WOTC",
@@ -446,7 +602,9 @@
           "date": "2026-09-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte pokémon Hyporoi Holo Néo génésis 8/111 en français",
@@ -455,7 +613,9 @@
           "date": "2026-09-07",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Neo Genesis Hyporoi Holo 8/111 / Rare / FR Poor Face Avant Propre",
@@ -464,7 +624,9 @@
           "date": "2026-09-07",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Hyporoi 8/111 Holo Néo Genesis Wizards FR (port groupé)",
@@ -473,15 +635,28 @@
           "date": "2026-09-05",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Hyporoi%208/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 9,
+        "n_ventes": 9,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 4.9,
         "median": 16.04,
-        "max": 61.99,
-        "devise": "EUR"
+        "max": 61.99
+      },
+      "stats_6m": {
+        "n": 9,
+        "n_ventes": 9,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 4.9,
+        "median": 16.04,
+        "max": 61.99
       }
     },
     {
@@ -496,7 +671,9 @@
           "date": "2026-11-26",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Lugia 9/111 Holo Néo Genesis Wizards - FR - CCC 4 - God swirl",
@@ -505,7 +682,11 @@
           "date": "2026-11-22",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "CCC 4"
         },
         {
           "titre": "Carte Pokemon Lugia 9/111 Holo Neo Genesis NM ✨",
@@ -514,7 +695,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Lugia 9/111 FR ccc 6 holo Néo Genesis",
@@ -523,7 +706,11 @@
           "date": "2026-10-24",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "CCC 6"
         },
         {
           "titre": "Carte Pokémon Lugia 9/111 Holo Néo Genesis Wizards - FR - Spirouli",
@@ -532,7 +719,9 @@
           "date": "2026-10-23",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Lugia 9/111 Holo Neo Genesis LP ✨",
@@ -541,7 +730,22 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
+        },
+        {
+          "titre": "Carte Pokémon Lugia Holo Neo Genesis 9/111 Français 2001 PSA 8",
+          "prix": 1893.7,
+          "devise": "EUR",
+          "date": "2026-10-01",
+          "etat": "Neuf (autre)",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         },
         {
           "titre": "Carte Pokémon Lugia 9/111 Holo Neo Genesis Wizards Français OCCASION",
@@ -550,16 +754,9 @@
           "date": "2026-10-01",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
-        },
-        {
-          "titre": "Carte Pokémon Lugia Holo Neo Genesis 9/111 Français 2001 PSA 8",
-          "prix": 1893.7,
-          "devise": "EUR",
-          "date": "2026-10-01",
-          "etat": "Neuf (autre)",
-          "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Lugia Holo Neo Genesis 9/111 Français 2001 PSA 8",
@@ -568,15 +765,33 @@
           "date": "2026-09-30",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Lugia%209/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         }
       ],
+      "ventes_gradees": 4,
       "stats": {
-        "n": 9,
+        "n": 5,
+        "n_ventes": 9,
+        "ventes_gradees": 4,
+        "devise": "EUR",
         "min": 99.99,
-        "median": 675.0,
-        "max": 1893.7,
-        "devise": "EUR"
+        "median": 312.0,
+        "max": 1300.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 5,
+        "n_ventes": 9,
+        "ventes_gradees": 4,
+        "devise": "EUR",
+        "min": 99.99,
+        "median": 312.0,
+        "max": 1300.0,
+        "hors_gradees": true
       }
     },
     {
@@ -591,7 +806,9 @@
           "date": "2026-11-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Méganium 10/111 Holo Neo Genesis HP ✨",
@@ -600,7 +817,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon MEGANIUM - Holo Neo genesis - 10/111 - Wizards FR",
@@ -609,7 +828,9 @@
           "date": "2026-10-22",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Méganium 10/111 Holo Neo Genesis Exc ✨",
@@ -618,7 +839,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon MEGANIUM - Holo Neo genesis - 10/111 - Wizards FR",
@@ -627,7 +850,9 @@
           "date": "2026-09-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon MEGANIUM - Holo Neo genesis - 10/111 - Wizards FR",
@@ -636,7 +861,9 @@
           "date": "2026-09-21",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Méganium 10/111 HOLO Neo Genesis Edition 2 Exc. 🇫🇷🔥",
@@ -645,7 +872,9 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Meganium 10/111 - Holo 1st edition Neo Genesis - MINT Condition",
@@ -654,22 +883,41 @@
           "date": "2026-09-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=M%C3%A9ganium%2010/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 8,
+        "n_ventes": 8,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 31.9,
         "median": 93.45,
-        "max": 312.7,
-        "devise": "EUR"
+        "max": 312.7
+      },
+      "stats_6m": {
+        "n": 8,
+        "n_ventes": 8,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 31.9,
+        "median": 93.45,
+        "max": 312.7
       }
     },
     {
       "n": 11,
       "nom": "Méganium",
       "numero": "11/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 12,
@@ -683,7 +931,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Pichu Holo 12/111 Set Neo Genesis (2001) FR - EX+/NM",
@@ -692,7 +942,9 @@
           "date": "2026-11-29",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Pichu 12/111 Holo Neo Genesis 2001 FR VERY GOOD",
@@ -701,7 +953,9 @@
           "date": "2026-11-22",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Pichu 12/111 Holo Neo Genesis LP ✨",
@@ -710,7 +964,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon : Pichu 12/111 Holo Neo Genesis 2001 FR VERY GOOD",
@@ -719,7 +975,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Pichu 12/111 Holo Edition 2 Néo Génésis Wizards",
@@ -728,7 +986,9 @@
           "date": "2026-10-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Pichu 12/111 Holo Neo Genesis LP ✨",
@@ -737,7 +997,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokémon JCC Pichu Holo Neo Genesis 12/111 30 PV Français 2001 Ken Sugimori",
@@ -746,7 +1008,9 @@
           "date": "2026-10-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon GERMAN Unlimited Neo Genesis Pichu Holo 12/111 PSA 8 NM-MT",
@@ -755,7 +1019,11 @@
           "date": "2026-10-06",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         },
         {
           "titre": "Carte Pokemon Pichu 12/111 HOLO Neo Genesis Edition 2 NM 🇫🇷🔥",
@@ -764,15 +1032,31 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Pichu%2012/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 10,
+        "n": 9,
+        "n_ventes": 10,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 18.54,
-        "median": 60.95,
+        "median": 45.9,
         "max": 221.0,
-        "devise": "EUR"
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 9,
+        "n_ventes": 10,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 18.54,
+        "median": 45.9,
+        "max": 221.0,
+        "hors_gradees": true
       }
     },
     {
@@ -787,7 +1071,9 @@
           "date": "2026-11-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Airmure 13/111 Holo Neo Genesis Exc ✨",
@@ -796,7 +1082,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Airmure 13/111 Neo Genesis FR TBE",
@@ -805,7 +1093,9 @@
           "date": "2026-11-05",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon GERMAN Unlimited Neo Genesis Panzaeron-Skarmory Holo 13/111 PSA 3",
@@ -814,7 +1104,11 @@
           "date": "2026-10-30",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 3"
         },
         {
           "titre": "Carte Pokémon Skarmory 13/111 Holo Airmure 13 Néo Génésis Ed 2 ENG",
@@ -823,7 +1117,9 @@
           "date": "2026-10-17",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Airmure 13/111 Holo Neo Genesis Wizards FR",
@@ -832,7 +1128,9 @@
           "date": "2026-09-25",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon FRENCH Unlimited Neo Genesis Airmure-Skarmory Holo 13/111 PSA 7 NM",
@@ -841,15 +1139,33 @@
           "date": "2026-06-03",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Airmure%2013/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 7"
         }
       ],
+      "ventes_gradees": 2,
       "stats": {
-        "n": 7,
+        "n": 5,
+        "n_ventes": 7,
+        "ventes_gradees": 2,
+        "devise": "EUR",
         "min": 24.99,
         "median": 47.5,
-        "max": 129.0,
-        "devise": "EUR"
+        "max": 53.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 5,
+        "n_ventes": 7,
+        "ventes_gradees": 2,
+        "devise": "EUR",
+        "min": 24.99,
+        "median": 47.5,
+        "max": 53.0,
+        "hors_gradees": true
       }
     },
     {
@@ -864,7 +1180,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Roigada%2014/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Pokémon JCC Roigada Neo Genesis 14/111 Rare Holo FR",
@@ -873,7 +1191,9 @@
           "date": "2026-10-30",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Roigada%2014/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Roigada 14/111 Holo Neo Genesis Français Etat exellent",
@@ -882,15 +1202,28 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Roigada%2014/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 15.54,
         "median": 60.0,
-        "max": 101.0,
-        "devise": "EUR"
+        "max": 101.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 15.54,
+        "median": 60.0,
+        "max": 101.0
       }
     },
     {
@@ -905,7 +1238,9 @@
           "date": "2026-11-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Steelix 15/111 Holo",
@@ -914,7 +1249,9 @@
           "date": "2026-11-19",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Steelix 15/111 Holo Neo Genesis MP ✨",
@@ -923,7 +1260,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon FRENCH Unlimited Neo Genesis Steelix Holo 15/111 GOOD",
@@ -932,7 +1271,9 @@
           "date": "2026-11-08",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Steelix 15/111 Holo Unlimited Ed 2 Néo Génésis Wizards FR",
@@ -941,7 +1282,9 @@
           "date": "2026-10-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2000 POKEMON NEO GENESIS 1ST EDITION #15/111 STEELIX-HOLO PSA 10",
@@ -950,7 +1293,11 @@
           "date": "2026-10-19",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 10"
         },
         {
           "titre": "Carte Pokémon Steelix 15/111 Holo Neo Genesis Édition 2 Wizards Fr",
@@ -959,7 +1306,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Steelix 15/111 Holo Neo Genesis Wizards FR NM",
@@ -968,7 +1317,9 @@
           "date": "2026-10-02",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokémon Steelix 15/111 Holo Neo Genesis Fr",
@@ -977,15 +1328,31 @@
           "date": "2026-10-01",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Steelix%2015/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 1,
       "stats": {
-        "n": 9,
+        "n": 8,
+        "n_ventes": 9,
+        "ventes_gradees": 1,
+        "devise": "EUR",
         "min": 10.9,
-        "median": 44.99,
-        "max": 8586.7,
-        "devise": "EUR"
+        "median": 42.49,
+        "max": 125.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 8,
+        "n_ventes": 9,
+        "ventes_gradees": 1,
+        "devise": "EUR",
+        "min": 10.9,
+        "median": 42.49,
+        "max": 125.0,
+        "hors_gradees": true
       }
     },
     {
@@ -1000,7 +1367,9 @@
           "date": "2026-11-15",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Togetic%2016/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "Carte Pokemon Togetic 16/111 Holo Neo Genesis MP ✨",
@@ -1009,7 +1378,9 @@
           "date": "2026-10-18",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Togetic%2016/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon FRENCH Unlimited Neo Genesis Togetic Holo 16/111 VG-EX",
@@ -1018,15 +1389,28 @@
           "date": "2026-09-20",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Togetic%2016/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
       "stats": {
         "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
         "min": 49.99,
         "median": 61.0,
-        "max": 203.0,
-        "devise": "EUR"
+        "max": 203.0
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 3,
+        "ventes_gradees": 0,
+        "devise": "EUR",
+        "min": 49.99,
+        "median": 61.0,
+        "max": 203.0
       }
     },
     {
@@ -1041,7 +1425,11 @@
           "date": "2026-11-25",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%2017/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 6"
         },
         {
           "titre": "TYPHLOSION HOLO - POKÉMON 17/111 NEO GENESIS EDITION 1 FR",
@@ -1050,7 +1438,9 @@
           "date": "2026-11-16",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%2017/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2000 Pokemon 1st Edition Neo Genesis Typhlosion Holo T17 17/111 PSA 8 NM-MT",
@@ -1059,7 +1449,11 @@
           "date": "2026-09-24",
           "etat": "Neuf (autre)",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%2017/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03",
+          "gradee": true,
+          "grade": "PSA 8"
         },
         {
           "titre": "Carte Pokémon - Typhlosion Edition 1 Holo - 17/111 - Neo Genesis",
@@ -1068,7 +1462,9 @@
           "date": "2026-09-16",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "FR"
+          "langue_titre": "FR",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%2017/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         },
         {
           "titre": "2001 Pokemon FRENCH Unlimited Neo Genesis Typhlosion Holo 17/111 EX-MT",
@@ -1077,584 +1473,1166 @@
           "date": "2026-09-05",
           "etat": "Occasion",
           "site": "ebay.fr",
-          "langue_titre": "EN"
+          "langue_titre": "EN",
+          "lien": "https://www.ebay.fr/sch/i.html?_nkw=Typhlosion%2017/111&LH_Sold=1&LH_Complete=1&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=neo-genesis&toolid=10001&mkevt=1",
+          "date_releve": "2026-12-03"
         }
       ],
+      "ventes_gradees": 2,
       "stats": {
-        "n": 5,
-        "min": 199.0,
+        "n": 3,
+        "n_ventes": 5,
+        "ventes_gradees": 2,
+        "devise": "EUR",
+        "min": 226.04,
         "median": 229.0,
-        "max": 1999.0,
-        "devise": "EUR"
+        "max": 250.0,
+        "hors_gradees": true
+      },
+      "stats_6m": {
+        "n": 3,
+        "n_ventes": 5,
+        "ventes_gradees": 2,
+        "devise": "EUR",
+        "min": 226.04,
+        "median": 229.0,
+        "max": 250.0,
+        "hors_gradees": true
       }
     },
     {
       "n": 18,
       "nom": "Typhlosion",
       "numero": "18/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 19,
       "nom": "Énergie Métal",
       "numero": "19/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 20,
       "nom": "Mélo",
       "numero": "20/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 21,
       "nom": "Donphan",
       "numero": "21/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 22,
       "nom": "Élekid",
       "numero": "22/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 23,
       "nom": "Magby",
       "numero": "23/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 24,
       "nom": "Cornèbre",
       "numero": "24/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 25,
       "nom": "Farfuret",
       "numero": "25/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 26,
       "nom": "Capumain",
       "numero": "26/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 27,
       "nom": "Migalos",
       "numero": "27/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 28,
       "nom": "Macronium",
       "numero": "28/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 29,
       "nom": "Macronium",
       "numero": "29/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 30,
       "nom": "Mélofée",
       "numero": "30/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 31,
       "nom": "Crocrodil",
       "numero": "31/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 32,
       "nom": "Crocrodil",
       "numero": "32/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 33,
       "nom": "Élektek",
       "numero": "33/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 34,
       "nom": "Lainergie",
       "numero": "34/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 35,
       "nom": "Fouinar",
       "numero": "35/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 36,
       "nom": "Ortide",
       "numero": "36/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 37,
       "nom": "Granbull",
       "numero": "37/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 38,
       "nom": "Lanturn",
       "numero": "38/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 39,
       "nom": "Coxyclaque",
       "numero": "39/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 40,
       "nom": "Magmar",
       "numero": "40/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 41,
       "nom": "Écrémeuh",
       "numero": "41/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 42,
       "nom": "Noarfang",
       "numero": "42/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 43,
       "nom": "Phanpy",
       "numero": "43/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 44,
       "nom": "Cochignon",
       "numero": "44/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 45,
       "nom": "Maraiste",
       "numero": "45/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 46,
       "nom": "Feurisson",
       "numero": "46/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 47,
       "nom": "Feurisson",
       "numero": "47/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 48,
       "nom": "Hypocéan",
       "numero": "48/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 49,
       "nom": "Floravol",
       "numero": "49/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 50,
       "nom": "Héliatronc",
       "numero": "50/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 51,
       "nom": "Togepi",
       "numero": "51/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 52,
       "nom": "Xatu",
       "numero": "52/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 53,
       "nom": "Germignon",
       "numero": "53/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 54,
       "nom": "Germignon",
       "numero": "54/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 55,
       "nom": "Loupio",
       "numero": "55/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 56,
       "nom": "Héricendre",
       "numero": "56/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 57,
       "nom": "Héricendre",
       "numero": "57/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 58,
       "nom": "Girafarig",
       "numero": "58/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 59,
       "nom": "Scorplane",
       "numero": "59/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 60,
       "nom": "Hoothoot",
       "numero": "60/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 61,
       "nom": "Granivol",
       "numero": "61/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 62,
       "nom": "Hypotrempe",
       "numero": "62/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 63,
       "nom": "Coxy",
       "numero": "63/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 64,
       "nom": "Démanta",
       "numero": "64/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 65,
       "nom": "Wattouat",
       "numero": "65/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 66,
       "nom": "Marill",
       "numero": "66/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 67,
       "nom": "Natu",
       "numero": "67/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 68,
       "nom": "Mystherbe",
       "numero": "68/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 69,
       "nom": "Onix",
       "numero": "69/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 70,
       "nom": "Pikachu",
       "numero": "70/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 71,
       "nom": "Fouinette",
       "numero": "71/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 72,
       "nom": "Caratroc",
       "numero": "72/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 73,
       "nom": "Ramoloss",
       "numero": "73/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 74,
       "nom": "Snubbull",
       "numero": "74/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 75,
       "nom": "Mimigal",
       "numero": "75/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 76,
       "nom": "Cerfrousse",
       "numero": "76/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 77,
       "nom": "Simularbre",
       "numero": "77/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 78,
       "nom": "Tournegrin",
       "numero": "78/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 79,
       "nom": "Marcacrin",
       "numero": "79/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 80,
       "nom": "Kaiminus",
       "numero": "80/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 81,
       "nom": "Kaiminus",
       "numero": "81/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 82,
       "nom": "Axoloto",
       "numero": "82/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 83,
       "nom": "Jeu d'Arcade",
       "numero": "83/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 84,
       "nom": "Écostade",
       "numero": "84/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 85,
       "nom": "Charge d'Énergie",
       "numero": "85/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 86,
       "nom": "Bandeau",
       "numero": "86/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 87,
       "nom": "Lula",
       "numero": "87/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 88,
       "nom": "Pokéquipement",
       "numero": "88/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 89,
       "nom": "Super Sauvegarde d'Énergie",
       "numero": "89/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 90,
       "nom": "Capsule temporelle",
       "numero": "90/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 91,
       "nom": "Téléporteur de Léo",
       "numero": "91/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 92,
       "nom": "Jeu de chance",
       "numero": "92/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 93,
       "nom": "Baie Dorée",
       "numero": "93/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 94,
       "nom": "Baie Miracle",
       "numero": "94/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 95,
       "nom": "Nouveau Pokédex",
       "numero": "95/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 96,
       "nom": "Professeur Orme",
       "numero": "96/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 97,
       "nom": "Tour Chétiflor",
       "numero": "97/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 98,
       "nom": "Super Rappel",
       "numero": "98/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 99,
       "nom": "Baie",
       "numero": "99/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 100,
       "nom": "Double Rafale",
       "numero": "100/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 101,
       "nom": "Lait Meumeu",
       "numero": "101/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 102,
       "nom": "La Marche des Pokémon",
       "numero": "102/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 103,
       "nom": "Méga Canne",
       "numero": "103/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 104,
       "nom": "Énergie Obscurité",
       "numero": "104/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 105,
       "nom": "Énergie recyclable",
       "numero": "105/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 106,
       "nom": "Énergie Combat",
       "numero": "106/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 107,
       "nom": "Énergie Feu",
       "numero": "107/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 108,
       "nom": "Énergie Plante",
       "numero": "108/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 109,
       "nom": "Énergie Électrique",
       "numero": "109/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 110,
       "nom": "Énergie Psy",
       "numero": "110/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     },
     {
       "n": 111,
       "nom": "Énergie Eau",
       "numero": "111/111",
-      "ventes": []
+      "ventes": [],
+      "stats_6m": {
+        "n": 0,
+        "n_ventes": 0,
+        "ventes_gradees": 0,
+        "devise": "EUR"
+      }
     }
   ],
   "dates_ventes": {
     "de": "2026-06-03",
     "a": "2026-11-29"
-  }
+  },
+  "cumulatif": true,
+  "ventes_gradees": 12
 }
