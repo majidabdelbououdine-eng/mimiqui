@@ -4,7 +4,7 @@
 (function (w) {
   "use strict";
   var CAMPID = "5339225196";
-  var V = "20261203i";
+  var V = "20261203j";
   var SENTINELLE = 8888888.88;
   var ARCHIVES = [
     { slug: "jungle", global: "JUNGLE_VENTES" },
@@ -36,7 +36,9 @@
   };
 
   function $(id) { return document.getElementById(id); }
+  function vm() { return w.mimiquiVenteMax || null; }
   function dateFR(iso) {
+    if (vm() && vm().dateFR) return vm().dateFR(iso);
     if (!iso || !/^\d{4}-\d{2}-\d{2}/.test(String(iso))) return "";
     var p = String(iso).slice(0, 10).split("-");
     return p[2] + "/" + p[1] + "/" + p[0];
@@ -57,12 +59,14 @@
     return false;
   }
   function estGradee(v) {
+    if (vm() && vm().estGradee) return vm().estGradee(v);
     if (!v) return true;
     if (v.gradee === true) return true;
     var t = [v.titre, v.etat, v.condition, v.grade].filter(Boolean).join(" ");
     return /\b(psa|cgc|bgs|beckett|pca|ccc|sgc|ace grading|ace\s*\d|graded|grad[ée]e?s?)\b/i.test(t);
   }
   function prixUtilisable(v) {
+    if (vm() && vm().prixUtilisable) return vm().prixUtilisable(v);
     if (!v || v.prix_masque) return false;
     var p = Number(v.prix);
     if (!isFinite(p) || p <= 0) return false;
@@ -70,6 +74,7 @@
     return true;
   }
   function ebayLien(url) {
+    if (vm() && vm().ebayLien) return vm().ebayLien(url);
     if (!url || url.indexOf("http") !== 0) return "";
     if (/campid=\d+/.test(url)) return url.replace(/campid=\d+/, "campid=" + CAMPID);
     return url + (url.indexOf("?") >= 0 ? "&" : "?") + "campid=" + CAMPID + "&mkcid=1&mkevt=1&toolid=10001";
@@ -93,6 +98,7 @@
     return { w: w, lib: "plus tardive (poids " + w.toFixed(2) + ")" };
   }
   function euro(n) {
+    if (vm() && vm().euro) return vm().euro(n);
     if (!isFinite(n)) return "—";
     return n.toLocaleString("fr-FR", { style: "currency", currency: "EUR" });
   }
@@ -155,6 +161,7 @@
     return data.pokemon[n - 1] || null;
   }
   function maxVenteBrute(ventes) {
+    if (vm() && vm().maxVenteBrute) return vm().maxVenteBrute(ventes);
     var best = null;
     (ventes || []).forEach(function (v) {
       if (estGradee(v) || !prixUtilisable(v)) return;
@@ -514,14 +521,20 @@
       ".tcg-onglets{display:flex;gap:8px;margin:12px 0}",
       ".tcg-onglets button{border:1px solid #111;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}",
       ".tcg-onglets button.on{background:#111;color:#fff}",
-      ".tcg-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}",
-      ".tcg-k{border:1px solid #e3e3e3;border-radius:10px;padding:8px;background:#fafafa;font-size:.82rem}",
-      ".tcg-k img{width:100%;height:auto;aspect-ratio:63/88;object-fit:contain;background:#eee;border-radius:6px}",
-      ".tcg-k .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;background:#eee;padding:1px 4px;border-radius:4px}",
+      ".tcg-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,140px));justify-content:start;gap:10px}",
+      ".tcg-k{border:1px solid #e3e3e3;border-radius:10px;padding:6px;background:#fafafa;font-size:.75rem;line-height:1.3;max-width:140px;min-width:0}",
+      ".tcg-k button.tcg-zoom-btn{display:block;width:100%;margin:0;padding:0;border:0;background:transparent;cursor:zoom-in}",
+      ".tcg-k img{width:100%;max-width:140px;height:auto;aspect-ratio:63/88;object-fit:contain;background:#eee;border-radius:6px;display:block}",
+      ".tcg-k .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.68rem;background:#eee;padding:1px 4px;border-radius:4px;word-break:break-all}",
       ".tcg-k .prix{font-weight:700;color:#9b1c1c;margin-top:4px}",
       ".tcg-k .sans{font-weight:600;color:#5a5a5a;margin-top:4px}",
       ".tcg-k a{color:#0b3d91}",
-      "a.c.tcg-ouvert{outline:2px solid #d0021b;outline-offset:2px}"
+      "a.c.tcg-ouvert{outline:2px solid #d0021b;outline-offset:2px}",
+      "#tcg-zoom{display:none;position:fixed;inset:0;z-index:10050;background:rgba(17,17,17,.82);align-items:center;justify-content:center;padding:24px}",
+      "#tcg-zoom.on{display:flex}",
+      "#tcg-zoom img{max-width:min(92vw,520px);max-height:88vh;width:auto;height:auto;border-radius:10px;box-shadow:0 8px 40px rgba(0,0,0,.45)}",
+      "#tcg-zoom .tcg-zoom-fermer{position:absolute;top:16px;right:16px;border:0;background:#fff;color:#111;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}",
+      "@media (max-width:560px){.tcg-grille{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}.tcg-k{max-width:none}.tcg-k img{max-width:none}}"
     ].join("");
     document.head.appendChild(s);
   }
@@ -619,12 +632,60 @@
     return null;
   }
 
+  function fermerZoom() {
+    var z = $("tcg-zoom");
+    if (z) z.classList.remove("on");
+  }
+  function agrandirImage(src, alt) {
+    if (!src) return;
+    css();
+    var z = $("tcg-zoom");
+    if (!z) {
+      z = document.createElement("div");
+      z.id = "tcg-zoom";
+      z.setAttribute("role", "dialog");
+      z.setAttribute("aria-modal", "true");
+      z.innerHTML = '<button type="button" class="tcg-zoom-fermer">Fermer</button><img alt="">';
+      document.body.appendChild(z);
+      z.addEventListener("click", function (e) {
+        if (e.target === z || (e.target && e.target.classList && e.target.classList.contains("tcg-zoom-fermer"))) fermerZoom();
+      });
+      if (!w._tcgZoomEsc) {
+        w._tcgZoomEsc = true;
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && $("tcg-zoom") && $("tcg-zoom").classList.contains("on")) {
+            e.preventDefault();
+            e.stopPropagation();
+            fermerZoom();
+          }
+        }, true);
+      }
+    }
+    var im = z.querySelector("img");
+    im.alt = alt || "";
+    im.src = src;
+    z.classList.add("on");
+  }
+  function brancherZoom(box) {
+    if (!box || box.dataset.zoomOk) return;
+    box.dataset.zoomOk = "1";
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest(".tcg-zoom-btn");
+      if (!b || !box.contains(b)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      var img = b.querySelector("img");
+      agrandirImage(b.getAttribute("data-zoom"), img ? img.alt : "");
+    });
+  }
   function rendreCartes(box, rec, lang, cards, sets) {
     if (!cards || !cards.length) {
       var lib = { fr: "française", ja: "japonaise", en: "anglaise" }[lang] || lang;
+      box.className = "";
       box.innerHTML = "<p>Aucune carte " + lib + " n’est indiquée dans TCGdex pour ce Pokémon.</p>";
       return;
     }
+    box.className = "tcg-grille";
     box.innerHTML = cards.map(function (k) {
       var sid = setIdOf(k);
       var sett = sets[sid] || {};
@@ -633,7 +694,14 @@
       var tot = sett.cardCount && (sett.cardCount.official || sett.cardCount.total);
       var numero = k.localId + (tot ? "/" + tot : "");
       var vente = ventePourCarteTcg(rec, k, lang);
-      var img = k.image ? '<img alt="" loading="lazy" decoding="async" src="' + esc(k.image) + '/low.webp">' : '<div class="sans" style="aspect-ratio:63/88;display:flex;align-items:center;justify-content:center;background:#eee">Pas d’image</div>';
+      var img;
+      if (k.image) {
+        var lo = esc(k.image) + "/low.webp";
+        var hi = esc(k.image) + "/high.webp";
+        img = '<button type="button" class="tcg-zoom-btn" data-zoom="' + hi + '" aria-label="Agrandir la carte"><img alt="" loading="lazy" decoding="async" src="' + lo + '" width="140" height="195"></button>';
+      } else {
+        img = '<div class="sans" style="aspect-ratio:63/88;display:flex;align-items:center;justify-content:center;background:#eee">Pas d’image</div>';
+      }
       var prixHtml;
       if (vente) {
         var d = dateFR(vente.date);
@@ -647,6 +715,7 @@
       return '<article class="tcg-k"><div>' + img + "</div><div><b>" + esc(k.name) + "</b></div><div>" + esc(serie) + " · n° " + esc(numero) + (date ? " · " + dateFR(date) : "") + "</div>" +
         '<div>Id : <span class="id">' + esc(k.id) + "</span></div>" + prixHtml + "</article>";
     }).join("");
+    brancherZoom(box);
   }
 
   function ouvrirFiche(n) {
