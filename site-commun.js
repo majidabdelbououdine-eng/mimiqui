@@ -14,7 +14,7 @@
     add("data-series-cartes-meta.js?v=20261203k","data-series-meta");
     add("data-mes-prix.js?v=20261203k","data-mes-prix");
     add("data-tendances.js?v=20261203k","data-tendances");
-    add("vente-max-ebay.js?v=20261203k","vente-max-ebay");
+    add("vente-max-ebay.js?v=20261203l","vente-max-ebay");
     add("premiere-carte-tcg.js?v=20261203k","premiere-carte-tcg");
   })();
 })();

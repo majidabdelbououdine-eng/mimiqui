@@ -77,7 +77,7 @@
     var rel = 'target="_blank" rel="nofollow sponsored noopener"';
     return '<div class="ep-ebay mq-btns-ebay">'
       + '<a class="btn-ebay btn-vente-realisee" href="' + esc(vendu) + '" ' + rel + ">Vente r\u00e9alis\u00e9e</a>"
-      + '<a class="btn-ebay btn-annonces-ebay" href="' + esc(enCours) + '" ' + rel + ">Annonces eBay</a>"
+      + '<a class="btn-ebay btn-annonces-ebay" href="' + esc(enCours) + '" ' + rel + ">Rechercher sur eBay</a>"
       + "</div>";
   }
   function euro(n) {
