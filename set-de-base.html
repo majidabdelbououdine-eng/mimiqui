@@ -369,7 +369,7 @@ function aff(){
     if(rr&&c.r!==rr)return;
     if(t&&(c.nom+" "+c.n).toLowerCase().indexOf(t)<0)return;
     n++;
-    h+='<div class="ep-c"><a class="ep-lien" href="'+ebaySearch(c)+'" target="_blank" rel="sponsored noopener" title="Chercher cette carte sur eBay"><img decoding="async" loading="lazy" src="'+c.img+'" alt="'+e(c.nom)+' '+c.n+'/102 Set de Base" width="600" height="825"></a>'+dep(c)+'<a class="ep-lien ep-nom" href="'+ebaySearch(c)+'" target="_blank" rel="sponsored noopener"><b>'+e(c.nom)+'</b></a><div class="ep-meta"><small>N° '+c.n+'/102</small>'+badge(c)+'</div>'+cote(c)+liensEbay(c)+'</div>';
+    h+='<div class="ep-c" id="carte-'+c.n+'"><a class="ep-lien" href="'+ebaySearch(c)+'" target="_blank" rel="sponsored noopener" title="Chercher cette carte sur eBay"><img decoding="async" loading="lazy" src="'+c.img+'" alt="'+e(c.nom)+' '+c.n+'/102 Set de Base" width="600" height="825"></a>'+dep(c)+'<a class="ep-lien ep-nom" href="'+ebaySearch(c)+'" target="_blank" rel="sponsored noopener"><b>'+e(c.nom)+'</b></a><div class="ep-meta"><small>N° '+c.n+'/102</small>'+badge(c)+'</div>'+cote(c)+liensEbay(c)+'</div>';
   });
   g.innerHTML=h;nb.textContent=n+" carte"+(n>1?"s":"");
 }
@@ -449,4 +449,4 @@ document.addEventListener("keydown",function(ev){
 @media (max-width:520px){.cookie-info{flex-direction:column;align-items:stretch}}
 </style>
 <script>(function(){var b=document.getElementById("cookie-info");if(!b)return;var k="coin-mimiqui-info-cookies",vu=false;try{vu=localStorage.getItem(k)==="1"}catch(e){}if(!vu)b.hidden=false;document.getElementById("cookie-ok").addEventListener("click",function(){b.hidden=true;try{localStorage.setItem(k,"1")}catch(e){}});})();</script>
-<script src="vente-max-ebay.js?v=20261203j"></script><script src="site-commun.js?v=20261203i" defer></script><p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affili&eacute;s</a> &middot; <a href="mentions-legales.html">Mentions l&eacute;gales</a></p><style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style></body></html>
+<script src="vente-max-ebay.js?v=20261203k"></script><script src="site-commun.js?v=20261203k" defer></script><p class="pied-legal">Site de fan non officiel &middot; <a href="mentions-legales.html#liens">Liens affili&eacute;s</a> &middot; <a href="mentions-legales.html">Mentions l&eacute;gales</a></p><style>.pied-legal{margin:1.2rem auto 1.4rem;text-align:center;font-size:.72rem;font-weight:300;color:#7a869a;letter-spacing:.02em}.pied-legal a{color:#7a869a;text-decoration:underline}</style></body></html>

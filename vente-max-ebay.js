@@ -6,16 +6,16 @@
   var CAMPID = "5339225196";
   var SENTINELLE = 8888888.88;
   var ARCHIVES = [
-    { slug: "set-de-base", global: "SET_DE_BASE_VENTES", verrou: "set-de-base", page: "set-de-base.html" },
-    { slug: "jungle", global: "JUNGLE_VENTES", page: "jungle.html" },
-    { slug: "fossile", global: "FOSSILE_VENTES", page: "fossile.html" },
-    { slug: "team-rocket", global: "TEAM_ROCKET_VENTES", page: "team-rocket.html" },
-    { slug: "neo-genesis", global: "NEO_GENESIS_VENTES", page: "neo-genesis.html" },
-    { slug: "neo-discovery", global: "NEO_DISCOVERY_VENTES", page: "neo-discovery.html" },
-    { slug: "neo-revelation", global: "NEO_REVELATION_VENTES", page: "neo-revelation.html" },
-    { slug: "neo-destiny", global: "NEO_DESTINY_VENTES", page: "neo-destiny.html" },
-    { slug: "expedition", global: "EXPEDITION_VENTES", page: "expedition.html" },
-    { slug: "aquapolis", global: "AQUAPOLIS_VENTES", page: "aquapolis.html" }
+    { slug: "set-de-base", global: "SET_DE_BASE_VENTES", verrou: "set-de-base", page: "set-de-base.html", label: "Set de Base", customid: "set-de-base" },
+    { slug: "jungle", global: "JUNGLE_VENTES", page: "jungle.html", label: "Jungle", customid: "jungle" },
+    { slug: "fossile", global: "FOSSILE_VENTES", page: "fossile.html", label: "Fossile", customid: "fossile" },
+    { slug: "team-rocket", global: "TEAM_ROCKET_VENTES", page: "team-rocket.html", label: "Team Rocket", customid: "team-rocket" },
+    { slug: "neo-genesis", global: "NEO_GENESIS_VENTES", page: "neo-genesis.html", label: "Neo Genesis", customid: "neo-genesis" },
+    { slug: "neo-discovery", global: "NEO_DISCOVERY_VENTES", page: "neo-discovery.html", label: "Neo Discovery", customid: "neo-discovery" },
+    { slug: "neo-revelation", global: "NEO_REVELATION_VENTES", page: "neo-revelation.html", label: "Neo Revelation", customid: "neo-revelation" },
+    { slug: "neo-destiny", global: "NEO_DESTINY_VENTES", page: "neo-destiny.html", label: "Neo Destiny", customid: "neo-destiny" },
+    { slug: "expedition", global: "EXPEDITION_VENTES", page: "expedition.html", label: "Expedition", customid: "expedition" },
+    { slug: "aquapolis", global: "AQUAPOLIS_VENTES", page: "aquapolis.html", label: "Aquapolis", customid: "aquapolis" }
   ];
 
   function dateISO(d) {
@@ -52,6 +52,33 @@
     if (!url || String(url).indexOf("http") !== 0) return "";
     if (/campid=\d+/.test(url)) return url.replace(/campid=\d+/, "campid=" + CAMPID);
     return url + (url.indexOf("?") >= 0 ? "&" : "?") + "campid=" + CAMPID + "&mkcid=1&mkevt=1&toolid=10001";
+  }
+  function estLienItem(url) {
+    return !!(url && /ebay\.[^/]+\/itm\//i.test(String(url)));
+  }
+  function rechercheEbay(nom, numero, serie, sold, customid) {
+    var q = [nom, numero, serie].filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+    var u = "https://www.ebay.fr/sch/i.html?_nkw=" + encodeURIComponent(q)
+      + "&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=" + CAMPID
+      + "&customid=" + encodeURIComponent(customid || "mimiqui")
+      + "&toolid=10001&mkevt=1";
+    if (sold) u += "&LH_Sold=1&LH_Complete=1";
+    return u;
+  }
+  function lienVenteRealisee(info, ids, meta) {
+    var v = info && info.vente && !info.reserve ? info.vente : null;
+    var href = v ? ebayLien(v.lien) : "";
+    if (estLienItem(href)) return href;
+    return rechercheEbay(ids && ids.nom, ids && ids.numero, meta && meta.label, true, meta && meta.customid);
+  }
+  function htmlBoutonsEbay(info, ids, meta) {
+    var vendu = lienVenteRealisee(info, ids, meta);
+    var enCours = rechercheEbay(ids && ids.nom, ids && ids.numero, meta && meta.label, false, meta && meta.customid);
+    var rel = 'target="_blank" rel="nofollow sponsored noopener"';
+    return '<div class="ep-ebay mq-btns-ebay">'
+      + '<a class="btn-ebay btn-vente-realisee" href="' + esc(vendu) + '" ' + rel + ">Vente r\u00e9alis\u00e9e</a>"
+      + '<a class="btn-ebay btn-annonces-ebay" href="' + esc(enCours) + '" ' + rel + ">Annonces eBay</a>"
+      + "</div>";
   }
   function euro(n) {
     if (!isFinite(n)) return "—";
@@ -156,8 +183,6 @@
     var d = dateFR(v.date);
     var h = '<p class="ep-vente-max">Vente eBay la plus élevée : <strong>' + euro(Number(v.prix)) + "</strong>";
     if (d) h += " · " + esc(d);
-    var href = ebayLien(v.lien);
-    if (href) h += ' · <a href="' + esc(href) + '" target="_blank" rel="sponsored noopener">Voir sur eBay</a>';
     h += "</p>";
     return h;
   }
@@ -165,7 +190,17 @@
     if (document.getElementById("ep-vente-max-css")) return;
     var s = document.createElement("style");
     s.id = "ep-vente-max-css";
-    s.textContent = ".ep-vente-max{margin:.35rem 0 .2rem;font-size:.86rem;line-height:1.4;color:#1a1a1a}.ep-vente-max strong{color:#9b1c1c}.ep-vente-max a{color:#0b3d91}.ep-vente-max .na{color:#5a5a5a;font-weight:600}";
+    s.textContent = [
+      ".ep-vente-max{margin:.35rem 0 .2rem;font-size:.86rem;line-height:1.4;color:#1a1a1a}",
+      ".ep-vente-max strong{color:#9b1c1c}",
+      ".ep-vente-max .na{color:#5a5a5a;font-weight:600}",
+      ".ep-ebay.mq-btns-ebay{display:flex;flex-wrap:wrap;gap:6px;margin:.35rem 0 .2rem;padding:0}",
+      ".ep-ebay.mq-btns-ebay a,.tcg-k .ep-ebay.mq-btns-ebay a{display:inline-flex;align-items:center;justify-content:center;flex:1 1 calc(50% - 6px);min-height:32px;padding:6px 10px;border-radius:999px;font:700 .72rem/1.2 'Source Sans 3',Arial,sans-serif;letter-spacing:.03em;text-decoration:none;text-align:center;color:#fff!important;-webkit-text-fill-color:#fff!important;box-sizing:border-box}",
+      ".ep-ebay.mq-btns-ebay a.btn-vente-realisee{background:#0b3d91!important}",
+      ".ep-ebay.mq-btns-ebay a.btn-vente-realisee:hover,.ep-ebay.mq-btns-ebay a.btn-vente-realisee:focus-visible{background:#072e6e!important}",
+      ".ep-ebay.mq-btns-ebay a.btn-annonces-ebay{background:#0064d2!important}",
+      ".ep-ebay.mq-btns-ebay a.btn-annonces-ebay:hover,.ep-ebay.mq-btns-ebay a.btn-annonces-ebay:focus-visible{background:#0054b0!important}"
+    ].join("");
     document.head.appendChild(s);
   }
   function numeroArticle(art) {
@@ -188,34 +223,49 @@
     var nom = b ? (b.textContent || "").trim() : "";
     return { n: n, numero: numero, nom: nom };
   }
+  function placerBoutons(art, info, ids, meta) {
+    var html = htmlBoutonsEbay(info, ids, meta);
+    var ebay = art.querySelector(".ep-ebay");
+    if (ebay) {
+      if (ebay.outerHTML !== html && ebay.parentNode) ebay.outerHTML = html;
+      return;
+    }
+    var wrap = document.createElement("div");
+    wrap.innerHTML = html;
+    var node = wrap.firstChild;
+    var after = art.querySelector(".ep-vente-max") || art.querySelector(".ep-cote") || art.querySelector(".ep-meta");
+    if (after && after.nextSibling) after.parentNode.insertBefore(node, after.nextSibling);
+    else if (after) after.parentNode.appendChild(node);
+    else art.appendChild(node);
+  }
   function annoterGrille() {
     var grid = document.getElementById("ep-grid");
     if (!grid) return;
     css();
     var slug = pageSlug();
     if (!slug) return;
+    var meta = ARCHIVES.filter(function (x) { return x.slug === slug; })[0];
     grid.querySelectorAll(".ep-c").forEach(function (art) {
       var ids = numeroArticle(art);
       var info = venteMaxPourCarte(slug, ids.n, ids.numero, ids.nom);
       var html = htmlBlocVenteMax(info);
       var bloc = art.querySelector(".ep-vente-max");
       if (bloc) {
-        if (bloc.outerHTML !== html && bloc.parentNode) {
-          bloc.outerHTML = html;
+        if (bloc.outerHTML !== html && bloc.parentNode) bloc.outerHTML = html;
+      } else {
+        var wrap = document.createElement("div");
+        wrap.innerHTML = html;
+        var node = wrap.firstChild;
+        var after = art.querySelector(".ep-cote") || art.querySelector(".ep-meta") || art.querySelector(".ep-nom");
+        if (after && after.nextSibling) after.parentNode.insertBefore(node, after.nextSibling);
+        else if (after) after.parentNode.appendChild(node);
+        else {
+          var ebay0 = art.querySelector(".ep-ebay");
+          if (ebay0) art.insertBefore(node, ebay0);
+          else art.appendChild(node);
         }
-        return;
       }
-      var wrap = document.createElement("div");
-      wrap.innerHTML = html;
-      var node = wrap.firstChild;
-      var after = art.querySelector(".ep-cote") || art.querySelector(".ep-meta") || art.querySelector(".ep-nom");
-      if (after && after.nextSibling) after.parentNode.insertBefore(node, after.nextSibling);
-      else if (after) after.parentNode.appendChild(node);
-      else {
-        var ebay = art.querySelector(".ep-ebay");
-        if (ebay) art.insertBefore(node, ebay);
-        else art.appendChild(node);
-      }
+      placerBoutons(art, info, ids, meta);
     });
   }
   function observerGrille() {
@@ -258,6 +308,9 @@
     maxVenteBrute: maxVenteBrute,
     venteMaxPourCarte: venteMaxPourCarte,
     htmlBlocVenteMax: htmlBlocVenteMax,
+    htmlBoutonsEbay: htmlBoutonsEbay,
+    rechercheEbay: rechercheEbay,
+    lienVenteRealisee: lienVenteRealisee,
     carteArchive: carteArchive,
     annoterGrille: annoterGrille
   };

@@ -530,6 +530,24 @@
       ".tcg-k .sans{font-weight:600;color:#5a5a5a;margin-top:4px}",
       ".tcg-k a{color:#0b3d91}",
       "a.c.tcg-ouvert{outline:2px solid #d0021b;outline-offset:2px}",
+      ".visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}",
+      "#accueil-programme{margin:1.35rem auto 0;padding:0 0 .2rem}",
+      "#accueil-programme .ap-prog-in{background:#fff;border:1px solid rgba(17,17,17,.14);border-top:6px solid #d0021b;border-radius:14px;padding:22px 26px 20px}",
+      "#accueil-programme h2{font-family:var(--titre-font,'Bodoni Moda',Georgia,serif);font-size:clamp(1.45rem,3.2vw,2.1rem);font-weight:500;line-height:1.15;margin:0 0 .45rem;color:#111}",
+      "#accueil-programme .ap-prog-chapo{margin:0 0 1rem;max-width:52rem;color:#222;font-size:.95rem}",
+      "#accueil-programme .ap-prog-chapo a{color:#d0021b;font-weight:700}",
+      "#accueil-programme .ap-prog-outils{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}",
+      "#accueil-programme-q{flex:1;min-width:200px;max-width:28rem;padding:10px 12px;font-size:1rem;border:1px solid #ccc;border-radius:10px}",
+      "#accueil-programme .ap-prog-lien{display:inline-block;background:#111;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-weight:700;font-size:.9rem}",
+      "#accueil-programme-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}",
+      "#accueil-programme-liste .ap-prog-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;margin:0;padding:10px 8px;border:1px solid #e3e3e3;border-radius:12px;background:#fafafa;cursor:pointer;font:inherit;color:inherit}",
+      "#accueil-programme-liste .ap-prog-c:hover,#accueil-programme-liste .ap-prog-c:focus{outline:2px solid #d0021b;outline-offset:2px}",
+      "#accueil-programme-liste img{width:96px;height:96px;object-fit:contain}",
+      "#accueil-programme-liste b{font-size:.75rem;color:#777;font-weight:700}",
+      "#accueil-programme-liste .nom{font-size:.95rem;font-weight:700;line-height:1.25}",
+      "#accueil-programme-liste .nom small{display:block;font-weight:400;color:#5a5a5a;font-size:.75rem}",
+      "#accueil-programme-liste .cote{font-size:.72rem;font-weight:600;line-height:1.35;color:#7a1c1c;background:#f8ecec;border-radius:6px;padding:4px 6px}",
+      "@media (max-width:560px){#accueil-programme .ap-prog-in{padding:16px 14px}#accueil-programme-liste{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}#accueil-programme-liste img{width:80px;height:80px}}",
       "#tcg-zoom{display:none;position:fixed;inset:0;z-index:10050;background:rgba(17,17,17,.82);align-items:center;justify-content:center;padding:24px}",
       "#tcg-zoom.on{display:flex}",
       "#tcg-zoom img{max-width:min(92vw,520px);max-height:88vh;width:auto;height:auto;border-radius:10px;box-shadow:0 8px 40px rgba(0,0,0,.45)}",
@@ -707,10 +725,15 @@
         var d = dateFR(vente.date);
         prixHtml = '<div class="prix">' + euro(vente.prix) + (d ? " · " + d : "") + (vente.surcharge ? " · surcharge" : "") + "</div>";
         if (vente.titre) prixHtml += "<div>" + esc(vente.titre) + "</div>";
-        var href = ebayLien(vente.lien);
-        if (href) prixHtml += '<div><a target="_blank" rel="noopener sponsored" href="' + esc(href) + '">Voir la vente sur eBay</a></div>';
       } else {
         prixHtml = '<div class="sans">aucune vente</div>';
+      }
+      if (w.mimiquiVenteMax && w.mimiquiVenteMax.htmlBoutonsEbay) {
+        prixHtml += w.mimiquiVenteMax.htmlBoutonsEbay(
+          { vente: vente || null, reserve: false },
+          { nom: k.name, numero: numero },
+          { label: serie, customid: "premiere-tcg" }
+        );
       }
       return '<article class="tcg-k"><div>' + img + "</div><div><b>" + esc(k.name) + "</b></div><div>" + esc(serie) + " · n° " + esc(numero) + (date ? " · " + dateFR(date) : "") + "</div>" +
         '<div>Id : <span class="id">' + esc(k.id) + "</span></div>" + prixHtml + "</article>";
@@ -968,6 +991,80 @@
     dateFR: dateFR
   };
 
+  function estAccueil() {
+    var page = (location.pathname.split("/").pop() || "").toLowerCase();
+    return page === "" || page === "index.html" || page === "accueil.html";
+  }
+  function spriteOfficiel(n) {
+    return "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/" + n + ".png";
+  }
+  function htmlCarteAccueil(rec) {
+    var n = rec.n;
+    return '<button type="button" class="ap-prog-c" data-n="' + n + '">' +
+      '<img alt="" loading="lazy" decoding="async" width="96" height="96" src="' + spriteOfficiel(n) + '">' +
+      "<b>n° " + String(n).padStart(4, "0") + "</b>" +
+      '<span class="nom">' + esc(rec.nom_fr || "") + (rec.nom_en ? " <small>" + esc(rec.nom_en) + "</small>" : "") + "</span>" +
+      '<span class="cote">' + esc(ligneCote(rec)) + "</span></button>";
+  }
+  function rendreAccueilProgramme(filtre) {
+    var box = $("accueil-programme-liste");
+    if (!box) return;
+    var q = String(filtre || "").trim();
+    var liste = [];
+    if (q) {
+      hitsRecherche(q).forEach(function (h) {
+        var rec = etat.parN[+h.n];
+        if (rec) liste.push(rec);
+      });
+    } else {
+      Object.keys(etat.parN).forEach(function (k) {
+        var rec = etat.parN[k];
+        if (rec && rec.rang) liste.push(rec);
+      });
+      liste.sort(function (a, b) { return a.rang - b.rang; });
+      liste = liste.slice(0, 12);
+    }
+    if (!liste.length) {
+      box.innerHTML = q ? "<p>Aucun Pokémon ne correspond à cette recherche.</p>" : "<p>Aucune vente archivée pour le moment.</p>";
+      return;
+    }
+    box.innerHTML = liste.map(htmlCarteAccueil).join("");
+  }
+  function brancherAccueil() {
+    var sec = $("accueil-programme");
+    if (!sec || sec.dataset.ok) return;
+    sec.dataset.ok = "1";
+    var q = $("accueil-programme-q");
+    var tmr;
+    if (q) {
+      q.addEventListener("input", function () {
+        clearTimeout(tmr);
+        tmr = setTimeout(function () { rendreAccueilProgramme(q.value); }, 160);
+      });
+      if (q.form) q.form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        rendreAccueilProgramme(q.value);
+        var recs = hitsRecherche(q.value);
+        if (recs.length === 1) ouvrirFiche(+recs[0].n);
+      });
+    }
+    var liste = $("accueil-programme-liste");
+    if (liste) {
+      liste.addEventListener("click", function (e) {
+        var b = e.target.closest(".ap-prog-c");
+        if (!b) return;
+        var n = +b.getAttribute("data-n");
+        if (n) ouvrirFiche(n);
+      });
+    }
+    rendreAccueilProgramme(q && q.value ? q.value : "");
+  }
+  function pretAccueil() {
+    css();
+    calculerTout();
+    brancherAccueil();
+  }
+
   function pretUI() {
     css();
     construireOutils();
@@ -981,15 +1078,15 @@
   function demarrer() {
     var page = (location.pathname.split("/").pop() || "").toLowerCase();
     var jobs = [chargerMesPrix(), chargerTendances()];
-    if (page === "cartes-pokemon.html") jobs.push(chargerArchives());
+    if (page === "cartes-pokemon.html" || estAccueil()) jobs.push(chargerArchives());
     Promise.all(jobs).then(function () {
       if (page === "cartes-pokemon.html") pretUI();
-      else {
-        calculerTout();
-      }
+      else if (estAccueil()) pretAccueil();
+      else calculerTout();
     }).catch(function (e) {
       console.error(e);
       if (page === "cartes-pokemon.html") pretUI();
+      else if (estAccueil()) pretAccueil();
     });
   }
 
