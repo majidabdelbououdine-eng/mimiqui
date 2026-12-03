@@ -1,0 +1,1026 @@
+{
+  "set": "Neo Discovery",
+  "genere": "2026-12-03",
+  "periode": {
+    "de": "2026-09-17",
+    "a": "2026-11-29"
+  },
+  "statut": "partiel",
+  "couverture": "holos uniquement (15/17 holos Pokécardex : 1–5, 7–10, 12–17 ; pas de 6/75 ni 11/75)",
+  "note": "Source : eBay.fr ventes terminées, relevé le 3/12/2026, holos uniquement pour l’instant (ventes du 17 septembre au 29 novembre 2026). Les ventes gradées (PSA, PCA, CCC, etc.) sont indiquées à part et ne sont pas mélangées aux statistiques de prix brut (min / médiane / max). Aucune vente relevée pour les holos 6/75, 11/75, ni pour 18/75 et 19/75.",
+  "total_ventes": 45,
+  "cartes_avec_ventes": 15,
+  "ventes_gradees": 6,
+  "cartes": [
+    {
+      "n": 1,
+      "nom": "Mentali",
+      "numero": "1/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon JCC Espeon Holo Anglais Neo Discovery 1/75 1st ed (2001) US ENG",
+          "prix": 117.18,
+          "devise": "EUR",
+          "date": "2026-11-29",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        },
+        {
+          "titre": "Carte Pokemon Mentali 1/75 Holo Neo Discovery NM",
+          "prix": 855.0,
+          "devise": "EUR",
+          "date": "2026-11-15",
+          "etat": "NM",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Nintendo Pokémon JCC Mentali Holo neo discovery 1/75 Carte Française",
+          "prix": 249.26,
+          "devise": "EUR",
+          "date": "2026-10-25",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Mentali 1/75 Holo Neo Discovery Exc",
+          "prix": 391.0,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "EXC",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 4,
+        "min": 117.18,
+        "median": 320.13,
+        "max": 855.0,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 2,
+      "nom": "Foretress",
+      "numero": "2/75",
+      "ventes": [
+        {
+          "titre": "Forretress 2/75 Neo Discovery Unlimited Holo Rare Pokemon Card - MP",
+          "prix": 17.95,
+          "devise": "EUR",
+          "date": "2026-11-01",
+          "etat": "MP",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        },
+        {
+          "titre": "Pokémon - Forretress 2/75 - Neo Discovery - Holo Rare / ENG",
+          "prix": 6.55,
+          "devise": "EUR",
+          "date": "2026-10-15",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 6.55,
+        "median": 12.25,
+        "max": 17.95,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 3,
+      "nom": "Kapoera",
+      "numero": "3/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokemon KAPOERA 3/75 HOLO - Booster : Neo Discovery FR 2001",
+          "prix": 19.99,
+          "devise": "EUR",
+          "date": "2026-11-11",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon KAPOERA 3/75 HOLO Néo Discovery Wizards FR",
+          "prix": 49.9,
+          "devise": "EUR",
+          "date": "2026-10-29",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Kapoera Holo 3/75 Wizards Neo Discovery Francais FR",
+          "prix": 40.52,
+          "devise": "EUR",
+          "date": "2026-09-26",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Kapoera Holo 3/75 Néo Discovery Fr",
+          "prix": 18.29,
+          "devise": "EUR",
+          "date": "2026-09-20",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 4,
+        "min": 18.29,
+        "median": 30.255000000000003,
+        "max": 49.9,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 4,
+      "nom": "Démolosse",
+      "numero": "4/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon Démolosse 4/75 HOLO Neo Discovery ED2 Wizards",
+          "prix": 104.69,
+          "devise": "EUR",
+          "date": "2026-10-31",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Démolosse 4/75 Holo Edition 2 Ed 2 Néo Discovery Wizards FR",
+          "prix": 104.99,
+          "devise": "EUR",
+          "date": "2026-10-30",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "2001 Pokemon GERMAN Unlimited Neo Discovery Hundemon-Houndoom Holo 4/75 PSA 8",
+          "prix": 299.0,
+          "devise": "EUR",
+          "date": "2026-10-20",
+          "etat": "PSA 8",
+          "site": "ebay.fr",
+          "langue_titre": "DE",
+          "gradee": true,
+          "grade": "PSA 8"
+        },
+        {
+          "titre": "Pokémon Houndoom 4/75 Neo Discovery Holo ENG PCA 9 2001 Vintage USA",
+          "prix": 109.99,
+          "devise": "EUR",
+          "date": "2026-10-12",
+          "etat": "PCA 9",
+          "site": "ebay.fr",
+          "langue_titre": "EN",
+          "gradee": true,
+          "grade": "PCA 9"
+        },
+        {
+          "titre": "Pokémon Houndoom 4/75 Neo Discovery Holo ENG PCA 9 2001 Vintage USA",
+          "prix": 149.99,
+          "devise": "EUR",
+          "date": "2026-09-29",
+          "etat": "PCA 9",
+          "site": "ebay.fr",
+          "langue_titre": "EN",
+          "gradee": true,
+          "grade": "PCA 9"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 104.69,
+        "median": 104.84,
+        "max": 104.99,
+        "devise": "EUR",
+        "hors_gradees": true
+      },
+      "ventes_gradees": 3
+    },
+    {
+      "n": 5,
+      "nom": "Malosse",
+      "numero": "5/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon Malosse Holo 5/75 Wizards Néo Discovery FR",
+          "prix": 121.04,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Houndour 1st Edition Holo SWIRL 5/75 Neo Discovery",
+          "prix": 156.7,
+          "devise": "EUR",
+          "date": "2026-10-13",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 121.04,
+        "median": 138.87,
+        "max": 156.7,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 6,
+      "nom": "Kabutops",
+      "numero": "6/75",
+      "ventes": []
+    },
+    {
+      "n": 7,
+      "nom": "Magnéti",
+      "numero": "7/75",
+      "ventes": [
+        {
+          "titre": "NEO DISCOVERY HOLO N° 7/75 MAGNEMITE",
+          "prix": 4.38,
+          "devise": "EUR",
+          "date": "2026-09-18",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "EN"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 4.38,
+        "median": 4.38,
+        "max": 4.38,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 8,
+      "nom": "Tarpaud",
+      "numero": "8/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon Tarpaud 8/75 Holo Français (2001) Néo Discovery",
+          "prix": 116.71,
+          "devise": "EUR",
+          "date": "2026-10-14",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Tarpaud Holo - 1st edition - Neo Discovery 8/75 Fr",
+          "prix": 350.0,
+          "devise": "EUR",
+          "date": "2026-10-12",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 116.71,
+        "median": 233.355,
+        "max": 350.0,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 9,
+      "nom": "Tartard",
+      "numero": "9/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokemon Tartard 9/75 Holo Neo Discovery Exc",
+          "prix": 85.0,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "EXC",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Tartard 9/75 holo FR Neo Discovery",
+          "prix": 130.7,
+          "devise": "EUR",
+          "date": "2026-10-03",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 85.0,
+        "median": 107.85,
+        "max": 130.7,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 10,
+      "nom": "Cizayox",
+      "numero": "10/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokemon Cizayox 10/75 Holo Neo Discovery NM",
+          "prix": 381.99,
+          "devise": "EUR",
+          "date": "2026-11-15",
+          "etat": "NM",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Cizayox 10/75 HOLO Neo Discovery ED2 Wizards",
+          "prix": 93.04,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Cizayox 10/75 HOLO Neo Discovery ED2 Wizards CCC8",
+          "prix": 303.84,
+          "devise": "EUR",
+          "date": "2026-10-14",
+          "etat": "CCC 8",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "gradee": true,
+          "grade": "CCC 8"
+        },
+        {
+          "titre": "Carte Pokémon Cizayox 10/75 HOLO Neo Discovery ED2 Wizards",
+          "prix": 101.04,
+          "devise": "EUR",
+          "date": "2026-10-03",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 93.04,
+        "median": 101.04,
+        "max": 381.99,
+        "devise": "EUR",
+        "hors_gradees": true
+      },
+      "ventes_gradees": 1
+    },
+    {
+      "n": 11,
+      "nom": "Queulorior",
+      "numero": "11/75",
+      "ventes": []
+    },
+    {
+      "n": 12,
+      "nom": "Tyranocif",
+      "numero": "12/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokemon Tyranocif 12/75 Holo Neo Discovery NM",
+          "prix": 361.0,
+          "devise": "EUR",
+          "date": "2026-11-15",
+          "etat": "NM",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Tyranocif 12/75 HOLO Neo Discovery Edition 2 Exc.",
+          "prix": 505.0,
+          "devise": "EUR",
+          "date": "2026-09-20",
+          "etat": "EXC",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "2001 Pokemon GERMAN Unlimited Neo Discovery Tyranitar-Despotar Holo 12/75 PSA 9",
+          "prix": 399.0,
+          "devise": "EUR",
+          "date": "2026-09-17",
+          "etat": "PSA 9",
+          "site": "ebay.fr",
+          "langue_titre": "DE",
+          "gradee": true,
+          "grade": "PSA 9"
+        }
+      ],
+      "stats": {
+        "n": 2,
+        "min": 361.0,
+        "median": 433.0,
+        "max": 505.0,
+        "devise": "EUR",
+        "hors_gradees": true
+      },
+      "ventes_gradees": 1
+    },
+    {
+      "n": 13,
+      "nom": "Noctali",
+      "numero": "13/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon Noctali 13/75 Holo Edition 2 PLASTIFIE Néo Discovery Wizards POOR!",
+          "prix": 229.99,
+          "devise": "EUR",
+          "date": "2026-11-06",
+          "etat": "POOR",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon FR Noctali Holo Neo Discovery 2001 13/75 PSA 7",
+          "prix": 3199.3,
+          "devise": "EUR",
+          "date": "2026-11-01",
+          "etat": "PSA 7",
+          "site": "ebay.fr",
+          "langue_titre": "FR",
+          "gradee": true,
+          "grade": "PSA 7"
+        },
+        {
+          "titre": "Carte Pokémon Noctali 13/75 Holo Edition 2 PLASTIFIE Néo Discovery Wizards POOR",
+          "prix": 229.99,
+          "devise": "EUR",
+          "date": "2026-10-25",
+          "etat": "POOR",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Noctali Holo 13/75 Neo Discovery Française",
+          "prix": 312.7,
+          "devise": "EUR",
+          "date": "2026-10-12",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Noctali 13/75 Holo Edition 2 PLASTIFIE Néo Discovery Wizards POOR",
+          "prix": 229.99,
+          "devise": "EUR",
+          "date": "2026-09-22",
+          "etat": "POOR",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 4,
+        "min": 229.99,
+        "median": 229.99,
+        "max": 312.7,
+        "devise": "EUR",
+        "hors_gradees": true
+      },
+      "ventes_gradees": 1
+    },
+    {
+      "n": 14,
+      "nom": "Zarbi A",
+      "numero": "14/75",
+      "ventes": [
+        {
+          "titre": "Pokemon - Unown A | Néo Découverte | 14/75 | Illimité | Neuf sous blister",
+          "prix": 7.75,
+          "devise": "EUR",
+          "date": "2026-10-26",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon ZARBI A 14/75 HOLO Néo Discovery Wizards FR",
+          "prix": 34.22,
+          "devise": "EUR",
+          "date": "2026-10-15",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Zarbi A Holo 14/75 Neo Discovery Pokemon TCG WOTC FR Wizards",
+          "prix": 44.99,
+          "devise": "EUR",
+          "date": "2026-10-05",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 7.75,
+        "median": 34.22,
+        "max": 44.99,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 15,
+      "nom": "Ursaring",
+      "numero": "15/75",
+      "ventes": [
+        {
+          "titre": "Ursaring 15/75 - Holo - Néo Discovery - Édition 1 Wizard",
+          "prix": 271.04,
+          "devise": "EUR",
+          "date": "2026-11-19",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokemon Ursaring 15/75 Holo Neo Discovery Exc",
+          "prix": 151.0,
+          "devise": "EUR",
+          "date": "2026-11-15",
+          "etat": "EXC",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon : Ursaring 15/75 Holo Neo Discovery 2001 FR EXCELLENT",
+          "prix": 145.04,
+          "devise": "EUR",
+          "date": "2026-10-26",
+          "etat": "EXCELLENT",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Ursaring 15/75 - Holo - Néo Discovery - Édition 1 Wizard",
+          "prix": 186.04,
+          "devise": "EUR",
+          "date": "2026-10-23",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 4,
+        "min": 145.04,
+        "median": 168.51999999999998,
+        "max": 271.04,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 16,
+      "nom": "Qulbutoké",
+      "numero": "16/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon : Qulbutoke 16/75 Holo Neo Discovery 2001 FR PLAYED",
+          "prix": 22.0,
+          "devise": "EUR",
+          "date": "2026-11-22",
+          "etat": "PLAYED",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon : Qulbutoke 16/75 Holo Neo Discovery 2001 FR NEAR MINT",
+          "prix": 61.04,
+          "devise": "EUR",
+          "date": "2026-10-18",
+          "etat": "NEAR MINT",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        },
+        {
+          "titre": "Carte Pokémon Qulbutoke 16/75 FR Holo Néo Discovery",
+          "prix": 146.3,
+          "devise": "EUR",
+          "date": "2026-10-01",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 3,
+        "min": 22.0,
+        "median": 61.04,
+        "max": 146.3,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 17,
+      "nom": "Yanma",
+      "numero": "17/75",
+      "ventes": [
+        {
+          "titre": "Carte Pokémon Yanma 17/75 Holo Neo Discovery - Français",
+          "prix": 52.7,
+          "devise": "EUR",
+          "date": "2026-11-19",
+          "etat": "non précisé",
+          "site": "ebay.fr",
+          "langue_titre": "FR"
+        }
+      ],
+      "stats": {
+        "n": 1,
+        "min": 52.7,
+        "median": 52.7,
+        "max": 52.7,
+        "devise": "EUR",
+        "hors_gradees": true
+      }
+    },
+    {
+      "n": 18,
+      "nom": "Dardargnan",
+      "numero": "18/75",
+      "ventes": []
+    },
+    {
+      "n": 19,
+      "nom": "Papilusion",
+      "numero": "19/75",
+      "ventes": []
+    },
+    {
+      "n": 20,
+      "nom": "Mentali",
+      "numero": "20/75",
+      "ventes": []
+    },
+    {
+      "n": 21,
+      "nom": "Foretress",
+      "numero": "21/75",
+      "ventes": []
+    },
+    {
+      "n": 22,
+      "nom": "Kapoera",
+      "numero": "22/75",
+      "ventes": []
+    },
+    {
+      "n": 23,
+      "nom": "Démolosse",
+      "numero": "23/75",
+      "ventes": []
+    },
+    {
+      "n": 24,
+      "nom": "Malosse",
+      "numero": "24/75",
+      "ventes": []
+    },
+    {
+      "n": 25,
+      "nom": "Kabutops",
+      "numero": "25/75",
+      "ventes": []
+    },
+    {
+      "n": 26,
+      "nom": "Magnéti",
+      "numero": "26/75",
+      "ventes": []
+    },
+    {
+      "n": 27,
+      "nom": "Tarpaud",
+      "numero": "27/75",
+      "ventes": []
+    },
+    {
+      "n": 28,
+      "nom": "Tartard",
+      "numero": "28/75",
+      "ventes": []
+    },
+    {
+      "n": 29,
+      "nom": "Cizayox",
+      "numero": "29/75",
+      "ventes": []
+    },
+    {
+      "n": 30,
+      "nom": "Queulorior",
+      "numero": "30/75",
+      "ventes": []
+    },
+    {
+      "n": 31,
+      "nom": "Tyranocif",
+      "numero": "31/75",
+      "ventes": []
+    },
+    {
+      "n": 32,
+      "nom": "Noctali",
+      "numero": "32/75",
+      "ventes": []
+    },
+    {
+      "n": 33,
+      "nom": "Zarbi A",
+      "numero": "33/75",
+      "ventes": []
+    },
+    {
+      "n": 34,
+      "nom": "Ursaring",
+      "numero": "34/75",
+      "ventes": []
+    },
+    {
+      "n": 35,
+      "nom": "Qulbutoké",
+      "numero": "35/75",
+      "ventes": []
+    },
+    {
+      "n": 36,
+      "nom": "Yanma",
+      "numero": "36/75",
+      "ventes": []
+    },
+    {
+      "n": 37,
+      "nom": "Corayon",
+      "numero": "37/75",
+      "ventes": []
+    },
+    {
+      "n": 38,
+      "nom": "Évoli",
+      "numero": "38/75",
+      "ventes": []
+    },
+    {
+      "n": 39,
+      "nom": "Malosse",
+      "numero": "39/75",
+      "ventes": []
+    },
+    {
+      "n": 40,
+      "nom": "Toudoudou",
+      "numero": "40/75",
+      "ventes": []
+    },
+    {
+      "n": 41,
+      "nom": "Coconfort",
+      "numero": "41/75",
+      "ventes": []
+    },
+    {
+      "n": 42,
+      "nom": "Chrysacier",
+      "numero": "42/75",
+      "ventes": []
+    },
+    {
+      "n": 43,
+      "nom": "Amonistar",
+      "numero": "43/75",
+      "ventes": []
+    },
+    {
+      "n": 44,
+      "nom": "Têtarte",
+      "numero": "44/75",
+      "ventes": []
+    },
+    {
+      "n": 45,
+      "nom": "Ymphect",
+      "numero": "45/75",
+      "ventes": []
+    },
+    {
+      "n": 46,
+      "nom": "Insécateur",
+      "numero": "46/75",
+      "ventes": []
+    },
+    {
+      "n": 47,
+      "nom": "Zarbi D",
+      "numero": "47/75",
+      "ventes": []
+    },
+    {
+      "n": 48,
+      "nom": "Zarbi F",
+      "numero": "48/75",
+      "ventes": []
+    },
+    {
+      "n": 49,
+      "nom": "Zarbi M",
+      "numero": "49/75",
+      "ventes": []
+    },
+    {
+      "n": 50,
+      "nom": "Zarbi N",
+      "numero": "50/75",
+      "ventes": []
+    },
+    {
+      "n": 51,
+      "nom": "Zarbi U",
+      "numero": "51/75",
+      "ventes": []
+    },
+    {
+      "n": 52,
+      "nom": "Xatu",
+      "numero": "52/75",
+      "ventes": []
+    },
+    {
+      "n": 53,
+      "nom": "Chenipan",
+      "numero": "53/75",
+      "ventes": []
+    },
+    {
+      "n": 54,
+      "nom": "Insolourdo",
+      "numero": "54/75",
+      "ventes": []
+    },
+    {
+      "n": 55,
+      "nom": "Granivol",
+      "numero": "55/75",
+      "ventes": []
+    },
+    {
+      "n": 56,
+      "nom": "Kabuto",
+      "numero": "56/75",
+      "ventes": []
+    },
+    {
+      "n": 57,
+      "nom": "Embrylex",
+      "numero": "57/75",
+      "ventes": []
+    },
+    {
+      "n": 58,
+      "nom": "Wattouat",
+      "numero": "58/75",
+      "ventes": []
+    },
+    {
+      "n": 59,
+      "nom": "Natu",
+      "numero": "59/75",
+      "ventes": []
+    },
+    {
+      "n": 60,
+      "nom": "Amonita",
+      "numero": "60/75",
+      "ventes": []
+    },
+    {
+      "n": 61,
+      "nom": "Pomdepik",
+      "numero": "61/75",
+      "ventes": []
+    },
+    {
+      "n": 62,
+      "nom": "Ptitard",
+      "numero": "62/75",
+      "ventes": []
+    },
+    {
+      "n": 63,
+      "nom": "Fouinette",
+      "numero": "63/75",
+      "ventes": []
+    },
+    {
+      "n": 64,
+      "nom": "Mimigal",
+      "numero": "64/75",
+      "ventes": []
+    },
+    {
+      "n": 65,
+      "nom": "Teddiursa",
+      "numero": "65/75",
+      "ventes": []
+    },
+    {
+      "n": 66,
+      "nom": "Débugant",
+      "numero": "66/75",
+      "ventes": []
+    },
+    {
+      "n": 67,
+      "nom": "Zarbi E",
+      "numero": "67/75",
+      "ventes": []
+    },
+    {
+      "n": 68,
+      "nom": "Zarbi I",
+      "numero": "68/75",
+      "ventes": []
+    },
+    {
+      "n": 69,
+      "nom": "Zarbi O",
+      "numero": "69/75",
+      "ventes": []
+    },
+    {
+      "n": 70,
+      "nom": "Aspicot",
+      "numero": "70/75",
+      "ventes": []
+    },
+    {
+      "n": 71,
+      "nom": "Axoloto",
+      "numero": "71/75",
+      "ventes": []
+    },
+    {
+      "n": 72,
+      "nom": "Œuf Fossile",
+      "numero": "72/75",
+      "ventes": []
+    },
+    {
+      "n": 73,
+      "nom": "Vaporisateur hyper rétrograde",
+      "numero": "73/75",
+      "ventes": []
+    },
+    {
+      "n": 74,
+      "nom": "Mur en ruines",
+      "numero": "74/75",
+      "ventes": []
+    },
+    {
+      "n": 75,
+      "nom": "Arche d'Énergie",
+      "numero": "75/75",
+      "ventes": []
+    }
+  ],
+  "dates_ventes": {
+    "de": "2026-09-17",
+    "a": "2026-11-29"
+  }
+}
