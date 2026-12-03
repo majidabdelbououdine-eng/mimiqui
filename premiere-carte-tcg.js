@@ -450,7 +450,13 @@
     if (rg && rg.value) {
       if (rg.value === "non") { if (rec && rec.rang != null) return false; }
       else if (rg.value === "classes") { if (!rec || rec.rang == null) return false; }
-      else if (rg.value.indexOf("top") === 0) {
+      else if (rg.value === "11-50") {
+        if (!rec || rec.rang == null || rec.rang < 11 || rec.rang > 50) return false;
+      } else if (rg.value === "51-100") {
+        if (!rec || rec.rang == null || rec.rang < 51 || rec.rang > 100) return false;
+      } else if (rg.value === "plus" || rg.value === "au-dela") {
+        if (!rec || rec.rang == null || rec.rang <= 100) return false;
+      } else if (rg.value.indexOf("top") === 0) {
         var top = +rg.value.slice(3);
         if (!rec || rec.rang == null || rec.rang > top) return false;
       }
@@ -552,7 +558,25 @@
       "#tcg-zoom.on{display:flex}",
       "#tcg-zoom img{max-width:min(92vw,520px);max-height:88vh;width:auto;height:auto;border-radius:10px;box-shadow:0 8px 40px rgba(0,0,0,.45)}",
       "#tcg-zoom .tcg-zoom-fermer{position:absolute;top:16px;right:16px;border:0;background:#fff;color:#111;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}",
-      "@media (max-width:560px){.tcg-grille{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}.tcg-k{max-width:none}.tcg-k img{max-width:none}}"
+      "@media (max-width:560px){.tcg-grille{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}.tcg-k{max-width:none}.tcg-k img{max-width:none}}",
+      "#accueil-programme .ap-prog-outils{position:relative}",
+      "#accueil-programme .ap-prog-cherche{position:relative;flex:1 1 220px;min-width:200px;max-width:32rem}",
+      "#accueil-programme .ap-prog-cherche #accueil-programme-q{width:100%;max-width:none}",
+      "#accueil-programme .ap-prog-filtres{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%}",
+      "#accueil-programme .ap-prog-filtres select,#outils #annee-tcg,#outils #rang-tcg,#outils #indice-tcg{font:600 .85rem 'Source Sans 3',Arial,sans-serif;padding:7px 12px;border:1px solid #111;border-radius:999px;background:#fff;cursor:pointer;min-height:40px}",
+      "#accueil-programme-compte{font-size:.85rem;color:#5a5a5a;margin-left:auto}",
+      ".tcg-apercu{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:90;background:#fff;border:1px solid #111;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.18);max-height:min(70vh,440px);overflow:auto;padding:6px;text-align:left}",
+      ".tcg-apercu[hidden]{display:none!important}",
+      ".tcg-apercu .tcg-sugg{display:flex;align-items:center;gap:10px;width:100%;margin:0;padding:8px 10px;border:0;border-radius:10px;background:transparent;cursor:pointer;font:inherit;color:inherit;text-align:left;min-height:48px}",
+      ".tcg-apercu .tcg-sugg:hover,.tcg-apercu .tcg-sugg[aria-selected='true']{background:#f6f5f2}",
+      ".tcg-apercu .tcg-sugg img{width:40px;height:40px;object-fit:contain;flex:none;background:#f3f3f3;border-radius:8px}",
+      ".tcg-apercu .tcg-sugg-txt{display:flex;flex-direction:column;gap:2px;min-width:0}",
+      ".tcg-apercu .tcg-sugg-txt b{font:700 1rem 'Source Sans 3',Arial,sans-serif}",
+      ".tcg-apercu .tcg-sugg-txt span{font-size:.78rem;color:#5a5a5a;line-height:1.3}",
+      ".tcg-apercu .tcg-apercu-vide{padding:10px 12px;color:#5a5a5a;font-size:.9rem}",
+      "#outils{position:relative}",
+      "#outils .tcg-apercu{left:0;right:0}",
+      "@media (max-width:640px){#accueil-programme .ap-prog-cherche{flex:1 1 100%;max-width:none}#accueil-programme .ap-prog-filtres select{flex:1 1 100%}}"
     ].join("");
     document.head.appendChild(s);
   }
@@ -945,21 +969,30 @@
     });
   }
 
-  function hitsRecherche(q) {
+  function hitsRecherche(q, max, avecFiltres) {
     q = String(q || "").trim();
     if (!q) return [];
-    var norm = q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    max = max || 12;
+    var norm = normNom(q);
     var out = [];
-    var estNum = /^\d{1,4}$/.test(q) && +q >= 1 && +q <= 1025;
+    var estNum = /^\d{1,4}$/.test(q);
     for (var n = 1; n <= 1025; n++) {
+      if (avecFiltres && !filtreExtra(n)) continue;
       var rec = etat.parN[n] || premiereDe(n);
       if (!rec) continue;
       var fr = rec.nom_fr || "", en = rec.nom_en || "";
-      var ok = estNum ? n === +q : (normNom(fr).indexOf(normNom(q)) >= 0 || normNom(en).indexOf(normNom(q)) >= 0 || String(n) === q);
-      if (!ok && !estNum) {
-        if (normNom(fr).indexOf(norm) < 0 && String(en).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").indexOf(norm) < 0) continue;
+      var nfr = normNom(fr), nen = normNom(en);
+      var score = 0;
+      if (estNum) {
+        var pad = String(n).padStart(4, "0");
+        if (n === +q) score = 140;
+        else if (pad.indexOf(q) === 0 || String(n).indexOf(String(+q)) === 0) score = 90;
+      } else {
+        if (nfr === norm || nen === norm) score = 130;
+        else if (nfr.indexOf(norm) === 0 || nen.indexOf(norm) === 0) score = 120;
+        else if (nfr.indexOf(norm) >= 0 || nen.indexOf(norm) >= 0) score = 100;
       }
-      if (!ok && !estNum && normNom(fr).indexOf(normNom(q)) < 0 && normNom(en).indexOf(normNom(q)) < 0) continue;
+      if (!score) continue;
       var l = lignePremiere(rec.premiere);
       if (rec.cote != null) l += " · " + ligneCote(rec);
       out.push({
@@ -968,14 +1001,16 @@
         n: String(n).padStart(4, "0"),
         set: "1025 Pokémon",
         href: "cartes-pokemon.html?n=" + n,
-        score: estNum ? 140 : (normNom(fr) === normNom(q) || normNom(en) === normNom(q) ? 130 : 110),
+        score: score,
         pkmn: fr,
         ligne_tcg: l
       });
-      if (out.length >= 12 && !estNum) break;
     }
-    if (estNum) out.sort(function (a, b) { return Number(a.n) === +q ? -1 : 1; });
-    return out;
+    out.sort(function (a, b) {
+      if (b.score !== a.score) return b.score - a.score;
+      return Number(a.n) - Number(b.n);
+    });
+    return out.slice(0, max);
   }
 
   w.mimiquiPremiereCarte = {
@@ -1006,37 +1041,216 @@
       '<span class="nom">' + esc(rec.nom_fr || "") + (rec.nom_en ? " <small>" + esc(rec.nom_en) + "</small>" : "") + "</span>" +
       '<span class="cote">' + esc(ligneCote(rec)) + "</span></button>";
   }
+  function filtresAccueilActifs() {
+    var an = $("annee-tcg"), rg = $("rang-tcg"), ir = $("indice-tcg");
+    return !!(an && an.value) || !!(rg && rg.value) || !!(ir && ir.value);
+  }
+  function trierRecsAccueil(liste) {
+    var tri = $("accueil-programme-tri");
+    var m = tri && tri.value ? tri.value : "rang-tcg";
+    liste.sort(function (a, b) {
+      if (m === "nom") return String(a.nom_fr || "").localeCompare(String(b.nom_fr || ""), "fr");
+      if (m === "num") return a.n - b.n;
+      if (m === "cote-tcg") return coteTcg(b.n) - coteTcg(a.n);
+      if (m === "date-tcg") return dateTcg(a.n).localeCompare(dateTcg(b.n));
+      if (m === "indice-tcg") return indiceTcg(b.n) - indiceTcg(a.n);
+      return rangTcg(a.n) - rangTcg(b.n);
+    });
+    return liste;
+  }
   function rendreAccueilProgramme(filtre) {
     var box = $("accueil-programme-liste");
     if (!box) return;
     var q = String(filtre || "").trim();
     var liste = [];
+    var actifs = filtresAccueilActifs();
     if (q) {
-      hitsRecherche(q).forEach(function (h) {
+      hitsRecherche(q, 1025, true).forEach(function (h) {
         var rec = etat.parN[+h.n];
         if (rec) liste.push(rec);
       });
     } else {
       Object.keys(etat.parN).forEach(function (k) {
         var rec = etat.parN[k];
-        if (rec && rec.rang) liste.push(rec);
+        if (!rec) return;
+        if (!filtreExtra(rec.n)) return;
+        if (!actifs && !rec.rang) return;
+        liste.push(rec);
       });
-      liste.sort(function (a, b) { return a.rang - b.rang; });
-      liste = liste.slice(0, 12);
     }
+    trierRecsAccueil(liste);
+    var total = liste.length;
+    if (!q && !actifs) liste = liste.slice(0, 12);
+    var cpt = $("accueil-programme-compte");
+    if (cpt) cpt.textContent = total ? (total + " Pokémon") : "";
     if (!liste.length) {
-      box.innerHTML = q ? "<p>Aucun Pokémon ne correspond à cette recherche.</p>" : "<p>Aucune vente archivée pour le moment.</p>";
+      box.innerHTML = (q || actifs) ? "<p>Aucun Pokémon ne correspond à cette recherche.</p>" : "<p>Aucune vente archivée pour le moment.</p>";
       return;
     }
     box.innerHTML = liste.map(htmlCarteAccueil).join("");
+  }
+  function construireFiltresAccueil() {
+    var form = document.querySelector("#accueil-programme .ap-prog-outils");
+    var q = $("accueil-programme-q");
+    if (!form || !q) return;
+    if (!$("accueil-programme-cherche")) {
+      var wrap = document.createElement("div");
+      wrap.id = "accueil-programme-cherche";
+      wrap.className = "ap-prog-cherche";
+      q.parentNode.insertBefore(wrap, q);
+      wrap.appendChild(q);
+    }
+    if ($("annee-tcg")) return;
+    var row = document.createElement("div");
+    row.className = "ap-prog-filtres";
+    row.id = "accueil-programme-filtres";
+    var an = document.createElement("select");
+    an.id = "annee-tcg";
+    an.setAttribute("aria-label", "Année de 1re carte");
+    an.appendChild(new Option("Toutes les années", ""));
+    var rg = document.createElement("select");
+    rg.id = "rang-tcg";
+    rg.setAttribute("aria-label", "Rang");
+    [["", "Tous les rangs"], ["top10", "Top 10"], ["11-50", "11–50"], ["51-100", "51–100"], ["plus", "Au-delà"], ["non", "Non classés"]].forEach(function (o) {
+      rg.appendChild(new Option(o[1], o[0]));
+    });
+    var ir = document.createElement("select");
+    ir.id = "indice-tcg";
+    ir.setAttribute("aria-label", "Indice");
+    ir.appendChild(new Option("Tous les indices", ""));
+    for (var i = 10; i >= 1; i--) ir.appendChild(new Option("Indice " + i, String(i)));
+    var tri = document.createElement("select");
+    tri.id = "accueil-programme-tri";
+    tri.setAttribute("aria-label", "Trier");
+    [["rang-tcg", "Trier par rang"], ["num", "Trier par numéro"], ["nom", "Trier par nom"], ["cote-tcg", "Trier par cote"], ["date-tcg", "Trier par date de 1re carte"], ["indice-tcg", "Trier par indice"]].forEach(function (o) {
+      tri.appendChild(new Option(o[1], o[0]));
+    });
+    var cpt = document.createElement("span");
+    cpt.id = "accueil-programme-compte";
+    row.append(an, rg, ir, tri, cpt);
+    form.appendChild(row);
+    remplirFiltres();
+    if (an.options.length && an.options[0].value === "" && an.options[0].text !== "Toutes les années") {
+      an.options[0].text = "Toutes les années";
+    }
+    function maj() {
+      var champ = $("accueil-programme-q");
+      rendreAccueilProgramme(champ ? champ.value : "");
+      if (champ && champ.value) {
+        var ev = document.createEvent("Event");
+        ev.initEvent("input", true, false);
+        champ.dispatchEvent(ev);
+      }
+    }
+    [an, rg, ir, tri].forEach(function (el) { el.addEventListener("change", maj); });
+  }
+  function htmlSuggestion(h) {
+    var n = +h.n;
+    var rec = etat.parN[n] || premiereDe(n) || {};
+    var date = rec.premiere && rec.premiere.date ? dateFR(rec.premiere.date) : "";
+    var cote = rec.cote != null ? euro(rec.cote) : "";
+    var meta = ["n° " + String(n).padStart(4, "0"), date || "1re carte : non trouvée", cote].filter(Boolean).join(" · ");
+    return '<button type="button" class="tcg-sugg" role="option" id="tcg-sugg-' + n + '" data-n="' + n + '">' +
+      '<img alt="" width="40" height="40" src="' + spriteOfficiel(n) + '">' +
+      '<span class="tcg-sugg-txt"><b>' + esc(rec.nom_fr || h.pkmn || "") + "</b><span>" + esc(meta) + "</span></span></button>";
+  }
+  function brancherApercu(input, opts) {
+    if (!input || input.dataset.tcgApercu) return;
+    input.dataset.tcgApercu = "1";
+    opts = opts || {};
+    var avecFiltres = !!opts.avecFiltres;
+    input.setAttribute("autocomplete", "off");
+    input.setAttribute("aria-autocomplete", "list");
+    var liste = document.createElement("div");
+    liste.className = "tcg-apercu";
+    liste.id = (input.id || "tcg-q") + "-apercu";
+    liste.setAttribute("role", "listbox");
+    liste.hidden = true;
+    input.setAttribute("aria-controls", liste.id);
+    var host = input.closest(".ap-prog-cherche");
+    if (!host) {
+      host = document.createElement("div");
+      host.className = "ap-prog-cherche tcg-apercu-host";
+      host.style.position = "relative";
+      host.style.width = "100%";
+      input.parentNode.insertBefore(host, input);
+      host.appendChild(input);
+    }
+    host.appendChild(liste);
+    var actif = -1, tmr;
+    function fermer() {
+      liste.hidden = true;
+      liste.innerHTML = "";
+      actif = -1;
+      input.removeAttribute("aria-activedescendant");
+    }
+    function items() { return liste.querySelectorAll(".tcg-sugg"); }
+    function highlight(i) {
+      var els = items();
+      if (!els.length) { actif = -1; return; }
+      if (i < 0) i = els.length - 1;
+      if (i >= els.length) i = 0;
+      actif = i;
+      els.forEach(function (el, k) { el.setAttribute("aria-selected", k === i ? "true" : "false"); });
+      input.setAttribute("aria-activedescendant", els[i].id);
+      try { els[i].scrollIntoView({ block: "nearest" }); } catch (e) {}
+    }
+    function ouvrirChoix(el) {
+      if (!el) return;
+      var n = +el.getAttribute("data-n");
+      fermer();
+      if (n) ouvrirFiche(n);
+    }
+    function rendre() {
+      var q = input.value;
+      if (!String(q).trim()) { fermer(); return; }
+      var res = hitsRecherche(q, 8, avecFiltres);
+      liste.innerHTML = res.length ? res.map(htmlSuggestion).join("") : '<div class="tcg-apercu-vide">Aucun Pokémon ne correspond.</div>';
+      liste.hidden = false;
+      actif = -1;
+    }
+    input.addEventListener("input", function () {
+      clearTimeout(tmr);
+      tmr = setTimeout(rendre, 60);
+    });
+    input.addEventListener("focus", function () { if (input.value) rendre(); });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { fermer(); return; }
+      var els = items();
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        if (liste.hidden) rendre();
+        highlight(actif + 1);
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        if (liste.hidden) rendre();
+        highlight(actif < 0 ? items().length - 1 : actif - 1);
+      } else if (e.key === "Enter") {
+        if (!liste.hidden && actif >= 0 && els[actif]) {
+          e.preventDefault();
+          ouvrirChoix(els[actif]);
+        }
+      }
+    });
+    liste.addEventListener("mousedown", function (e) {
+      var b = e.target.closest(".tcg-sugg");
+      if (!b) return;
+      e.preventDefault();
+      ouvrirChoix(b);
+    });
+    document.addEventListener("click", function (e) {
+      if (!liste.contains(e.target) && e.target !== input) fermer();
+    });
   }
   function brancherAccueil() {
     var sec = $("accueil-programme");
     if (!sec || sec.dataset.ok) return;
     sec.dataset.ok = "1";
+    construireFiltresAccueil();
     var q = $("accueil-programme-q");
     var tmr;
     if (q) {
+      brancherApercu(q, { avecFiltres: true });
       q.addEventListener("input", function () {
         clearTimeout(tmr);
         tmr = setTimeout(function () { rendreAccueilProgramme(q.value); }, 160);
@@ -1044,7 +1258,7 @@
       if (q.form) q.form.addEventListener("submit", function (e) {
         e.preventDefault();
         rendreAccueilProgramme(q.value);
-        var recs = hitsRecherche(q.value);
+        var recs = hitsRecherche(q.value, 8, true);
         if (recs.length === 1) ouvrirFiche(+recs[0].n);
       });
     }
@@ -1073,6 +1287,8 @@
     annoterListe();
     brancherClics();
     appliquerQuery();
+    var q = $("q");
+    if (q) brancherApercu(q, { avecFiltres: true });
   }
 
   function demarrer() {
