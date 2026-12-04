@@ -17,6 +17,7 @@
     { slug: "expedition", global: "EXPEDITION_VENTES" },
     { slug: "aquapolis", global: "AQUAPOLIS_VENTES" },
     { slug: "skyridge", global: "SKYRIDGE_VENTES" },
+    { slug: "pouvoirs-emergents", global: "POUVOIRS_EMERGENTS_VENTES" },
     { slug: "set-de-base", global: "SET_DE_BASE_VENTES", verrou: "set-de-base" }
   ];
   var POIDS_RARETE = [
@@ -33,7 +34,7 @@
     base1: "set-de-base", base2: "jungle", base3: "fossile", base5: "team-rocket",
     jungle: "jungle", fossil: "fossile", fossile: "fossile",
     neo1: "neo-genesis", neo2: "neo-discovery", neo3: "neo-revelation", neo4: "neo-destiny",
-    ecard1: "expedition", ecard2: "aquapolis", ecard3: "skyridge"
+    ecard1: "expedition", ecard2: "aquapolis", ecard3: "skyridge", bw2: "pouvoirs-emergents"
   };
 
   function $(id) { return document.getElementById(id); }
