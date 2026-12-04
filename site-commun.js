@@ -14,8 +14,8 @@
     add("data-series-cartes-meta.js?v=20261203k","data-series-meta");
     add("data-mes-prix.js?v=20261203k","data-mes-prix");
     add("data-tendances.js?v=20261203k","data-tendances");
-    add("vente-max-ebay.js?v=20261204a","vente-max-ebay");
-    add("premiere-carte-tcg.js?v=20261204a","premiere-carte-tcg");
+    add("vente-max-ebay.js?v=20261204b","vente-max-ebay");
+    add("premiere-carte-tcg.js?v=20261204b","premiere-carte-tcg");
   })();
 })();
 var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
@@ -40,7 +40,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
   var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
   if(page==='accueil.html')page='index.html';
 
-  var SITE_CACHE="20261204a";
+  var SITE_CACHE="20261204b";
   var EBAY_ENCOURS="https://www.ebay.fr/sch/i.html?_nkw=carte%20Pok%C3%A9mon&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=encours-menu&toolid=10001&mkevt=1";
   var SERIES_MEGA=[
     {t:"Poings Fluides",s:[["Page du set (à venir, 6 fév. 2027)","poings-fluides.html"]]},
@@ -139,6 +139,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     var lEx=el("li"); lEx.appendChild(el("a",{href:"expedition.html"},"Expedition")); sous.appendChild(lEx);
     var lAq=el("li"); lAq.appendChild(el("a",{href:"aquapolis.html"},"Aquapolis")); sous.appendChild(lAq);
     var lSk=el("li"); lSk.appendChild(el("a",{href:"skyridge.html"},"Skyridge")); sous.appendChild(lSk);
+    var lPe=el("li"); lPe.appendChild(el("a",{href:"pouvoirs-emergents.html"},"Pouvoirs Émergents")); sous.appendChild(lPe);
     var mega=el("li",{"class":"sm-groupe"});
     var bm=el("button",{type:"button","class":"sm-tog","aria-expanded":"false"});
     bm.appendChild(document.createTextNode("Méga-Évolution "));
@@ -325,8 +326,8 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     var b=box.querySelector(".nav-rech-btn");
     if(b)b.setAttribute("aria-expanded","false");
   }
-  var SERIES_PAGES={"set-de-base":"set-de-base.html","jungle":"jungle.html","fossile":"fossile.html","team-rocket":"team-rocket.html","neo-genesis":"neo-genesis.html","neo-discovery":"neo-discovery.html","neo-revelation":"neo-revelation.html","neo-destiny":"neo-destiny.html","expedition":"expedition.html","aquapolis":"aquapolis.html","skyridge":"skyridge.html"};
-  var SERIES_LABELS=[["set-de-base","Set de Base"],["jungle","Jungle"],["fossile","Fossile"],["team-rocket","Team Rocket"],["neo-genesis","Neo Genesis"],["neo-discovery","Neo Discovery"],["neo-revelation","Neo Revelation"],["neo-destiny","Neo Destiny"],["expedition","Expedition"],["aquapolis","Aquapolis"],["skyridge","Skyridge"]];
+  var SERIES_PAGES={"set-de-base":"set-de-base.html","jungle":"jungle.html","fossile":"fossile.html","team-rocket":"team-rocket.html","neo-genesis":"neo-genesis.html","neo-discovery":"neo-discovery.html","neo-revelation":"neo-revelation.html","neo-destiny":"neo-destiny.html","expedition":"expedition.html","aquapolis":"aquapolis.html","skyridge":"skyridge.html","pouvoirs-emergents":"pouvoirs-emergents.html"};
+  var SERIES_LABELS=[["set-de-base","Set de Base"],["jungle","Jungle"],["fossile","Fossile"],["team-rocket","Team Rocket"],["neo-genesis","Neo Genesis"],["neo-discovery","Neo Discovery"],["neo-revelation","Neo Revelation"],["neo-destiny","Neo Destiny"],["expedition","Expedition"],["aquapolis","Aquapolis"],["skyridge","Skyridge"],["pouvoirs-emergents","Pouvoirs Émergents"]];
   window.SERIES_PAGES=SERIES_PAGES;
   window.SERIES_LABELS=SERIES_LABELS;
   function chargerScriptRech(src, cb){
@@ -340,7 +341,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     if(window.RECHERCHE_CARTES && window.RECHERCHE_SERIES){ cb(window.RECHERCHE_CARTES); return; }
     if(window.__rechChargement){ window.__rechChargement.push(cb); return; }
     window.__rechChargement=[cb];
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261204a");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261204b");
     var left=2;
     function one(){
       if(--left>0) return;
@@ -1180,7 +1181,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       s.onload=next; s.onerror=next;
       document.head.appendChild(s);
     }
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261204a");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261204b");
     if(window.RECHERCHE_CARTES){ one(); }
     else {
       load("recherche-cartes-data.js?v="+v, one);
@@ -1212,7 +1213,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     var ligne=el("div",{"class":"brs-ligne"});
     var sel=el("select",{id:"barre-recherche-set","class":"brs-set",name:"set","aria-label":"Choisir le set"});
     sel.appendChild(el("option",{value:""},"Tous les sets"));
-    (window.SERIES_LABELS||[["set-de-base","Set de Base"],["jungle","Jungle"],["fossile","Fossile"],["team-rocket","Team Rocket"],["neo-genesis","Neo Genesis"],["neo-discovery","Neo Discovery"],["neo-revelation","Neo Revelation"],["neo-destiny","Neo Destiny"],["expedition","Expedition"],["aquapolis","Aquapolis"],["skyridge","Skyridge"]]).forEach(function(it){
+    (window.SERIES_LABELS||[["set-de-base","Set de Base"],["jungle","Jungle"],["fossile","Fossile"],["team-rocket","Team Rocket"],["neo-genesis","Neo Genesis"],["neo-discovery","Neo Discovery"],["neo-revelation","Neo Revelation"],["neo-destiny","Neo Destiny"],["expedition","Expedition"],["aquapolis","Aquapolis"],["skyridge","Skyridge"],["pouvoirs-emergents","Pouvoirs Émergents"]]).forEach(function(it){
       sel.appendChild(el("option",{value:it[0]},it[1]));
     });
     var input=el("input",{type:"search",name:"q",placeholder:"Rechercher une carte (nom, n°, série)…","aria-label":"Rechercher une carte par nom, numéro ou série",autocomplete:"off","aria-autocomplete":"list","aria-controls":"barre-recherche-liste"});
