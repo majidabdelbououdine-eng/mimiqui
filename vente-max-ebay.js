@@ -15,7 +15,8 @@
     { slug: "neo-revelation", global: "NEO_REVELATION_VENTES", page: "neo-revelation.html", label: "Neo Revelation", customid: "neo-revelation" },
     { slug: "neo-destiny", global: "NEO_DESTINY_VENTES", page: "neo-destiny.html", label: "Neo Destiny", customid: "neo-destiny" },
     { slug: "expedition", global: "EXPEDITION_VENTES", page: "expedition.html", label: "Expedition", customid: "expedition" },
-    { slug: "aquapolis", global: "AQUAPOLIS_VENTES", page: "aquapolis.html", label: "Aquapolis", customid: "aquapolis" }
+    { slug: "aquapolis", global: "AQUAPOLIS_VENTES", page: "aquapolis.html", label: "Aquapolis", customid: "aquapolis" },
+    { slug: "skyridge", global: "SKYRIDGE_VENTES", page: "skyridge.html", label: "Skyridge", customid: "skyridge" }
   ];
 
   function dateISO(d) {
