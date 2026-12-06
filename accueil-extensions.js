@@ -1,4 +1,4 @@
-/* Accueil : « Parcourir par extension ». Bloc toujours ouvert, sets visibles (groupes dépliés). Aucun prix. */
+/* Accueil : « Parcourir par extension ». Bloc principal toujours ouvert ; les groupes de séries restent fermés par défaut. Aucun prix. */
 (function () {
   "use strict";
   var CAMP = "5339225196";
@@ -235,7 +235,7 @@
       html += htmlGroupe(g, {
         liste: vis.sets,
         nbLib: q ? vis.sets.length + " / " + g.sets.length : String(g.sets.length)
-      }, true, function (s) { return renduSet(s, null); });
+      }, !!q, function (s) { return renduSet(s, null); });
     });
     return { html: html, total: total, visibles: visibles };
   }
