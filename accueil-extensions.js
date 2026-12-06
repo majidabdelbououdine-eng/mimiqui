@@ -7,6 +7,17 @@
   /* Correspondance exacte nom TCGdex ↔ page déjà présente sur le site (pas d’invention). */
   var PAGES = {"ecard2":"aquapolis.html","me04":"chaos-ascendant.html","sv07":"couronne-stellaire.html","sv04.5":"destinees-de-paldea.html","sv03.5":"ecarlate-violet-151.html","sv01":"ecarlate-violet.html","me03":"equilibre-parfait.html","sv08":"etincelles-deferlantes.html","sv02":"evolutions-paldea.html","sv08.5":"evolutions-prismatiques.html","ecard1":"expedition.html","sv06.5":"fable-nebuleuse.html","sv04":"faille-paradoxe.html","sv10.5w":"flamme-blanche.html","sv03":"flammes-obsidiennes.html","sv05":"forces-temporelles.html","base3":"fossile.html","sv10.5b":"foudre-noire.html","me02":"heros-fantasmagoriques.html","me02.5":"heros-transcendants.html","base2":"jungle.html","sv06":"mascarade-crepusculaire.html","neo4":"neo-destiny.html","neo2":"neo-discovery.html","neo1":"neo-genesis.html","neo3":"neo-revelation.html","bw2":"pouvoirs-emergents.html","me06":"regne-delta.html","sv10":"rivalites-destinees.html","base1":"set-de-base.html","ecard3":"skyridge.html","base5":"team-rocket.html","30th":"trentieme-anniversaire.html","sv09":"aventures-ensemble.html"};
   function pageDuSet(id){var p=id&&PAGES[id];return p||('index.html?set='+encodeURIComponent(id||'')+'#accueil-extensions');}
+  function requeteNom(nom){return String(nom||"").replace(/\s+/g," ").trim();}
+  function lienArchive365(nom,numero,set){
+    var p="q="+encodeURIComponent(requeteNom(nom));
+    if(numero)p+="&numero="+encodeURIComponent(String(numero).trim());
+    if(set)p+="&set="+encodeURIComponent(String(set).trim());
+    return "archive-ventes.html?"+p;
+  }
+  function lienVentesPassees(nom,numero,set){
+    var parts=[requeteNom(nom),String(numero||"").trim(),String(set||"").trim()].filter(Boolean);
+    return "registre.html?q="+encodeURIComponent(parts.join(" "));
+  }
   var root = document.getElementById("accueil-extensions");
   var box = document.getElementById("accueil-extensions-box");
   var liste = document.getElementById("accueil-extensions-liste");
@@ -448,7 +459,9 @@
           (hit ? '<span class="mq-ext-carte-match-tag">Correspondance</span>' : "") +
           "<b>" + escapeHtml(c.name || "") + "</b>" +
           "<small>n° " + escapeHtml(String(c.localId || "")) + "</small></button>" +
-          '<a class="mq-ext-set-carte" href="' + escapeAttr(pageDuSet(id)) + '">Set de la carte</a></div>';
+          '<div class="mq-ext-carte-actions"><a class="mq-ext-set-carte" href="' + escapeAttr(pageDuSet(id)) + '">Set de la carte</a>' +
+          '<a class="mq-ext-set-carte" href="' + escapeAttr(lienArchive365(c.name, c.localId, (data && data.name) || nom)) + '">Ventes 365 jours</a>' +
+          '<a class="mq-ext-set-carte" href="' + escapeAttr(lienVentesPassees(c.name, c.localId, (data && data.name) || nom)) + '">Ventes passées</a></div></div>';
       }).join("");
     }).catch(function () {
       if (matches.length) {
@@ -463,7 +476,9 @@
             '<span class="mq-ext-carte-match-tag">Correspondance</span>' +
             "<b>" + escapeHtml(c.name || "") + "</b>" +
             "<small>n° " + escapeHtml(String(c.localId || "")) + "</small></button>" +
-            '<a class="mq-ext-set-carte" href="' + escapeAttr(pageDuSet(id)) + '">Set de la carte</a></div>';
+            '<div class="mq-ext-carte-actions"><a class="mq-ext-set-carte" href="' + escapeAttr(pageDuSet(id)) + '">Set de la carte</a>' +
+            '<a class="mq-ext-set-carte" href="' + escapeAttr(lienArchive365(c.name, c.localId, nom)) + '">Ventes 365 jours</a>' +
+            '<a class="mq-ext-set-carte" href="' + escapeAttr(lienVentesPassees(c.name, c.localId, nom)) + '">Ventes passées</a></div></div>';
         }).join("");
         return;
       }
