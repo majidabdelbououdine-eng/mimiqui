@@ -19,6 +19,9 @@
     if (w.mimiquiVenteMax && w.mimiquiVenteMax.dateFR) return w.mimiquiVenteMax.dateFR(iso);
     return iso || "";
   }
+  function normTxt(s) {
+    return String(s == null ? "" : s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
   function cle(x) { return String(x == null ? "" : x).split("/")[0].trim().toLowerCase().replace(/^0+(?=\d)/, ""); }
   function nomFr(n) {
     var N = w.mimiquiApparition && w.mimiquiApparition.NOMS;
@@ -67,6 +70,23 @@
       ".fx-credit a{color:#0b3d91}",
       ".fx-filtre{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:.85rem}",
       ".fx-filtre select{font:600 .85rem 'Source Sans 3',Arial,sans-serif;padding:6px 10px;border:1px solid #0b3d91;border-radius:999px;background:#fff;color:#111;max-width:100%}",
+      ".fx-cherche{display:flex;flex-direction:column;gap:4px;margin:0 0 10px}",
+      ".fx-cherche label{font-weight:700;font-size:.85rem;color:#0b3d91}",
+      ".fx-cherche input[type=search]{font:600 .95rem 'Source Sans 3',Arial,sans-serif;padding:10px 14px;border:1px solid #0b3d91;border-radius:10px;width:100%;box-sizing:border-box;color:#111;background:#fff}",
+      ".fx-cherche input[type=search]:focus{outline:3px solid #f5b400;outline-offset:2px}",
+      ".fx-tout{border:1px solid #0b3d91;background:#fff;color:#0b3d91;border-radius:999px;padding:6px 14px;font-weight:700;font-size:.85rem;cursor:pointer}",
+      ".fx-tout:hover,.fx-tout:focus-visible{background:#0b3d91;color:#fff}",
+      ".fx-sets{display:grid;gap:8px}",
+      "details.fx-set-bloc{border:1px solid #c9d7ee;border-radius:12px;background:#fff}",
+      "details.fx-set-bloc[hidden]{display:none}",
+      "details.fx-set-bloc>summary{cursor:pointer;padding:12px 14px;font-weight:700;color:#0b3d91;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-height:44px;box-sizing:border-box;list-style:none}",
+      "details.fx-set-bloc>summary::-webkit-details-marker,details.fx-set-bloc>summary::marker{display:none;content:\"\"}",
+      "details.fx-set-bloc>summary::before{content:\"▸\";display:inline-block;width:1.1em;color:#0b3d91;font-weight:700}",
+      "details.fx-set-bloc[open]>summary::before{content:\"▾\"}",
+      "details.fx-set-bloc>summary:focus-visible{outline:3px solid #f5b400;outline-offset:2px;border-radius:8px}",
+      ".fx-set-meta{font-weight:600;color:#445;font-size:.85rem}",
+      ".fx-set-n{font-weight:700;margin-left:auto;font-size:.82rem;color:#0b3d91;white-space:nowrap}",
+      "details.fx-set-bloc .fx-toutes{padding:0 8px 8px}",
       ".fx-toutes{list-style:none;margin:0;padding:0;display:grid;gap:6px}",
       ".fx-toutes li[hidden]{display:none}",
       "button.fx-row{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid #e3e3e3;border-radius:10px;background:#fafafa;padding:5px 8px;cursor:pointer;font:inherit;color:#111;content-visibility:auto;contain-intrinsic-size:auto 66px}",
@@ -428,7 +448,19 @@
     cacheTcg[n].catch(function () { delete cacheTcg[n]; });
     return cacheTcg[n];
   }
-  var FINITIONS = [[1, "Normale"], [2, "Reverse"], [4, "Holo classique"]];
+  var FINITIONS = [[1, "Normale"], [2, "Reverse"], [4, "Holo classique"], [16, "Holo"]];
+  function anneeSet(date) {
+    var y = parseInt(String(date || "").slice(0, 4), 10);
+    return isFinite(y) ? y : 0;
+  }
+  function masqueFinition(mask, date) {
+    var m = (mask & 1) | (mask & 2);
+    if (mask & 4) {
+      var y = anneeSet(date);
+      m |= (y >= 1999 && y <= 2010) ? 4 : 16;
+    }
+    return m;
+  }
   function finitions(mask) {
     var o = [];
     FINITIONS.forEach(function (f) { if (mask & f[0]) o.push(f[1]); });
@@ -450,11 +482,13 @@
       var sid = setDe(r[0], r[1]);
       var S = sets[sid];
       var rarEn = r[4];
+      var date = S ? S[1] : "";
       return {
-        id: r[0], local: r[1], sid: sid, mask: r[6] || 0,
+        id: r[0], local: r[1], sid: sid, mask: masqueFinition(r[6] || 0, date),
         nom: r[2] || r[3] || "?", nomEn: !r[2],
+        nomFr: r[2] || "", nomAng: r[3] || "",
         rar: rarEn ? (RAR_FR[rarEn] || rarEn) : "",
-        img: r[5], setNom: S ? S[0] : sid, date: S ? S[1] : "", total: S && S[2] ? S[2] : 0
+        img: r[5], setNom: S ? S[0] : sid, date: date, total: S && S[2] ? S[2] : 0
       };
     });
     cartes.sort(function (a, b) {
@@ -462,52 +496,108 @@
       if (a.sid !== b.sid) return a.sid < b.sid ? -1 : 1;
       return natCmp(a.local, b.local);
     });
+    var groupes = [], mapG = {};
+    cartes.forEach(function (c, i) {
+      c.i = i;
+      var k = c.sid || "?";
+      if (!mapG[k]) {
+        mapG[k] = { sid: c.sid, setNom: c.setNom, date: c.date, total: c.total, cartes: [] };
+        groupes.push(mapG[k]);
+      }
+      mapG[k].cartes.push(c);
+    });
     var compte = {};
     cartes.forEach(function (c) { if (c.rar) compte[c.rar] = (compte[c.rar] || 0) + 1; });
     var raretes = Object.keys(compte).sort(function (a, b) { return compte[b] - compte[a] || a.localeCompare(b, "fr"); });
-    var h = "";
     var cf = {};
     cartes.forEach(function (c) { FINITIONS.forEach(function (f) { if (c.mask & f[0]) cf[f[0]] = (cf[f[0]] || 0) + 1; }); });
     var finDispo = FINITIONS.filter(function (f) { return cf[f[0]]; });
-    if (raretes.length || finDispo.length) h += '<div class="fx-filtre">';
+    var h = '<div class="fx-cherche"><label for="fx-q">Rechercher dans ses cartes</label><input type="search" id="fx-q" placeholder="Extension, année, n° ou nom de carte" autocomplete="off" spellcheck="false" enterkeyhint="search"></div>';
+    h += '<div class="fx-filtre">';
     if (raretes.length) {
-      h += '<div class="fx-filtre"><label for="fx-rar">Rareté :</label><select id="fx-rar"><option value="">Toutes (' + cartes.length + ")</option>" +
-        raretes.map(function (r) { return '<option value="' + esc(r) + '">' + esc(r) + " (" + compte[r] + ")</option>"; }).join("") + "</select>" +
-        "";
+      h += '<label for="fx-rar">Rareté :</label><select id="fx-rar"><option value="">Toutes (' + cartes.length + ")</option>" +
+        raretes.map(function (r) { return '<option value="' + esc(r) + '">' + esc(r) + " (" + compte[r] + ")</option>"; }).join("") + "</select>";
     }
     if (finDispo.length) {
       h += '<label for="fx-fin">Finition :</label><select id="fx-fin"><option value="">Toutes</option>' +
         finDispo.map(function (f) { return '<option value="' + f[0] + '">' + esc(f[1]) + " (" + cf[f[0]] + ")</option>"; }).join("") + "</select>";
     }
-    if (raretes.length || finDispo.length) h += '<span id="fx-rar-n" aria-live="polite">' + cartes.length + " cartes</span></div>";
+    h += '<span id="fx-rar-n" aria-live="polite">' + cartes.length + " carte" + (cartes.length > 1 ? "s" : "") + " · " + groupes.length + " extension" + (groupes.length > 1 ? "s" : "") + "</span>";
+    if (groupes.length > 1) h += '<button type="button" class="fx-tout" id="fx-tout" aria-expanded="false">Tout déplier</button>';
+    h += "</div>";
     if (!raretes.length) h += '<p class="fx-note">Raretés indisponibles pour le moment.</p>';
-    h += '<ul class="fx-toutes">' + cartes.map(function (c, i) {
-      var slug = SET_SLUG[c.sid];
-      var lg = coteSite(rec, slug, c.local);
-      c.slug = slug; c.cote = lg ? lg.prix : 0; c.coteDate = lg && lg.vente ? lg.vente.date : "";
-      var num = c.local + (c.total ? "/" + c.total : "");
-      c.num = num;
-      var im = c.img ? '<img alt="" loading="lazy" decoding="async" width="44" height="61" src="' + esc(c.img) + '/low.webp">' : '<span class="fx-noimg">Pas d’image</span>';
-      return '<li data-r="' + esc(c.rar) + '" data-f="' + c.mask + '"><button type="button" class="fx-row" data-i="' + i + '" aria-label="Voir la carte ' + esc(c.nom) + " " + esc(num) + '">' + im +
-        "<span><b>" + esc(c.nom) + (c.nomEn ? ' <small>(nom anglais)</small>' : "") + "</b><small>n° " + esc(num) + " · " + esc(c.setNom) + (c.date ? " · " + esc(dateFR(c.date)) : "") + "</small></span>" +
-        "<span>" + (c.rar ? '<span class="fx-rar">' + esc(c.rar) + "</span>" : "") + badgesFin(c.mask) + (c.cote ? '<span class="fx-cote">' + euro(c.cote) + "</span>" : "") + "</span></button></li>";
-    }).join("") + "</ul>";
+    h += '<div class="fx-sets">';
+    groupes.forEach(function (g) {
+      g.cartes.forEach(function (c) {
+        var slug = SET_SLUG[c.sid];
+        var lg = coteSite(rec, slug, c.local);
+        c.slug = slug; c.cote = lg ? lg.prix : 0; c.coteDate = lg && lg.vente ? lg.vente.date : "";
+        var num = c.local + (c.total ? "/" + c.total : "");
+        c.num = num;
+        c.hay = normTxt([c.nom, c.nomFr, c.nomAng, c.local, num, c.setNom, c.date, dateFR(c.date), (c.date || "").slice(0, 4)].join(" "));
+      });
+      var nSet = g.cartes.length;
+      var dateLib = g.date ? dateFR(g.date) : "";
+      h += '<details class="fx-set-bloc"><summary><span class="fx-set-nom">' + esc(g.setNom) + "</span>" +
+        (dateLib ? '<span class="fx-set-meta">' + esc(dateLib) + "</span>" : "") +
+        '<span class="fx-set-n">' + nSet + " carte" + (nSet > 1 ? "s" : "") + "</span></summary><ul class=\"fx-toutes\">";
+      h += g.cartes.map(function (c) {
+        var im = c.img ? '<img alt="" loading="lazy" decoding="async" width="44" height="61" src="' + esc(c.img) + '/low.webp">' : '<span class="fx-noimg">Pas d’image</span>';
+        return '<li data-r="' + esc(c.rar) + '" data-f="' + c.mask + '"><button type="button" class="fx-row" data-i="' + c.i + '" aria-label="Voir la carte ' + esc(c.nom) + " " + esc(c.num) + '">' + im +
+          "<span><b>" + esc(c.nom) + (c.nomEn ? ' <small>(nom anglais)</small>' : "") + "</b><small>n° " + esc(c.num) + "</small></span>" +
+          "<span>" + (c.rar ? '<span class="fx-rar">' + esc(c.rar) + "</span>" : "") + badgesFin(c.mask) + (c.cote ? '<span class="fx-cote">' + euro(c.cote) + "</span>" : "") + "</span></button></li>";
+      }).join("") + "</ul></details>";
+    });
+    h += "</div>";
     box.innerHTML = h;
     var sel = box.querySelector("#fx-rar"), selF = box.querySelector("#fx-fin");
+    var inp = box.querySelector("#fx-q"), btnTout = box.querySelector("#fx-tout");
+    var toutOuvert = false;
     function filtrer() {
-      var v = sel ? sel.value : "", f = selF ? +selF.value : 0, k = 0;
-      box.querySelectorAll(".fx-toutes li").forEach(function (li) {
-        var ok = (!v || li.getAttribute("data-r") === v) && (!f || (+li.getAttribute("data-f") & f));
-        li.hidden = !ok; if (ok) k++;
+      var q = normTxt(inp ? inp.value : ""), v = sel ? sel.value : "", f = selF ? +selF.value : 0, k = 0, nSets = 0;
+      box.querySelectorAll("details.fx-set-bloc").forEach(function (bloc) {
+        var vis = 0, tot = 0;
+        bloc.querySelectorAll("ul.fx-toutes li").forEach(function (li) {
+          tot++;
+          var btn = li.querySelector("button.fx-row");
+          var c = btn ? cartes[+btn.getAttribute("data-i")] : null;
+          var ok = (!v || li.getAttribute("data-r") === v) && (!f || (+li.getAttribute("data-f") & f)) && (!q || (c && c.hay.indexOf(q) >= 0));
+          li.hidden = !ok;
+          if (ok) { vis++; k++; }
+        });
+        bloc.hidden = vis === 0;
+        if (vis) nSets++;
+        if (q) bloc.open = vis > 0;
+        else if (!toutOuvert) bloc.open = false;
+        else if (vis) bloc.open = true;
+        var cn = bloc.querySelector(".fx-set-n");
+        if (cn) {
+          cn.textContent = (vis === tot ? vis : (vis + " / " + tot)) + " carte" + (tot > 1 || vis > 1 ? "s" : "");
+        }
       });
       var cpt = box.querySelector("#fx-rar-n");
-      if (cpt) cpt.textContent = k + " carte" + (k > 1 ? "s" : "");
+      if (cpt) {
+        var msg = k + " carte" + (k > 1 ? "s" : "") + " · " + nSets + " extension" + (nSets > 1 ? "s" : "");
+        cpt.textContent = msg;
+      }
     }
     if (sel) sel.addEventListener("change", filtrer);
     if (selF) selF.addEventListener("change", filtrer);
+    if (inp) {
+      inp.addEventListener("input", filtrer);
+      inp.addEventListener("search", filtrer);
+    }
+    if (btnTout) btnTout.addEventListener("click", function () {
+      toutOuvert = !toutOuvert;
+      btnTout.setAttribute("aria-expanded", toutOuvert ? "true" : "false");
+      btnTout.textContent = toutOuvert ? "Tout replier" : "Tout déplier";
+      box.querySelectorAll("details.fx-set-bloc").forEach(function (b) {
+        if (!b.hidden) b.open = toutOuvert;
+      });
+    });
     box.addEventListener("click", function (e) {
       var b = e.target.closest ? e.target.closest("button.fx-row") : null;
-      if (!b) return;
+      if (!b || !box.contains(b)) return;
       var c = cartes[+b.getAttribute("data-i")];
       if (!c) return;
       ouvrirCarte({
@@ -519,7 +609,7 @@
     return cartes.length;
   }
   function htmlToutes() {
-    return '<div class="fx-sec" id="fx-toutes-sec"><h3>Toutes ses cartes</h3><p class="tcg-note">Du plus ancien au plus récent. Liste TCGdex (cartes françaises et internationales), cotes issues des données du site uniquement.</p>' +
+    return '<div class="fx-sec" id="fx-toutes-sec"><h3>Toutes ses cartes</h3><p class="tcg-note">Classées par extension, de la plus ancienne à la plus récente. Ouvrez un set pour voir ses cartes. Liste TCGdex (cartes françaises et internationales), cotes issues des données du site uniquement.</p>' +
       '<div id="fx-toutes"><p class="fx-etat">Chargement de la liste des cartes…</p></div>' +
       '<p class="fx-credit">Données cartes : <a href="https://tcgdex.dev" target="_blank" rel="noopener">TCGdex</a></p></div>';
   }
