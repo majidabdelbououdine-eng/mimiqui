@@ -55,6 +55,12 @@
       ".fx-btn:hover,.fx-btn:focus-visible{background:#072e6e}",
       ".fx-jai{display:flex;align-items:center;gap:8px;margin:0;line-height:1;font-weight:700;color:#0b3d91;cursor:pointer}",
       ".fx-jai input{width:20px;height:20px;margin:0;accent-color:#0b3d91}",
+      "#tcg-etoile-haut{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}",
+      "#tcg-etoile-haut:empty{display:none}",
+      ".fx-etoile-badge{display:inline-block;background:#0b3d91;color:#fff;border-radius:8px;padding:6px 10px;font-size:.82rem;line-height:1.35;max-width:100%}",
+      ".fx-etoile-badge strong{font-weight:800;margin-right:.35em}",
+      ".fx-voir-cine{font-size:.85rem;font-weight:700;color:#0b3d91;text-decoration:underline;text-underline-offset:2px}",
+      ".fx-voir-cine:hover,.fx-voir-cine:focus-visible{color:#072a66}",
       ".tcg-box .mq-film{margin:8px 0 0;padding:8px 10px;border-radius:8px;background:#0b3d91;color:#fff;font-size:.82rem;line-height:1.35;text-align:left}",
       ".tcg-box .mq-film strong,.tcg-box .mq-film em,.tcg-box .mq-film i{display:block;font-style:normal;color:#fff}",
       ".tcg-box .mq-film em{font-weight:600;margin-top:3px}",
@@ -81,12 +87,12 @@
       ".fx-sets{display:grid;gap:8px}",
       "details.fx-set-bloc{border:1px solid #c9d7ee;border-radius:12px;background:#fff}",
       "details.fx-set-bloc[hidden]{display:none}",
-      "details.fx-set-bloc>summary{cursor:pointer;padding:12px 14px;font-weight:700;color:#0b3d91;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-height:44px;box-sizing:border-box;list-style:none}",
+      "details.fx-set-bloc>summary{cursor:pointer;padding:12px 14px;font-weight:700;color:#0b3d91;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;min-height:44px;box-sizing:border-box;list-style:none}",
       "details.fx-set-bloc>summary::-webkit-details-marker,details.fx-set-bloc>summary::marker{display:none;content:\"\"}",
       "details.fx-set-bloc>summary::before{content:\"▸\";display:inline-block;width:1.1em;color:#0b3d91;font-weight:700}",
       "details.fx-set-bloc[open]>summary::before{content:\"▾\"}",
       "details.fx-set-bloc>summary:focus-visible{outline:3px solid #f5b400;outline-offset:2px;border-radius:8px}",
-      ".fx-set-meta{font-weight:600;color:#445;font-size:.85rem}",
+      ".fx-set-meta{font-weight:800;color:#fff;background:#0b3d91;font-size:.85rem;line-height:1.2;padding:5px 10px;border-radius:999px;white-space:nowrap;flex:none;letter-spacing:.01em}",
       ".fx-set-n{font-weight:700;margin-left:auto;font-size:.82rem;color:#0b3d91;white-space:nowrap}",
       "details.fx-set-bloc .fx-toutes{padding:0 8px 8px}",
       ".fx-toutes{list-style:none;margin:0;padding:0;display:grid;gap:6px}",
@@ -251,13 +257,59 @@
     });
   }
 
+
+  /* ---------- Badge « Star du film » en tête de fiche ---------- */
+  function filmsStarsDe(n) {
+    var S = w.FILMS_STARS || {};
+    return S[n] || S[String(n)] || [];
+  }
+  function aUnCinema(n) {
+    var F = w.FILMS_CINEMA;
+    return !!(F && F.p && (F.p[n] || F.p[String(n)]) && (F.p[n] || F.p[String(n)]).length);
+  }
+  function htmlEtoileHaut(n) {
+    var films = filmsStarsDe(n);
+    if (!films.length && !aUnCinema(n)) return "";
+    var h = "";
+    films.forEach(function (f) {
+      h += '<span class="fx-etoile-badge"><strong>Star du film</strong> ' + esc(f[0]) + (f[1] ? " (" + f[1] + ")" : "") + "</span>";
+    });
+    if (aUnCinema(n)) h += '<a class="fx-voir-cine" href="#fx-cinema">Voir au cinéma</a>';
+    return h;
+  }
+  function remplirEtoileHaut(n) {
+    var box = d.getElementById("tcg-etoile-haut");
+    var html = htmlEtoileHaut(n);
+    if (box) {
+      box.innerHTML = html;
+    } else if (html) {
+      var meta = d.querySelector("#tcg-fiche .tcg-meta");
+      var slot = d.getElementById("tcg-toutes-slot");
+      box = d.createElement("div");
+      box.id = "tcg-etoile-haut";
+      box.innerHTML = html;
+      if (meta && meta.parentNode) meta.parentNode.insertBefore(box, slot || meta.nextSibling);
+    }
+    var fiche = d.getElementById("tcg-fiche");
+    if (fiche && !fiche.dataset.voirCine) {
+      fiche.dataset.voirCine = "1";
+      fiche.addEventListener("click", function (e) {
+        var a = e.target.closest ? e.target.closest("a.fx-voir-cine") : null;
+        if (!a || !fiche.contains(a)) return;
+        var cible = d.getElementById("fx-cinema");
+        if (!cible) return;
+        e.preventDefault();
+        try { cible.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (err) { cible.scrollIntoView(); }
+      });
+    }
+  }
+
   /* ---------- Film + Je l'ai ---------- */
   function htmlFilmEtCollection(n) {
     var C = w.mimiquiCollection;
     if (!C) return "";
     var h = '<div class="fx-sec" aria-label="Collection">';
     h += '<label class="fx-jai"><input type="checkbox" id="fx-jai"' + (C.possede(n) ? " checked" : "") + "> Je l’ai</label>";
-    h += C.badgeHtml(n);
     h += "</div>";
     return h;
   }
@@ -266,7 +318,7 @@
   function htmlCinema(n) {
     var F = w.FILMS_CINEMA;
     if (!F || !F.p[n] || !F.p[n].length) return "";
-    var h = '<div class="fx-sec"><h3>Au cinéma</h3><ul class="fx-cine">';
+    var h = '<div class="fx-sec" id="fx-cinema"><h3>Au cinéma</h3><ul class="fx-cine">';
     F.p[n].forEach(function (e) {
       var f = F.films[e[0]];
       var roles = [];
@@ -654,6 +706,7 @@
   w.mimiquiFicheExtras = function (box, rec, n) {
     if (!box || !rec) return;
     css();
+    remplirEtoileHaut(n);
     var slot = d.getElementById("tcg-toutes-slot");
     if (slot) {
       slot.innerHTML = htmlToutes();
