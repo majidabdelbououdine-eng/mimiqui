@@ -883,13 +883,40 @@
       }
     }
 
+    function titreJour(d) {
+      var li = document.createElement("li");
+      li.className = "av-jour";
+      var h = document.createElement("h2");
+      var time = document.createElement("time");
+      time.dateTime = d;
+      time.textContent = jour(d);
+      h.appendChild(time);
+      li.appendChild(h);
+      return li;
+    }
+    function trieChrono(list) {
+      return (list || []).slice().sort(function (a, b) {
+        var da = String(a.date || ""), db = String(b.date || "");
+        if (da !== db) return da < db ? 1 : -1;
+        var ia = String(a.carte || "") + String(a.numero || "");
+        var ib = String(b.carte || "") + String(b.numero || "");
+        return ia < ib ? -1 : ia > ib ? 1 : 0;
+      });
+    }
     function rendListe(payload) {
       var ol = $("av-liste");
       var plus = $("av-plus");
       ol.textContent = "";
       var frag = document.createDocumentFragment();
-      var sourceListe = listeActive();
-      sourceListe.slice(0, limite).forEach(function (v) { frag.appendChild(carte(v)); });
+      var sourceListe = trieChrono(listeActive());
+      var jourActuel = null;
+      sourceListe.slice(0, limite).forEach(function (v) {
+        if (v.date && v.date !== jourActuel) {
+          jourActuel = v.date;
+          frag.appendChild(titreJour(v.date));
+        }
+        frag.appendChild(carte(v));
+      });
       ol.appendChild(frag);
       if (plus) {
         var totalListe = sourceListe.length;
