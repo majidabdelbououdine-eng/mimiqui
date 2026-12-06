@@ -690,28 +690,16 @@ function go(){try{menu();}catch(e){console.error(e);}try{ariane();}catch(e){cons
 (function(){
   if(window.__miniTeaser)return;window.__miniTeaser=1;
   var SRC='videos/wild-card-bande-annonce.mp4',POSTER='videos/wild-card-teaser-poster.webp',KT='mimiquiTeaserTemps',KR='mimiquiTeaserReduit';
-  var KS='mimiquiBrowseStart',KA='mimiquiTeaserAutoReduit',KO='mimiquiTeaserKeepOpen',KF='mimiquiTeaserAutoFerme';
-  var AUTO_MS=20000; /* 20 secondes de navigation (session) */
   function go(){
     if(/(^|\/)registre-pokemon\.html$/i.test(location.pathname))return;if(/(^|\/)conseils-achat\.html$/i.test(location.pathname))return;if(document.documentElement.classList.contains('sans-mini-teaser')||(document.body&&document.body.classList.contains('sans-mini-teaser')))return;if(document.getElementById('mini-teaser'))return;window.__mtAuto=false;
     var t=0;try{t=parseFloat(localStorage.getItem(KT))||0}catch(e){}
     var red=false;try{red=localStorage.getItem(KR)==='1'}catch(e){}
-    var browseStart=0,now=Date.now(),autoFerme=false;
-    try{
-      browseStart=parseInt(sessionStorage.getItem(KS)||'0',10)||0;
-      if(!browseStart){browseStart=now;sessionStorage.setItem(KS,String(browseStart))}
-      autoFerme=sessionStorage.getItem(KF)==='1';
-    }catch(e){browseStart=now}
-    var elapsed=now-browseStart;
-    if(autoFerme||elapsed>=AUTO_MS){
-      try{sessionStorage.setItem(KF,'1')}catch(e){}
-      return;
-    }
-    var box=document.createElement('div');box.id='mini-teaser';if(red)box.className='reduit';
-    box.innerHTML='<div class="mt-barre"><span class="mt-titre">Pok\u00e9mon : Wild Card \u2013 teaser</span><button type="button" class="mt-taille" aria-label="R\u00e9duire ou agrandir"></button></div><div class="mt-video"><img class="mt-poster" src="'+POSTER+'" alt="" width="640" height="360"><video id="mini-teaser-yt" playsinline preload="none"></video><button type="button" class="mt-play" aria-label="Lecture"></button></div>';
+    var box=document.createElement('div');box.id='mini-teaser';box.className='mt-replie'+(red?' reduit':'');
+    box.innerHTML='<button type="button" class="mt-ouvrir" aria-expanded="false" aria-controls="mini-teaser-yt" aria-label="Ouvrir le teaser Pok\u00e9mon : Wild Card"><span class="mt-ouvrir-ico" aria-hidden="true"></span><span class="mt-ouvrir-lib">Teaser Wild Card</span></button><div class="mt-barre"><span class="mt-titre">Pok\u00e9mon : Wild Card \u2013 teaser</span><button type="button" class="mt-taille" aria-label="R\u00e9duire ou agrandir"></button><button type="button" class="mt-fermer" aria-label="Fermer le teaser">Fermer</button></div><div class="mt-video"><img class="mt-poster" src="'+POSTER+'" alt="" width="640" height="360"><video id="mini-teaser-yt" playsinline preload="none"></video><button type="button" class="mt-play" aria-label="Lecture"></button></div>';
     document.body.appendChild(box);
     var v=box.querySelector('video'),pb=box.querySelector('.mt-play');v.muted=true;
-    var charge=false, autoT=0;
+    var ouvrirBtn=box.querySelector('.mt-ouvrir'),fermerBtn=box.querySelector('.mt-fermer');
+    var charge=false;
     function charger(){
       if(charge) return;
       charge=true;
@@ -724,28 +712,32 @@ function go(){try{menu();}catch(e){console.error(e);}try{ariane();}catch(e){cons
     v.addEventListener('pause',maj);v.addEventListener('volumechange',maj);
     function jouer(){
       charger();
-      if(autoT){clearTimeout(autoT);autoT=0}
       var q=v.play();if(q&&q.catch)q.catch(function(){});
     }
     window.__mtPlayer={unMute:function(){v.muted=false},mute:function(){v.muted=true},setVolume:function(n){v.volume=Math.min(1,n/100)},playVideo:function(){jouer()},pauseVideo:function(){v.pause()},isMuted:function(){return v.muted},getCurrentTime:function(){return v.currentTime}};
-    var fermePending=false,saveTimer=0,obs=null;
-    function fermerAuto(){
-      try{sessionStorage.setItem(KF,'1')}catch(e){}
-      if(!box||!box.parentNode)return;
-      if(box.classList.contains('mt-grand')){fermePending=true;return;}
-      fermePending=false;
-      if(obs){try{obs.disconnect()}catch(e){}}
-      if(saveTimer)clearInterval(saveTimer);
-      try{v.pause();v.removeAttribute('src');v.load()}catch(e){}
-      box.remove();
-      document.body.classList.remove('avec-mini-teaser');
+    var saveTimer=0,obs=null;
+    function deployer(){
+      box.classList.remove('mt-replie');
+      document.body.classList.add('avec-mini-teaser','mt-teaser-ouvert');
+      if(ouvrirBtn)ouvrirBtn.setAttribute('aria-expanded','true');
     }
+    function replier(){
+      box.classList.add('mt-replie');
+      box.classList.remove('mt-grand');
+      document.body.classList.remove('avec-mini-teaser','mt-teaser-ouvert','mt-grand-ouvert');
+      if(ouvrirBtn)ouvrirBtn.setAttribute('aria-expanded','false');
+      try{v.pause()}catch(e){}
+    }
+    window.mimiquiTeaserDeployer=deployer;
+    window.mimiquiTeaserReplier=replier;
+    if(ouvrirBtn)ouvrirBtn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();deployer()});
+    if(fermerBtn)fermerBtn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();replier()});
     obs=new MutationObserver(function(){
       if(!box.parentNode){if(obs)obs.disconnect();return;}
       var g=box.classList.contains('mt-grand');
       v.controls=g;
       if(g){v.muted=false;v.volume=1;window.__mtPlayer.playVideo()}
-      else{v.muted=true;if(fermePending)fermerAuto()}
+      else{v.muted=true}
     });
     obs.observe(box,{attributes:true,attributeFilter:['class']});
     var b=box.querySelector('.mt-taille');
@@ -758,15 +750,9 @@ function go(){try{menu();}catch(e){console.error(e);}try{ariane();}catch(e){cons
     b.addEventListener('click',function(){
       var next=!box.classList.contains('reduit');
       applyReduit(next);
-      try{
-        if(next){sessionStorage.removeItem(KO)}
-        else{sessionStorage.setItem(KO,'1')}
-      }catch(e){}
     });
-    autoT=setTimeout(fermerAuto, Math.max(0, AUTO_MS-elapsed));
     function save(){if(!document.getElementById('mini-teaser'))return;try{localStorage.setItem(KT,String(v.currentTime||0))}catch(e){}}
     window.addEventListener('beforeunload',save);window.addEventListener('pagehide',save);saveTimer=setInterval(save,3000);
-    document.body.classList.add('avec-mini-teaser');
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
@@ -857,7 +843,7 @@ function box(){return document.getElementById('mini-teaser')}
 function anim(b,r1,r2,inv){if(!b.animate||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var dx=r1.left-r2.left,dy=r1.top-r2.top,s=r1.width/r2.width;
 var a='translate(-50%,-50%) translate('+(dx+ (r1.width-r2.width)/2)+'px,'+(dy+(r1.height-r2.height)/2)+'px) scale('+s+')',z='translate(-50%,-50%)';
 b.animate([{transform:a,filter:'brightness(1.6) drop-shadow(0 0 30px rgba(0,230,255,.9))'},{transform:z,filter:'brightness(1) drop-shadow(0 0 0 rgba(0,230,255,0))'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'})}
-function ouvrir(){var b=box();if(!b||ouvert)return;ouvert=true;var r1=b.getBoundingClientRect();etaitReduit=b.classList.contains('reduit');b.classList.remove('reduit');
+function ouvrir(){var b=box();if(!b||ouvert)return;if(b.classList.contains('mt-replie')&&window.mimiquiTeaserDeployer)window.mimiquiTeaserDeployer();ouvert=true;var r1=b.getBoundingClientRect();etaitReduit=b.classList.contains('reduit');b.classList.remove('reduit');
 fond=document.createElement('div');fond.id='mt-fond';fond.addEventListener('click',fermer);document.body.appendChild(fond);
 var x=document.createElement('button');x.type='button';x.className='mt-fermer-grand';x.setAttribute('aria-label','Fermer la grande vid\u00e9o');x.textContent='\u00d7';x.addEventListener('click',function(e){e.stopPropagation();fermer()});b.appendChild(x);
 b.classList.add('mt-grand');document.body.classList.add('mt-grand-ouvert');var r2=b.getBoundingClientRect();anim(b,r1,r2);
@@ -865,8 +851,8 @@ try{var p=window.__mtPlayer;if(p&&p.unMute){p.unMute();p.setVolume(100);p.playVi
 function fermer(){var b=box();if(!b||!ouvert)return;ouvert=false;b.classList.remove('mt-grand');document.body.classList.remove('mt-grand-ouvert');if(etaitReduit)b.classList.add('reduit');
 var x=b.querySelector('.mt-fermer-grand');if(x)x.remove();if(fond){fond.remove();fond=null}
 if(b.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches)b.animate([{transform:'scale(1.25)',opacity:.6},{transform:'scale(1)',opacity:1}],{duration:320,easing:'ease-out'})}
-window.mimiquiTeaserGrand=ouvrir;document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ouvert)fermer()});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="H6_jMQ6whtQ"],a[href*="wild-card-bande-annonce"]');if(!a||!box()||!/voir le teaser/i.test(a.textContent))return;e.preventDefault();ouvrir()},true);
-document.addEventListener('click',function(e){var b=box();if(!b||ouvert||!b.contains(e.target))return;if(e.target.closest('.mt-taille'))return;if(e.target.closest('.mt-barre,.mt-play,.mt-grand-btn,.mt-video')){e.preventDefault();ouvrir()}},true);
+window.mimiquiTeaserGrand=ouvrir;document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ouvert)fermer()});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="H6_jMQ6whtQ"],a[href*="wild-card-bande-annonce"]');if(!a||!box()||!/voir le teaser/i.test(a.textContent))return;e.preventDefault();if(window.mimiquiTeaserDeployer)window.mimiquiTeaserDeployer();ouvrir()},true);
+document.addEventListener('click',function(e){var b=box();if(!b||ouvert||!b.contains(e.target))return;if(e.target.closest('.mt-taille,.mt-fermer,.mt-ouvrir'))return;if(b.classList.contains('mt-replie'))return;if(e.target.closest('.mt-barre,.mt-play,.mt-grand-btn,.mt-video')){e.preventDefault();ouvrir()}},true);
 function ajout(){var b=box();if(!b){return setTimeout(ajout,300)}if(b.querySelector('.mt-grand-btn'))return;var g=document.createElement('button');g.type='button';g.className='mt-grand-btn';g.setAttribute('aria-label','Voir en grand');g.textContent='\u26f6 Grand';var t=b.querySelector('.mt-taille');if(t)t.parentNode.insertBefore(g,t);var ti=b.querySelector('.mt-titre');if(ti){ti.style.cursor='pointer';ti.title='Voir en grand'}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ajout);else ajout();
 })();
