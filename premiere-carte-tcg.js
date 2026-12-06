@@ -742,6 +742,12 @@
       return;
     }
     box.className = "tcg-grille";
+    var ventesCartes = cards.map(function (k) { return { k: k, v: ventePourCarteTcg(rec, k, lang) }; });
+    ventesCartes.sort(function (a, b) {
+      var pa = a.v ? Number(a.v.prix) : -1, pb = b.v ? Number(b.v.prix) : -1;
+      return pb - pa;
+    });
+    cards = ventesCartes.map(function (x) { return x.k; });
     box.innerHTML = cards.map(function (k) {
       var sid = setIdOf(k);
       var sett = sets[sid] || {};
@@ -797,6 +803,7 @@
     if (pr && pr.source) html += "<br>Source de la date : " + esc(pr.source);
     if (pr && pr.carte_id) html += " · id " + esc(pr.carte_id);
     html += "</p>";
+    html += '<div id="tcg-extras"></div>';
     html += '<div class="tcg-formule">';
     html += "<p><b>" + esc(ligneCote(rec)) + "</b></p>";
     html += "<p>Méthode (rien n’est inventé) :</p><ul>";
@@ -835,6 +842,7 @@
       html += "<p>Aucune vente brute archivée (ni surcharge) pour ce Pokémon.</p>";
     }
     html += "</div>";
+    html += '<h3 class="tcg-h3">Toutes les cartes du Pokémon</h3><p class="tcg-note">Classées de la cote la plus haute à la plus basse (vente eBay brute archivée) ; les cartes sans vente archivée sont à la fin. Filtre par langue : FR, JA (japonais) ou EN.</p>';
     html += '<div class="tcg-onglets" role="tablist"><button type="button" data-lang="fr" class="on">FR</button><button type="button" data-lang="ja">JA</button><button type="button" data-lang="en">EN</button></div>';
     html += '<div id="tcg-cartes-box"><p>Chargement des cartes…</p></div>';
     html += "</div>";
@@ -845,6 +853,9 @@
     if (typeof dlg.showModal === "function") { if (!dlg.open) dlg.showModal(); }
     else dlg.setAttribute("open", "");
 
+    if (typeof w.mimiquiFicheExtras === "function") {
+      try { w.mimiquiFicheExtras($("tcg-extras"), rec, n); } catch (e) { if (w.console) console.error(e); }
+    }
     var box = $("tcg-cartes-box");
     function chargerLang(lang) {
       box.innerHTML = "<p>Chargement des cartes " + lang.toUpperCase() + "…</p>";
@@ -870,6 +881,13 @@
     });
     chargerLang("fr");
   }
+
+  w.mimiquiOuvrirFiche = function (n) {
+    document.querySelectorAll("a.c.tcg-ouvert").forEach(function (x) { x.classList.remove("tcg-ouvert"); });
+    var c = document.querySelector('.g a.c[href="pokemon.html?n=' + n + '"]');
+    if (c) c.classList.add("tcg-ouvert");
+    ouvrirFiche(n);
+  };
 
   function brancherClics() {
     var page = (location.pathname.split("/").pop() || "").toLowerCase();
