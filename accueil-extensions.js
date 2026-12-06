@@ -14,9 +14,10 @@
     if(set)p+="&set="+encodeURIComponent(String(set).trim());
     return "archive-ventes.html?"+p;
   }
-  function lienVentesPassees(nom,numero,set){
-    var parts=[requeteNom(nom),String(numero||"").trim(),String(set||"").trim()].filter(Boolean);
-    return "registre.html?q="+encodeURIComponent(parts.join(" "));
+  /* Destination de « Ventes passées » : voir liens-ventes.js (un seul endroit à modifier). */
+  function lienVentesPassees(nom,numero,set,dex){
+    if(window.MIMIQUI_LIENS)return window.MIMIQUI_LIENS.ventesPassees(nom,numero,set,dex);
+    return "registre-pokemon.html?q="+encodeURIComponent(requeteNom(nom));
   }
   var root = document.getElementById("accueil-extensions");
   var box = document.getElementById("accueil-extensions-box");
