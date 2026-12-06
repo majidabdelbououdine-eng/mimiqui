@@ -530,6 +530,7 @@
       ".tcg-fermer{float:right;border:0;background:#111;color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font-weight:700}",
       ".tcg-meta{margin:.4rem 0 .55rem;color:#333}",
       "#tcg-toutes-slot{margin:0 0 14px}",
+      "#tcg-etoile-haut:empty{display:none}",
       ".tcg-formule{background:#f6f5f2;border-radius:12px;padding:12px 14px;margin:10px 0 16px;font-size:.9rem}",
       ".tcg-onglets{display:flex;gap:8px;margin:12px 0}",
       ".tcg-onglets button{border:1px solid #111;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}",
@@ -560,6 +561,7 @@
       "#accueil-programme-liste .nom{font-size:.95rem;font-weight:700;line-height:1.25}",
       "#accueil-programme-liste .nom small{display:block;font-weight:400;color:#5a5a5a;font-size:.75rem}",
       "#accueil-programme-liste .cote{font-size:.72rem;font-weight:600;line-height:1.35;color:#7a1c1c;background:#f8ecec;border-radius:6px;padding:4px 6px}",
+      "#accueil-programme-liste .ap-prog-film{display:block;margin-top:2px;padding:5px 6px;border-radius:6px;background:#0b3d91;color:#fff;font-size:.7rem;font-weight:700;line-height:1.3;text-align:left}",
       "@media (max-width:560px){#accueil-programme .ap-prog-in{padding:16px 14px}#accueil-programme-liste{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}#accueil-programme-liste img{width:80px;height:80px}}",
       "#tcg-zoom{display:none;position:fixed;inset:0;z-index:10050;background:rgba(17,17,17,.82);align-items:center;justify-content:center;padding:24px}",
       "#tcg-zoom.on{display:flex}",
@@ -800,6 +802,7 @@
     var html = '<div class="tcg-box"><button type="button" class="tcg-fermer" id="tcg-fermer">Fermer</button>';
     html += "<h2>" + esc(rec.nom_fr) + (rec.nom_en ? " <small style='font-size:1rem;color:#5a5a5a'>· " + esc(rec.nom_en) + "</small>" : "") + "</h2>";
     html += '<p class="tcg-meta">n° ' + String(n).padStart(4, "0") + " · <a href='pokemon.html?n=" + n + "'>Fiche complète des cartes</a></p>";
+    html += '<div id="tcg-etoile-haut"></div>';
     html += '<div id="tcg-toutes-slot"><div class="fx-sec" id="fx-toutes-sec"><h3>Toutes ses cartes</h3><p class="fx-etat">Chargement de la liste des cartes…</p></div></div>';
     html += "<p><b>" + esc(lignePremiere(pr)) + "</b>";
     if (pr && pr.source) html += "<br>Source de la date : " + esc(pr.source);
@@ -1071,10 +1074,19 @@
   }
   function htmlCarteAccueil(rec) {
     var n = rec.n;
+    var FS = w.FILMS_STARS || {};
+    var ff = FS[n] || FS[String(n)];
+    var film = "";
+    if (ff && ff.length) {
+      var ft = ff[0][0] + (ff[0][1] ? " (" + ff[0][1] + ")" : "");
+      if (ff.length > 1) ft += " · +" + (ff.length - 1);
+      film = '<span class="ap-prog-film">Star du film : ' + esc(ft) + "</span>";
+    }
     return '<button type="button" class="ap-prog-c" data-n="' + n + '">' +
       '<img alt="" loading="lazy" decoding="async" width="96" height="96" src="' + spriteOfficiel(n) + '">' +
       "<b>n° " + String(n).padStart(4, "0") + "</b>" +
       '<span class="nom">' + esc(rec.nom_fr || "") + (rec.nom_en ? " <small>" + esc(rec.nom_en) + "</small>" : "") + "</span>" +
+      film +
       '<span class="cote">' + esc(ligneCote(rec)) + "</span></button>";
   }
   function filtresAccueilActifs() {
