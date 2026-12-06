@@ -49,7 +49,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
   var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
   if(page==='accueil.html')page='index.html';
 
-  var SITE_CACHE="20261206n";
+  var SITE_CACHE="20261206o";
   var EBAY_ENCOURS="https://www.ebay.fr/sch/i.html?_nkw=carte%20Pok%C3%A9mon&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=encours-menu&toolid=10001&mkevt=1";
   var SERIES_MEGA=[
     {t:"Poings Fluides",s:[["Page du set (à venir, 6 fév. 2027)","poings-fluides.html"]]},
@@ -92,8 +92,8 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     {t:"Pokémon",h:"cartes-generation-1.html",p:["cartes-generation-1.html","cartes-pikachu-ventes.html","cartes-dracaufeu-ventes.html","cartes-evoli-ventes.html","cartes-mewtwo-ventes.html","carte-pikachu.html","cartes-pokemon.html"],s:[
       ["Pikachu","cartes-pikachu-ventes.html"],["Dracaufeu","cartes-dracaufeu-ventes.html"],["Évoli","cartes-evoli-ventes.html"],["Mewtwo","cartes-mewtwo-ventes.html"],["Génération 1","cartes-generation-1.html"],["1025 Pokémon","cartes-pokemon.html"],["Première carte TCG","cartes-pokemon.html#premiere-tcg"]
     ]},
-    {t:"Prix",h:"archive-ventes.html",p:["cotes-series.html","top-ventes-semaine.html","top-ventes.html","cartes-gradees.html","registre.html","archive-ventes.html","registre-pokemon.html"],s:[
-      ["Archive (365 jours)","archive-ventes.html"],["Cartes Pokémon passées, par type","registre-pokemon.html"]
+    {t:"Ventes",h:"cartes-pokemon.html",p:["cotes-series.html","top-ventes-semaine.html","top-ventes.html","cartes-gradees.html","registre.html","archive-ventes.html","registre-pokemon.html"],s:[
+      ["Cartes Pokémon (par type)","cartes-pokemon.html"],["Archive (365 jours)","archive-ventes.html"],["Cartes Pokémon passées, par type","registre-pokemon.html"]
     ]},
     {t:"Acheter",h:"boutique.html",p:["boutique.html","bonnes-affaires.html","acheter-par-serie.html","displays-etb.html","precommandes.html","cartes-psa10.html","guide-acheteur.html","conseils-ebay.html"],s:[
       ["Boutique","boutique.html"],["Bonnes affaires eBay","bonnes-affaires.html"],["Acheter par série","acheter-par-serie.html"],["Displays et ETB","displays-etb.html"],["Boosters","jeu.html#boosters"],["Précommandes","precommandes.html"],["Annonces eBay en cours",EBAY_ENCOURS],["Cartes PSA 10","cartes-psa10.html"],["Guide de l’acheteur","guide-acheteur.html"],["Conseils eBay","conseils-ebay.html"]
@@ -303,7 +303,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
       ["Spécial mimiqui",[["Cartes FR","cartes.html"],["Cartes EN","cartes-anglaises.html"],["Cartes JA","cartes-japonaises.html"]]],
       ["Cartes",[["Cartes Pokémon / séries","cartes-pokemon.html"],["Génération 1","cartes-generation-1.html"]]],
       ["Pokémon",[["Pikachu","cartes-pikachu-ventes.html"],["Dracaufeu","cartes-dracaufeu-ventes.html"],["Évoli","cartes-evoli-ventes.html"],["Mewtwo","cartes-mewtwo-ventes.html"],["Génération 1","cartes-generation-1.html"],["1025 Pokémon","cartes-pokemon.html"],["Première carte TCG","cartes-pokemon.html#premiere-tcg"]]],
-      ["Prix",[["Archive (365 jours)","archive-ventes.html"],["Cartes Pokémon passées, par type","registre-pokemon.html"]]],
+      ["Ventes",[["Cartes Pokémon (par type)","cartes-pokemon.html"],["Archive (365 jours)","archive-ventes.html"],["Cartes Pokémon passées, par type","registre-pokemon.html"]]],
       ["Acheter et vendre",[["Boutique","boutique.html"],["Bonnes affaires eBay","bonnes-affaires.html"],["Acheter par série","acheter-par-serie.html"],["Displays et ETB","displays-etb.html"],["Boosters","jeu.html#boosters"],["Précommandes","precommandes.html"],["Annonces eBay en cours",EBAY_ENCOURS],["Cartes PSA 10","cartes-psa10.html"],["Guide de l’acheteur","guide-acheteur.html"],["Conseils eBay","conseils-ebay.html"],["Estimer ma carte","estimer-ma-carte.html"],["Guide pour vendre sur eBay","guide-vendre-ebay.html"],["Vendre sur eBay","vendre.html"]]],
       ["Découvrir",[["Nouveautés","nouveautes.html"],["Sets à venir","sets-a-venir.html"],["Blog","blog.html"],["Blog Instagram","https://www.instagram.com/lecoindemimiqui/"],["Jeu","jeu.html"],["Le film 2027","index.html#film"],["Le déguisement","index.html#deguisement"],["Faiblesses","index.html#types"]]],
       ["Le site",[["À propos / Contact","a-propos.html"],["Mon compte","mon-compte.html"],["Créer un compte","index.html#compte"],["Assistant Instagram","assistant-instagram.html"],["Cookies et vie privée","confidentialite.html"],["Mentions légales","mentions-legales.html"],["Conditions d’abonnement","conditions-abonnement.html"],["Liens affiliés","mentions-legales.html#liens"]]]
@@ -365,7 +365,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     if(window.RECHERCHE_CARTES && window.RECHERCHE_SERIES && window.RECHERCHE_COMPLEMENTS){ cb(window.RECHERCHE_CARTES); return; }
     if(window.__rechChargement){ window.__rechChargement.push(cb); return; }
     window.__rechChargement=[cb];
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206n");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206o");
     var left=3;
     function one(){
       if(--left>0) return;
@@ -1232,7 +1232,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       s.onload=next; s.onerror=next;
       document.head.appendChild(s);
     }
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206n");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206o");
     if(window.RECHERCHE_CARTES){ one(); }
     else {
       load("recherche-cartes-data.js?v="+v, one);

@@ -383,9 +383,10 @@
     if(set)p+="&set="+encodeURIComponent(String(set).trim());
     return "archive-ventes.html?"+p;
   }
-  function lienVentesPassees(nom,numero,set){
-    var parts=[requeteNom(nom),String(numero||"").trim(),String(set||"").trim()].filter(Boolean);
-    return "registre.html?q="+encodeURIComponent(parts.join(" "));
+  /* Destination de « Ventes passées » : voir liens-ventes.js (un seul endroit à modifier). */
+  function lienVentesPassees(nom,numero,set,dex){
+    if(window.MIMIQUI_LIENS)return window.MIMIQUI_LIENS.ventesPassees(nom,numero,set,dex);
+    return "registre-pokemon.html?q="+encodeURIComponent(requeteNom(nom));
   }
 
   var RAR_FR = {"ACE SPEC Rare":"HIGH-TECH rare","Amazing Rare":"Magnifique","Black White Rare":"Rare Noir Blanc","Classic Collection":"Collection Classique","Common":"Commune","Crown":"Couronne","Four Diamond":"Quatre Diamants","Full Art Trainer":"Dresseur Full Art","LEGEND":"LÉGENDE","Mega Hyper Rare":"Méga Hyper Rare","None":"Sans Rareté","One Diamond":"Un Diamant","One Shiny":"Un Chromatique","One Star":"Une Étoile","Radiant Rare":"Radieux Rare","Rare PRIME":"Rare Prime","Secret Rare":"Magnifique rare","Shiny Ultra Rare":"Chromatique ultra rare","Special illustration rare":"Illustration spéciale rare","Three Diamond":"Trois Diamants","Three Star":"Trois Étoiles","Two Diamond":"Deux Diamants","Two Shiny":"Deux Chromatiques","Two Star":"Deux Étoiles","Uncommon":"Peu Commune"};
@@ -610,7 +611,7 @@
           '<div class="fx-carte-actions">' +
           '<a class="fx-set-carte" href="' + esc(pageDuSet(c.sid)) + '">Set de la carte</a>' +
           '<a class="fx-set-carte" href="' + esc(lienArchive365(c.nom, c.num, g.setNom)) + '">Ventes 365 jours</a>' +
-          '<a class="fx-set-carte" href="' + esc(lienVentesPassees(c.nom, c.num, g.setNom)) + '">Ventes passées</a>' +
+          '<a class="fx-set-carte" href="' + esc(lienVentesPassees(c.nom, c.num, g.setNom, n)) + '">Ventes passées</a>' +
           "</div></li>";
       }).join("") + "</ul></details>";
     });
