@@ -23,7 +23,7 @@
     var s = d.createElement("style");
     s.id = "ap-une-css";
     s.textContent = [
-      "#accueil-a-la-une{margin:0 0 1.15rem;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;box-sizing:border-box}",
+      "#accueil-a-la-une{margin:4px 0 1.15rem;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;box-sizing:border-box}",
       "#accueil-a-la-une h3{margin:0 0 .35rem;font:800 1.15rem 'Source Sans 3',Helvetica,Arial,sans-serif;color:#fff;letter-spacing:.01em}",
       "#accueil-a-la-une .ap-une-legende{margin:0 0 12px;font-size:.82rem;line-height:1.4;color:rgba(255,255,255,.92);max-width:52rem}",
       "#accueil-a-la-une .ap-une-liste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}",
@@ -52,12 +52,13 @@
     if (!host) return null;
     box = d.createElement("div");
     box.id = "accueil-a-la-une";
-    var form = host.querySelector(".ap-prog-outils");
-    if (form && form.parentNode === host) host.insertBefore(box, form);
+    /* Sous la barre de recherche et la rangée de filtres (dans le formulaire), au-dessus de la grille. */
+    var liste = d.getElementById("accueil-programme-liste");
+    if (liste && liste.parentNode === host) host.insertBefore(box, liste);
     else {
-      var liste = d.getElementById("accueil-programme-liste");
-      if (liste && liste.parentNode === host) host.insertBefore(box, liste);
-      else host.insertBefore(box, host.firstChild);
+      var form = host.querySelector(".ap-prog-outils");
+      if (form && form.parentNode === host && form.nextSibling) host.insertBefore(box, form.nextSibling);
+      else host.appendChild(box);
     }
     return box;
   }
