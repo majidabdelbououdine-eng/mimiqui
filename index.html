@@ -696,6 +696,26 @@ body:has(#hero-accueil) header .recherche-box{display:none!important}
   </details>
 </section>
 
+<link rel="stylesheet" href="accueil-dernieres-ventes.css?v=20261206a">
+<section class="wrap mq-dv" id="accueil-dernieres-ventes" aria-labelledby="accueil-dv-titre">
+  <div class="mq-dv-in">
+    <div class="mq-dv-tete">
+      <div>
+        <p class="mq-dv-kicker">Ventes eBay réelles</p>
+        <h2 id="accueil-dv-titre">Dernières ventes</h2>
+      </div>
+      <form class="mq-dv-form" id="accueil-dv-form" action="archive-ventes.html" method="get" role="search">
+        <label class="visually-hidden" for="accueil-dv-q">Rechercher dans les dernières ventes (nom, extension ou numéro)</label>
+        <input class="mq-dv-cherche" type="search" id="accueil-dv-q" name="q" placeholder="Nom, extension ou numéro" autocomplete="off" enterkeyhint="search">
+        <a class="mq-dv-tout" id="accueil-dv-tout" href="archive-ventes.html">Voir toutes les ventes</a>
+      </form>
+    </div>
+    <p class="mq-dv-compte" id="accueil-dv-compte">Chargement des dernières ventes…</p>
+    <ul class="mq-dv-liste" id="accueil-dv-liste"></ul>
+  </div>
+</section>
+<script src="accueil-dernieres-ventes.js?v=20261206a" defer></script>
+
 <section class="ap-accueil" id="recherche-haut" aria-label="Recherche une carte dans l'archive des ventes">
   <div class="ap-cherche">
     <h2><span class="ap-titre-long">Toutes les cartes des 1025 Pokémon</span><span class="ap-titre-court">Cartes des 1025 Pokémon</span></h2>
