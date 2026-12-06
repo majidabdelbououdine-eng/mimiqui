@@ -18,23 +18,6 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
     });
   }
-  function euro(n) {
-    if (w.mimiquiVenteMax && w.mimiquiVenteMax.euro) return w.mimiquiVenteMax.euro(n);
-    return Number(n).toLocaleString("fr-FR", { style: "currency", currency: "EUR" });
-  }
-  function dateFR(iso) {
-    if (w.mimiquiPremiereCarte && w.mimiquiPremiereCarte.dateFR) return w.mimiquiPremiereCarte.dateFR(iso);
-    if (w.mimiquiVenteMax && w.mimiquiVenteMax.dateFR) return w.mimiquiVenteMax.dateFR(iso);
-    return iso || "";
-  }
-  /* Cote déjà affichée publiquement sur les cartes du bandeau : prix et date seulement ici,
-     le rang / l’indice / l’avis étant déjà dans la ligne tendance au-dessus. */
-  function ligneCotePublique(rec) {
-    if (!rec || rec.cote == null) return "Cote : non disponible";
-    var d = rec.vente_poids && rec.vente_poids.vente && dateFR(rec.vente_poids.vente.date);
-    return "Cote : " + euro(rec.cote) + (d ? " · " + d : "");
-  }
-
   function css() {
     if (d.getElementById("ap-une-css")) return;
     var s = d.createElement("style");
@@ -54,7 +37,6 @@
       "#accueil-a-la-une .ap-une-film span{display:block}",
       "#accueil-a-la-une .ap-une-tend{margin:0;font-size:.78rem;line-height:1.4;color:#222}",
       "#accueil-a-la-une .ap-une-tend b{color:#0b3d91}",
-      "#accueil-a-la-une .ap-une-cote{margin:0;font-size:.72rem;font-weight:600;line-height:1.35;color:#7a1c1c;background:#f8ecec;border-radius:6px;padding:4px 6px}",
       "#accueil-a-la-une .ap-une-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:4px;align-self:flex-start;background:#0b3d91;color:#fff;border:0;border-radius:999px;padding:8px 14px;font:800 .9rem 'Source Sans 3',Helvetica,Arial,sans-serif;cursor:pointer;text-decoration:none}",
       "#accueil-a-la-une .ap-une-btn:hover,#accueil-a-la-une .ap-une-btn:focus-visible{background:#072a66;outline:2px solid #fff;outline-offset:2px}",
       "@media (max-width:800px){#accueil-a-la-une .ap-une-liste{grid-template-columns:repeat(2,minmax(0,1fr))}}",
@@ -126,7 +108,6 @@
       '<span class="ap-une-nom">' + esc(rec.nom_fr || "") + (rec.nom_en && rec.nom_en !== rec.nom_fr ? " <small>" + esc(rec.nom_en) + "</small>" : "") + "</span>" +
       (filmHtml ? '<p class="ap-une-film"><strong>Star du film</strong>' + filmHtml + "</p>" : "") +
       (tend ? '<p class="ap-une-tend">' + tend + "</p>" : "") +
-      '<p class="ap-une-cote">' + esc(ligneCotePublique(rec)) + "</p>" +
       '<button type="button" class="ap-une-btn" data-n="' + n + '">Voir la fiche</button>' +
       "</li>";
   }
@@ -146,7 +127,7 @@
     box.setAttribute("aria-labelledby", "accueil-a-la-une-titre");
     box.innerHTML =
       '<h3 id="accueil-a-la-une-titre">Pokémon à la une</h3>' +
-      '<p class="ap-une-legende">Sélection automatique, sans invention : les Pokémon <b>vedettes de film</b> (données du site) qui ont le <b>meilleur classement</b> (rang le plus proche de 1, puis indice le plus élevé) d’après les ventes eBay brutes archivées. Ici les ' + liste.length + " mieux classés.</p>" +
+      '<p class="ap-une-legende">Sélection automatique, sans invention : les Pokémon <b>vedettes de film</b> (données du site) qui ont le <b>meilleur classement</b> (rang le plus proche de 1, puis indice le plus élevé). Ici les ' + liste.length + " mieux classés.</p>" +
       '<ul class="ap-une-liste">' + liste.map(htmlCarte).join("") + "</ul>";
     if (!box.dataset.branche) {
       box.dataset.branche = "1";
