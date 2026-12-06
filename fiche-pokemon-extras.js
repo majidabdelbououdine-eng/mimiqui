@@ -448,7 +448,19 @@
     cacheTcg[n].catch(function () { delete cacheTcg[n]; });
     return cacheTcg[n];
   }
-  var FINITIONS = [[1, "Normale"], [2, "Reverse"], [4, "Holo classique"]];
+  var FINITIONS = [[1, "Normale"], [2, "Reverse"], [4, "Holo classique"], [16, "Holo"]];
+  function anneeSet(date) {
+    var y = parseInt(String(date || "").slice(0, 4), 10);
+    return isFinite(y) ? y : 0;
+  }
+  function masqueFinition(mask, date) {
+    var m = (mask & 1) | (mask & 2);
+    if (mask & 4) {
+      var y = anneeSet(date);
+      m |= (y >= 1999 && y <= 2010) ? 4 : 16;
+    }
+    return m;
+  }
   function finitions(mask) {
     var o = [];
     FINITIONS.forEach(function (f) { if (mask & f[0]) o.push(f[1]); });
@@ -470,12 +482,13 @@
       var sid = setDe(r[0], r[1]);
       var S = sets[sid];
       var rarEn = r[4];
+      var date = S ? S[1] : "";
       return {
-        id: r[0], local: r[1], sid: sid, mask: r[6] || 0,
+        id: r[0], local: r[1], sid: sid, mask: masqueFinition(r[6] || 0, date),
         nom: r[2] || r[3] || "?", nomEn: !r[2],
         nomFr: r[2] || "", nomAng: r[3] || "",
         rar: rarEn ? (RAR_FR[rarEn] || rarEn) : "",
-        img: r[5], setNom: S ? S[0] : sid, date: S ? S[1] : "", total: S && S[2] ? S[2] : 0
+        img: r[5], setNom: S ? S[0] : sid, date: date, total: S && S[2] ? S[2] : 0
       };
     });
     cartes.sort(function (a, b) {
