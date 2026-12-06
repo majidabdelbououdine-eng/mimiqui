@@ -74,6 +74,12 @@
 #accueil-extensions summary:hover .mq-ext-hint,
 #accueil-extensions summary:focus-visible .mq-ext-hint{text-decoration:underline}
 #accueil-extensions summary:focus-visible{outline:2px solid #fff;outline-offset:4px}
+/* Le bloc principal reste toujours ouvert : pas de bascule, les sets restent visibles. */
+#accueil-extensions-box > summary{
+  cursor:default;
+}
+#accueil-extensions-box > summary .mq-ext-hint{display:none}
+#accueil-extensions-box > summary:focus{outline:none}
 #accueil-extensions .mq-ext-corps{padding:0 0 1.25rem}
 #accueil-extensions .mq-ext-cherche{
   width:100%;

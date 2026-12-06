@@ -1,4 +1,4 @@
-/* Accueil : « Parcourir par extension ». Données chargées seulement à l’ouverture du bloc. Aucun prix. */
+/* Accueil : « Parcourir par extension ». Bloc toujours ouvert, sets visibles (groupes dépliés). Aucun prix. */
 (function () {
   "use strict";
   var CAMP = "5339225196";
@@ -235,7 +235,7 @@
       html += htmlGroupe(g, {
         liste: vis.sets,
         nbLib: q ? vis.sets.length + " / " + g.sets.length : String(g.sets.length)
-      }, !!q, function (s) { return renduSet(s, null); });
+      }, true, function (s) { return renduSet(s, null); });
     });
     return { html: html, total: total, visibles: visibles };
   }
@@ -544,8 +544,18 @@
     });
   }
 
+  var sum = box.querySelector(":scope > summary");
+  if (sum) {
+    sum.addEventListener("click", function (e) {
+      e.preventDefault();
+    });
+  }
   box.addEventListener("toggle", function () {
-    if (box.open) charger();
+    if (!box.open) {
+      box.open = true;
+      return;
+    }
+    charger();
   });
   if (champ) {
     var tmrSet, tmrCartes;
@@ -577,6 +587,7 @@
       setTimeout(wait, 100);
     })();
   }
+  box.open = true;
   if (box.open) charger();
   setDepuisUrl();
 })();
