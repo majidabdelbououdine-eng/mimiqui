@@ -842,7 +842,7 @@
       html += "<p>Aucune vente brute archivée (ni surcharge) pour ce Pokémon.</p>";
     }
     html += "</div>";
-    html += '<h3 class="tcg-h3">Toutes les cartes du Pokémon</h3><p class="tcg-note">Classées de la cote la plus haute à la plus basse (vente eBay brute archivée) ; les cartes sans vente archivée sont à la fin. Filtre par langue : FR, JA (japonais) ou EN.</p>';
+    html += '<h3 class="tcg-h3">Cartes par langue (FR · JA · EN), triées par cote</h3><p class="tcg-note">Classées de la cote la plus haute à la plus basse (vente eBay brute archivée) ; les cartes sans vente archivée sont à la fin. Filtre par langue : FR, JA (japonais) ou EN.</p>';
     html += '<div class="tcg-onglets" role="tablist"><button type="button" data-lang="fr" class="on">FR</button><button type="button" data-lang="ja">JA</button><button type="button" data-lang="en">EN</button></div>';
     html += '<div id="tcg-cartes-box"><p>Chargement des cartes…</p></div>';
     html += "</div>";
