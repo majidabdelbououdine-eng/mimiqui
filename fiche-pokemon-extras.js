@@ -177,24 +177,12 @@
     var libLang = { fr: "française", en: "anglaise", ja: "japonaise" }[langue] || "";
     var serie = (langue === "fr" && pr.serie_fr) || (langue === "en" && pr.serie_en) || (langue === "ja" && pr.serie_ja) || pr.serie_fr || pr.serie_en || pr.serie_ja || pr.serie || "";
     var an = String(pr.date).slice(0, 4);
-    var lc = coteCarte(rec, pr);
-    var base = null, libCote = "";
-    if (lc && lc.prix > 0) { base = Number(lc.prix); libCote = "Cote de cette carte (plus haute vente eBay brute archivée" + (lc.vente && dateFR(lc.vente.date) ? ", " + dateFR(lc.vente.date) : "") + ")"; }
-    else if (rec.cote != null) { base = Number(rec.cote); libCote = "Cote du Pokémon (moyenne pondérée des ventes archivées) — pas de vente archivée pour cette carte précise"; }
     var h = '<section class="fx-hero" aria-label="Première carte TCG"><div id="fx-img-box"><div class="fx-img-vide"><span>Chargement de l’image…</span></div></div><div>';
     h += "<h3>Première carte TCG</h3><ul class='fx-lignes'>";
     h += "<li><b>Série :</b> " + esc(serie) + (pr.numero ? " · n° " + esc(pr.numero) : "") + "</li>";
     h += "<li><b>Année :</b> " + esc(an) + " (" + esc(dateFR(pr.date)) + ")" + (libLang ? " · carte " + libLang : "") + "</li>";
     if (pr.nom_carte) h += "<li><b>Nom de la carte :</b> " + esc(pr.nom_carte) + "</li>";
     h += "</ul>";
-    if (base != null && base > 0) {
-      h += '<div class="fx-prix"><div><small>Cote</small><b>' + euro(base) + "</b></div>" +
-        "<div><small>Prix d’achat (cote × 0,80)</small><b>" + euro(base * 0.8) + "</b></div>" +
-        "<div><small>Prix de revente (cote × 1,20)</small><b>" + euro(base * 1.2) + "</b></div></div>";
-      h += '<p class="fx-note">' + esc(libCote) + ". Estimations indicatives calculées à partir de la cote, ni une offre ni une garantie.</p>";
-    } else {
-      h += '<p class="fx-note">Cote non disponible pour ce Pokémon (aucune vente brute archivée) : pas de prix d’achat ni de revente.</p>';
-    }
     var VM = w.mimiquiVenteMax;
     if (VM && VM.rechercheEbay) {
       var nom = (langue === "fr" ? rec.nom_fr : (rec.nom_en || rec.nom_fr)) || "";
