@@ -39,6 +39,7 @@
       ".fx-img-vide{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;width:100%;max-width:240px;aspect-ratio:63/88;background:#e9edf4;border:1px dashed #9db3d6;border-radius:10px;font-size:.75rem;color:#445;padding:8px;box-sizing:border-box}",
       ".fx-img-vide img{width:70%;height:auto}",
       ".fx-img-btn{display:block;border:0;background:none;padding:0;cursor:zoom-in}",
+      ".fx-img-legende{display:block;margin:6px 0 0;font-size:.72rem;line-height:1.35;color:#445;text-align:center;max-width:240px}",
       ".fx-lignes{margin:0 0 8px;padding:0;list-style:none;font-size:.95rem;line-height:1.5}",
       ".fx-prix{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}",
       ".fx-prix div{background:#fff;border:1px solid #c9d7ee;border-radius:10px;padding:6px 12px;min-width:130px}",
@@ -175,6 +176,28 @@
     h += "</div></section>";
     return h;
   }
+  function afficherCarteImg(cible, srcLo, srcHi, alt, legende) {
+    var html = '<button type="button" class="fx-img-btn tcg-zoom-btn" data-zoom="' + esc(srcHi) + '" aria-label="Agrandir la carte"><img class="fx-img" alt="' + esc(alt) + '" src="' + esc(srcLo) + '" width="240" height="335"></button>';
+    if (legende) html += '<p class="fx-img-legende">' + esc(legende) + "</p>";
+    cible.innerHTML = html;
+  }
+  function plusAncienneAvecImage(n) {
+    return Promise.all([chargerCartes(n), chargerSets()]).then(function (r) {
+      var rows = r[0] || [], sets = r[1] || {}, best = null, bestDate = "9999-99-99", bestSid = "~~~";
+      rows.forEach(function (row) {
+        var img = row[5];
+        if (!img) return;
+        var sid = setDe(row[0], row[1]);
+        var S = sets[sid];
+        var date = (S && S[1]) ? S[1] : "9999-99-99";
+        if (date < bestDate || (date === bestDate && sid < bestSid)) {
+          bestDate = date; bestSid = sid;
+          best = { img: img, setNom: S ? S[0] : sid, date: S ? S[1] : "" };
+        }
+      });
+      return best;
+    });
+  }
   function remplirImage(rec, n, box) {
     var pr = rec.premiere;
     var cible = box.querySelector("#fx-img-box");
@@ -182,14 +205,26 @@
     function vide(msg) {
       cible.innerHTML = '<div class="fx-img-vide"><img alt="" src="' + ART + n + '.png" loading="lazy"><span>' + esc(msg) + "</span></div>";
     }
-    if (!pr.carte_id || !pr.langue) { vide("Image de la carte indisponible"); return; }
+    function repli() {
+      plusAncienneAvecImage(n).then(function (alt) {
+        if (!d.body.contains(cible)) return;
+        if (alt && alt.img) {
+          var legende = "Image : plus ancienne carte disponible avec image — " + alt.setNom + (alt.date ? ", " + dateFR(alt.date) : "");
+          afficherCarteImg(cible, alt.img + "/low.webp", alt.img + "/high.webp", rec.nom_fr || "", legende);
+        } else {
+          vide("Pas d’image de cette carte dans TCGdex : illustration du Pokémon à la place.");
+        }
+      }).catch(function () {
+        if (d.body.contains(cible)) vide("Pas d’image de cette carte dans TCGdex : illustration du Pokémon à la place.");
+      });
+    }
+    if (!pr.carte_id || !pr.langue) { repli(); return; }
     chargerCarte(pr).then(function (c) {
       if (!d.body.contains(cible)) return;
       if (c && c.image) {
-        var hi = c.image + "/high.webp", lo = c.image + "/low.webp";
-        cible.innerHTML = '<button type="button" class="fx-img-btn tcg-zoom-btn" data-zoom="' + esc(hi) + '" aria-label="Agrandir la carte"><img class="fx-img" alt="' + esc(pr.nom_carte || rec.nom_fr) + '" src="' + esc(lo) + '" width="240" height="335"></button>';
+        afficherCarteImg(cible, c.image + "/low.webp", c.image + "/high.webp", pr.nom_carte || rec.nom_fr || "", "");
       } else {
-        vide("Pas d’image de cette carte dans TCGdex : illustration du Pokémon à la place.");
+        repli();
       }
     });
   }
@@ -393,7 +428,7 @@
     cacheTcg[n].catch(function () { delete cacheTcg[n]; });
     return cacheTcg[n];
   }
-  var FINITIONS = [[1, "Normale"], [2, "Reverse"], [4, "Holo classique"], [8, "1re édition"]];
+  var FINITIONS = [[1, "Normale"], [2, "Reverse"], [4, "Holo classique"]];
   function finitions(mask) {
     var o = [];
     FINITIONS.forEach(function (f) { if (mask & f[0]) o.push(f[1]); });

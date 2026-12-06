@@ -7,7 +7,6 @@
   var CLE = "mimiqui-collection-v1";
   var TOTAL = 1025;
   var g = d.querySelector(".g");
-  if (!g) return;
 
   /* ---------- Stockage ---------- */
   var possede = Object.create(null);
@@ -60,11 +59,12 @@
     '<button type="button" id="mq-coll-raz">Remettre à zéro</button>';
   var outils = d.getElementById("outils");
   if (outils && outils.parentNode) outils.parentNode.insertBefore(barre, outils);
-  else g.parentNode.insertBefore(barre, g);
+  else if (g && g.parentNode) g.parentNode.insertBefore(barre, g);
+  else barre = null;
   var elN = d.getElementById("mq-coll-n"), elB = d.getElementById("mq-coll-b");
   function majCompteur() {
-    elN.textContent = String(nb);
-    elB.style.width = (nb * 100 / TOTAL).toFixed(2) + "%";
+    if (elN) elN.textContent = String(nb);
+    if (elB) elB.style.width = (nb * 100 / TOTAL).toFixed(2) + "%";
   }
   function placerSticky() {
     var h = d.querySelector("header.wrap, header.site, header");
@@ -72,9 +72,11 @@
     if (h && w.getComputedStyle(h).position === "sticky") top = Math.round(h.getBoundingClientRect().height);
     barre.style.setProperty("--mq-top", top + "px");
   }
-  placerSticky();
-  w.addEventListener("resize", placerSticky);
-  w.addEventListener("load", placerSticky);
+  if (barre) {
+    placerSticky();
+    w.addEventListener("resize", placerSticky);
+    w.addEventListener("load", placerSticky);
+  }
 
   /* ---------- Cartes ---------- */
   var cartes = {};
@@ -97,7 +99,7 @@
     }).join("");
   }
   var nbBadges = 0;
-  var els = g.querySelectorAll("a.c");
+  var els = g ? g.querySelectorAll("a.c") : [];
   Array.prototype.forEach.call(els, function (c) {
     var n = numDe(c);
     if (!n) return;
@@ -120,7 +122,7 @@
   });
 
   /* Les lignes TCG sont ajoutées plus tard : on garde le badge tout en bas. */
-  if (w.MutationObserver) {
+  if (g && w.MutationObserver) {
     new MutationObserver(function (recs) {
       var vus = [];
       recs.forEach(function (r) {
@@ -135,7 +137,7 @@
   }
 
   /* ---------- Clic sur « Je l'ai » (la carte entière est un lien) ---------- */
-  g.addEventListener("click", function (e) {
+  if (g) g.addEventListener("click", function (e) {
     var j = e.target.closest ? e.target.closest(".mq-jai") : null;
     if (!j || !g.contains(j)) return;
     var c = j.closest("a.c");
@@ -155,7 +157,8 @@
   });
 
   /* ---------- Remise à zéro ---------- */
-  d.getElementById("mq-coll-raz").addEventListener("click", function () {
+  var raz = d.getElementById("mq-coll-raz");
+  if (raz) raz.addEventListener("click", function () {
     if (!nb) return;
     if (!w.confirm("Remettre la collection à zéro ? Les " + nb + " Pokémon cochés « Je l\u2019ai » seront décochés.")) return;
     possede = Object.create(null); nb = 0;
