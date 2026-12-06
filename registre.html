@@ -393,15 +393,27 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
 
   var etat = { ventes: [], semaines: [], choix: "direct", periode: null, filtre: "vendues", toutes: false, db: null, editeur: false, charge: false };
   var dateOk = function (d) { return /^\d{4}-\d{2}-\d{2}$/.test(d || ""); };
+  var qUrl = (new URLSearchParams(location.search).get("q") || "").trim();
   (function () {
     var p = new URLSearchParams(location.search), sem = p.get("semaine"), du = p.get("du"), au = p.get("au");
     if (sem && /^s-\d{4}-\d{2}-\d{2}$/.test(sem)) { etat.choix = sem; etat.filtre = ""; }
     else if (dateOk(du) && dateOk(au)) { etat.choix = "periode"; etat.periode = du <= au ? { debut: du, fin: au } : { debut: au, fin: du }; etat.filtre = ""; }
+    if (qUrl) etat.filtre = "";
   })();
+  function jetonsRecherche(val) { return sansAccent(val).trim().split(/\s+/).filter(Boolean); }
+  function champNumero(s) { return sansAccent(s).split("/")[0].replace(/^0+/, "") || "0"; }
+  function jetonDans(texte, m, numero) {
+    if (texte.indexOf(m) >= 0) return true;
+    var mm = m.match(/^(\d+)\/(\d+)$/);
+    if (mm && numero && champNumero(numero) === mm[1].replace(/^0+/, "")) return true;
+    return false;
+  }
   function lienPage() {
     var u = location.pathname.split("/").pop() || "registre.html";
-    if (etat.choix === "periode") return u + "?du=" + etat.periode.debut + "&au=" + etat.periode.fin;
-    if (etat.choix !== "direct") return u + "?semaine=" + etat.choix;
+    if (etat.choix === "periode") u = u + "?du=" + etat.periode.debut + "&au=" + etat.periode.fin;
+    else if (etat.choix !== "direct") u = u + "?semaine=" + etat.choix;
+    var q = ($("cherche") && $("cherche").value.trim()) || qUrl;
+    if (q) u += (u.indexOf("?") >= 0 ? "&" : "?") + "q=" + encodeURIComponent(q);
     return u;
   }
   function majAdresse() { try { history.replaceState(null, "", lienPage()); } catch (e) {} }
@@ -456,12 +468,12 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
      [vendues[0] ? vendues[0].nom + " " + vendues[0].num : "–", "la plus vendue" + (vendues[0] ? " (" + vendues[0].n + " ventes)" : "")]].forEach(function (x) {
       var d = el("div"); d.append(el("b", null, x[0]), el("span", null, x[1])); z.appendChild(d);
     });
-    var q = sansAccent($("cherche").value).trim().split(/\s+/).filter(Boolean);
+    var q = jetonsRecherche($("cherche").value);
     var liste = s.cartes.filter(function (c) {
       if (etat.filtre === "vendues" && !c.n) return false;
       if ((etat.filtre === "fr" || etat.filtre === "ja" || etat.filtre === "en") && c.l !== etat.filtre) return false;
-      var t = sansAccent([c.nom, c.ext, c.num, LANGUES[c.l][1]].join(" "));
-      return q.every(function (m) { return t.indexOf(m) >= 0; });
+      var tx = sansAccent([c.nom, c.ext, c.num, LANGUES[c.l][1]].join(" "));
+      return q.every(function (m) { return jetonDans(tx, m, c.num); });
     }).sort(function (a, b) { return (b.n - a.n) || ((b.cote || 0) - (a.cote || 0)); });
     var tb = $("tableau"); tb.textContent = "";
     var lgPrec = null;
@@ -492,7 +504,12 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
     ["fr", "ja", "en"].forEach(function (L) {
       var ul = $(L + "-cartes"); ul.textContent = "";
       function cle(n) { return String(n || "").replace(/\s/g, "").split("/").map(function (x) { return x.replace(/^0+(?=\d)/, ""); }).join("/").toLowerCase(); }
-      var fr = (s.cartes || []).filter(function (c) { return c.l === L; });
+      var fr = (s.cartes || []).filter(function (c) {
+        if (c.l !== L) return false;
+        if (!q.length) return true;
+        var tx = sansAccent([c.nom, c.ext, c.num, LANGUES[c.l][1]].join(" "));
+        return q.every(function (m) { return jetonDans(tx, m, c.num); });
+      });
       var nb = 0;
       fr.forEach(function (c) {
         var vs = etat.ventes.filter(function (v) { return RegistreCalcul.langue(v.langue) === L && cle(v.numero) === cle(c.num); })
@@ -519,6 +536,17 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
     });
     // ventes de la semaine
     var vs = (s.liste || etat.ventes.filter(function (v) { return v.date >= s.debut && v.date <= s.fin; })).slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : b.prix - a.prix; });
+    var qVente = jetonsRecherche($("cherche").value);
+    function venteMatch(v) {
+      var tx = sansAccent([v.carte, v.numero].join(" "));
+      return !qVente.length || qVente.every(function (m) { return jetonDans(tx, m, v.numero); });
+    }
+    if (qVente.length) {
+      var vsSemaine = vs.filter(venteMatch);
+      if (vsSemaine.length) vs = vsSemaine;
+      else if (qUrl) vs = etat.ventes.filter(venteMatch).slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : b.prix - a.prix; });
+      else vs = vsSemaine;
+    }
     var tri = ($("tri-ventes") || {}).value || "date", ORD_E = ["neuve","nm","ex","bon","abimee","gradee",""];
     if (tri === "prix-") vs.sort(function (a, b) { return a.prix - b.prix; });
     else if (tri === "prix+") vs.sort(function (a, b) { return b.prix - a.prix; });
@@ -540,7 +568,7 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
       box.appendChild(t); li.appendChild(box); ul.appendChild(li);
     });
     if (!vs.length) ul.appendChild(el("li", "sans", etat.charge ? "Aucune vente enregistrée pour cette période." : "Chargement…"));
-    $("titre-ventes").textContent = "Les ventes adjugées de la semaine (" + vs.length + ")";
+    $("titre-ventes").textContent = (qVente.length ? "Ventes correspondantes (" + vs.length + ")" : "Les ventes adjugées de la semaine (" + vs.length + ")");
     remplirSemaines(s);
     $("plus").hidden = complet || vs.length <= 24; $("plus-b").textContent = "Voir les " + vs.length + " ventes";
     $("admin").hidden = !(etat.editeur && etat.choix === "direct");
@@ -584,10 +612,7 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
     var b = this; b.disabled = true;
     etat.db.collection("registre").doc("s-" + s.fin).set(s).then(function () { $("admin-note").textContent = "Semaine enregistrée."; }, function () { $("admin-note").textContent = "L'enregistrement a échoué."; }).then(function () { b.disabled = false; });
   });
-  (function () {
-    var qUrl = new URLSearchParams(location.search).get("q");
-    if (qUrl && $("cherche") && !$("cherche").value) $("cherche").value = qUrl;
-  })();
+  if (qUrl && $("cherche") && !$("cherche").value) $("cherche").value = qUrl;
   rendre();
   if (window.claude && window.claude.use) {
     Promise.all([window.claude.use("db"), window.claude.use("user").catch(function () { return null; })]).then(function (r) {

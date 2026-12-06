@@ -36,15 +36,31 @@ export function lastN(ventes, n) {
     .slice(0, n);
 }
 
+export function numeroCorrespond(a, b) {
+  const na = norm(String(a || ""));
+  const nb = norm(String(b || ""));
+  if (!na || !nb) return false;
+  if (na === nb) return true;
+  const pa = (na.split("/")[0] || "").replace(/^0+/, "") || "0";
+  const pb = (nb.split("/")[0] || "").replace(/^0+/, "") || "0";
+  const fa = na.split("/")[1] || "";
+  const fb = nb.split("/")[1] || "";
+  if (pa !== pb) return false;
+  if (fa && fb) return fa === fb;
+  return true;
+}
+
 export function filterVentes(ventes, query) {
   const set = query.set || "";
   const langue = query.langue || "";
   const mois = query.mois || "";
   const q = norm(query.q || "");
+  const numero = (query.numero || "").trim();
   return (ventes || []).filter((v) => {
     if (set && v.set !== set) return false;
     if (langue && String(v.langue || "") !== langue) return false;
     if (mois && String(v.date || "").slice(0, 7) !== mois) return false;
+    if (numero && !numeroCorrespond(v.numero, numero)) return false;
     if (q) {
       const hay = v._q || norm([v.carte, v.pokemon, v.numero, v.set].filter(Boolean).join(" "));
       if (hay.indexOf(q) < 0) return false;
@@ -292,6 +308,7 @@ export async function handleVentes(env, request, session) {
   const filtre = {
     q: "",
     set: u.searchParams.get("set") || "",
+    numero: u.searchParams.get("numero") || u.searchParams.get("num") || "",
     langue: u.searchParams.get("langue") || "",
     mois: u.searchParams.get("mois") || "",
     onglet: u.searchParams.get("onglet") || "",
