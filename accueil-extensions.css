@@ -65,7 +65,7 @@
   margin-top:-.2rem;
   transition:transform .15s ease;
 }
-#accueil-extensions details[open] .mq-ext-hint::after{
+#accueil-extensions details[open] > summary .mq-ext-hint::after{
   transform:rotate(225deg);
   margin-top:.15rem;
 }
@@ -106,23 +106,37 @@
   color:#0b3d91;
   padding:.7rem 1rem;
   gap:.5rem;
+  align-items:center;
 }
 #accueil-extensions .mq-ext-groupe .mq-ext-g-nom{
   font:800 1rem/1.3 "Source Sans 3",Arial,sans-serif;
   color:#0b3d91;
 }
 #accueil-extensions .mq-ext-groupe .mq-ext-g-dates{
-  font-weight:600;
-  color:#3d4d66;
-  font-size:.88rem;
+  display:inline-block;
+  font-weight:800;
+  font-size:.78rem;
+  line-height:1.2;
+  color:#fff;
+  background:#0b3d91;
+  border-radius:999px;
+  padding:.2rem .55rem;
+  letter-spacing:.01em;
+  white-space:nowrap;
+}
+#accueil-extensions .mq-ext-groupe .mq-ext-g-droite{
+  margin-left:auto;
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  flex:0 0 auto;
 }
 #accueil-extensions .mq-ext-groupe .mq-ext-g-nb{
-  margin-left:auto;
   font-weight:700;
   color:#0b3d91;
   font-size:.88rem;
 }
-#accueil-extensions .mq-ext-groupe>summary .mq-ext-hint{color:#0b3d91;opacity:1}
+#accueil-extensions .mq-ext-groupe>summary .mq-ext-hint{color:#0b3d91;opacity:1;margin-left:0}
 #accueil-extensions .mq-ext-groupe>summary .mq-ext-hint::after{border-color:#0b3d91}
 #accueil-extensions .mq-ext-groupe>summary:focus-visible{outline-color:#0b3d91}
 #accueil-extensions .mq-ext-sets{list-style:none;margin:0;padding:0 0 .5rem}
@@ -159,9 +173,22 @@
   border-radius:6px;
 }
 #accueil-extensions .mq-ext-sym{width:36px;height:36px;padding:4px;box-sizing:border-box}
-#accueil-extensions .mq-ext-set-txt{min-width:0;flex:1;display:flex;flex-direction:column;gap:.1rem}
+#accueil-extensions .mq-ext-set-txt{min-width:0;flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:.25rem}
+#accueil-extensions .mq-ext-set-ligne{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;min-width:0}
 #accueil-extensions .mq-ext-set-nom{font-weight:750;color:#0b3d91;line-height:1.25}
-#accueil-extensions .mq-ext-set-date{font-size:.85rem;color:#3d4d66}
+#accueil-extensions .mq-ext-set-date{
+  display:inline-block;
+  flex:none;
+  font-size:.78rem;
+  font-weight:800;
+  line-height:1.2;
+  color:#fff;
+  background:#0b3d91;
+  border-radius:999px;
+  padding:.2rem .55rem;
+  white-space:nowrap;
+  letter-spacing:.01em;
+}
 #accueil-extensions .mq-ext-set-go{
   flex:none;
   font-size:.78rem;
@@ -172,6 +199,38 @@
 #accueil-extensions .mq-ext-groupe[hidden],
 #accueil-extensions .mq-ext-sets li[hidden]{display:none!important}
 
+
+#accueil-extensions .mq-ext-bloc-titre{
+  margin:1rem 0 .45rem;
+  font:800 .82rem/1.3 "Source Sans 3",Arial,sans-serif;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#fff;
+}
+#accueil-extensions .mq-ext-set-hit{
+  display:inline-block;
+  margin-top:.2rem;
+  font-size:.78rem;
+  font-weight:800;
+  color:#0b3d91;
+  background:#e8eef9;
+  border-radius:999px;
+  padding:.2rem .55rem;
+  width:fit-content;
+}
+.mq-ext-dialog-meta a{color:#0b3d91;font-weight:700}
+.mq-ext-carte.mq-ext-carte-match{
+  border-color:#0b3d91;
+  background:#e8eef9;
+  box-shadow:0 0 0 2px rgba(11,61,145,.22);
+}
+.mq-ext-carte-match-tag{
+  font-size:.65rem;
+  font-weight:800;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:#0b3d91;
+}
 /* Dialogues : liste d'un set / fiche carte (sans prix) */
 .mq-ext-dialog{
   width:min(960px,96vw);
@@ -261,7 +320,7 @@
 @media (max-width:640px){
   #accueil-extensions details{padding:0 16px}
   #accueil-extensions summary{padding:.9rem 0}
-  #accueil-extensions .mq-ext-hint{flex:1 1 100%;margin-left:0;justify-content:flex-start}
+  #accueil-extensions-box > summary .mq-ext-hint{flex:1 1 100%;margin-left:0;justify-content:flex-start}
   #accueil-extensions .mq-ext-set-go{display:none}
   .mq-ext-cartes{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
 }
