@@ -159,6 +159,24 @@
 #accueil-dernieres-ventes .mq-dv-prix-voir{display:none;color:#0b3d91}
 html.mq-abonne #accueil-dernieres-ventes .mq-dv-prix-abo{display:none}
 html.mq-abonne #accueil-dernieres-ventes .mq-dv-prix-voir{display:inline}
+
+#accueil-dernieres-ventes .mq-dv-jour{
+  grid-column:1/-1;
+  margin:4px 0 0;
+  padding:0 0 6px;
+  border-bottom:2px solid #0b3d91;
+  list-style:none;
+}
+#accueil-dernieres-ventes .mq-dv-jour:first-child{margin-top:0}
+#accueil-dernieres-ventes .mq-dv-jour h2{
+  margin:0;
+  font:700 1.08rem/1.3 system-ui,Segoe UI,sans-serif;
+  color:#0b3d91;
+  letter-spacing:0;
+  text-transform:none;
+}
+#accueil-dernieres-ventes .mq-dv-jour time{font:inherit;color:inherit}
+
 @media (max-width:900px){
   #accueil-dernieres-ventes .mq-dv-liste{grid-template-columns:repeat(3,minmax(0,1fr))}
 }

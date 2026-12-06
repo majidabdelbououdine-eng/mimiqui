@@ -3,7 +3,7 @@
    (donc toujours la réponse « non abonné »), cadenas « Prix réservé aux abonnés ». Aucune vente ni photo inventée. */
 (function () {
   "use strict";
-  var VERSION = "20261206a";
+  var VERSION = "20261206q";
   var SLUGS = ["dracaufeu", "pikachu", "evoli", "mewtwo", "mew", "florizarre", "tortank", "carapuce", "bulbizarre", "salameche",
     "alakazam", "ectoplasma", "sulfura", "electhor", "artikodin", "aquali", "voltali", "pyroli", "ronflex", "leviator"];
   var PAR_POKEMON = 6;
@@ -199,6 +199,19 @@
     voirTout.href = q ? "archive-ventes.html?q=" + encodeURIComponent(q) : "archive-ventes.html";
   }
 
+
+  function htmlChrono(liste) {
+    var html = "", last = null;
+    (liste || []).forEach(function (v) {
+      if (v.date && v.date !== last) {
+        last = v.date;
+        html += '<li class="mq-dv-jour"><h2><time datetime="' + esc(v.date) + '">' + esc(jour(v.date)) + "</time></h2></li>";
+      }
+      html += carte(v);
+    });
+    return html;
+  }
+
   function rendre() {
     var q = (etat.q || "").trim();
     majVoirTout(q);
@@ -230,7 +243,7 @@
       liste = etat.pool;
       libelle = "Ventes eBay réelles relevées par le site" + (etat.maj ? ", archive mise à jour le " + jour(etat.maj) : "") + ". Prix réservés aux abonnés.";
     }
-    grille.innerHTML = liste.slice(0, NB).map(carte).join("");
+    grille.innerHTML = htmlChrono(liste.slice(0, NB));
     if (compte) { compte.hidden = false; compte.textContent = libelle; }
   }
 
