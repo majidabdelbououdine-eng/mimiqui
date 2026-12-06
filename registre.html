@@ -169,6 +169,8 @@ table.reg td.conseil{font-weight:700;color:var(--rouge)}
 table.reg td .evo{display:grid;gap:1px;margin-top:3px;font-weight:400}table.reg td .evo span{font-size:11px;display:block}table.reg td .stable{display:block;font-size:11px;font-weight:400;color:var(--muted)}
 table.reg tr.groupe td{background:#111111;color:#fff;font:700 12px var(--f-body);letter-spacing:.1em;text-transform:uppercase;padding:8px 12px}
 .ventes-liste li.groupe-v{grid-column:1/-1;font:700 13px var(--f-body);letter-spacing:.1em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding:14px 0 4px}
+.ventes-liste li.groupe-date{grid-column:1/-1;font:700 1.08rem/1.3 var(--f-body);letter-spacing:0;text-transform:none;color:#0b3d91;border-bottom:2px solid #0b3d91;padding:14px 0 4px;margin:6px 0 0}
+.ventes-liste li.groupe-date time{font:inherit;color:inherit}
 .ventes-liste a:hover{border-color:var(--rouge)}
 .ventes-liste img,.ventes-liste .ph{width:56px;height:78px;object-fit:cover;border-radius:6px;background:var(--soft)}
 .ventes-liste b{font-size:17px}
@@ -386,6 +388,7 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function euros(n) { return n == null ? "–" : n.toLocaleString("fr-FR", { style: "currency", currency: "EUR" }); }
   function jour(d) { var t = new Date(d + "T12:00:00"); return isNaN(t) ? d : t.toLocaleDateString("fr-FR", { day: "numeric", month: "long" }); }
+  function jourTitre(d) { var t = new Date(d + "T12:00:00"); return isNaN(t) ? d : t.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }); }
   function lienEbay(itm) { return "https://www.ebay.fr/itm/" + itm + "?mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=" + EBAY_CAMPID + "&customid=registre&toolid=10001&mkevt=1"; }
   function aujourdhui() { return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date()); }
   var ORDRE = ["fr", "ja", "en"];
@@ -558,9 +561,20 @@ Array.prototype.forEach.call(document.querySelectorAll("#par-pays .lp"),function
     var vsAff = vs.slice(0, complet ? vs.length : 24).map(function (v) { return { v: v, l: RegistreCalcul.langue(v.langue) || "fr" }; });
     vsAff.sort(function (a, b) { return ORDRE.indexOf(a.l) - ORDRE.indexOf(b.l); });
     var lgV = null;
+    var jourV = null;
+    var triDate = (tri === "date" || !tri);
     vsAff.forEach(function (o) {
       var v = o.v;
-      if (o.l !== lgV) { lgV = o.l; ul.appendChild(el("li", "groupe-v", LANGUES[o.l][3] + " (" + vs.filter(function (x) { return (RegistreCalcul.langue(x.langue) || "fr") === o.l; }).length + ")")); }
+      if (o.l !== lgV) { lgV = o.l; jourV = null; ul.appendChild(el("li", "groupe-v", LANGUES[o.l][3] + " (" + vs.filter(function (x) { return (RegistreCalcul.langue(x.langue) || "fr") === o.l; }).length + ")")); }
+      if (triDate && v.date && v.date !== jourV) {
+        jourV = v.date;
+        var hDate = el("li", "groupe-date");
+        var tm = document.createElement("time");
+        tm.dateTime = v.date;
+        tm.textContent = jourTitre(v.date);
+        hDate.appendChild(tm);
+        ul.appendChild(hDate);
+      }
       var li = el("li"), box = v.itm ? el("a") : el("div", "v");
       if (v.itm) { box.href = lienEbay(v.itm); box.target = "_blank"; box.rel = "sponsored noopener"; }
       if (/^\/_blob\/[A-Za-z0-9_-]+$/.test(v.photo || "")) { var im = document.createElement("img"); im.src = v.photo; im.alt = ""; im.loading = "lazy"; box.appendChild(im); } else box.appendChild(el("span", "ph"));
