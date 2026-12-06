@@ -1,4 +1,13 @@
 
+/* Titre du site en bleu marine, lisible sur la barre sombre grâce à un fond blanc. */
+(function(){
+  if (document.getElementById("mq-titre-marine")) return;
+  var s=document.createElement("style");
+  s.id="mq-titre-marine";
+  s.textContent='html body header.wrap a.logo,html body header.site a.logo,html body header a.logo,html body nav a.logo,html body a.logo{color:#0b3d91!important;-webkit-text-fill-color:#0b3d91!important;background:#fff!important;border-radius:999px;padding:.15em .65em .15em .2em;text-shadow:none!important}html body header.wrap a.logo span,html body header.site a.logo span,html body header a.logo span,html body nav a.logo span,html body a.logo span{color:#0b3d91!important;-webkit-text-fill-color:#0b3d91!important}';
+  (document.head||document.documentElement).appendChild(s);
+})();
+
 /* Dates d'apparition des Pokémon dans les suggestions de recherche */
 (function(){
   function load(){

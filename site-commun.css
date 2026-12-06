@@ -1299,3 +1299,26 @@ article.card>.mq-btns-grille{margin-top:auto}
 .mq-compte .mq-msg{margin:.4rem 0 0;font-weight:600}
 .mq-compte [hidden]{display:none!important}
 
+
+/* Titre « Le Coin de Mimiqui » : bleu marine lisible sur la barre sombre (pastille claire). */
+html body header.wrap a.logo,
+html body header.site a.logo,
+html body header a.logo,
+html body nav a.logo,
+html body a.logo{
+  color:#0b3d91!important;
+  -webkit-text-fill-color:#0b3d91!important;
+  background:#fff!important;
+  border-radius:999px;
+  padding:.15em .65em .15em .2em;
+  text-shadow:none!important;
+  box-shadow:0 1px 0 rgba(255,255,255,.35);
+}
+html body header.wrap a.logo span,
+html body header.site a.logo span,
+html body header a.logo span,
+html body nav a.logo span,
+html body a.logo span{
+  color:#0b3d91!important;
+  -webkit-text-fill-color:#0b3d91!important;
+}
