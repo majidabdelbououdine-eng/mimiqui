@@ -98,7 +98,8 @@
       ".fx-toutes{list-style:none;margin:0;padding:0;display:grid;gap:6px}",
       ".fx-toutes li[hidden]{display:none}",
       ".fx-toutes li{display:flex;flex-direction:column;gap:4px}",
-      "a.fx-set-carte{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;margin:0 0 2px 54px;padding:4px 10px;border-radius:999px;background:#0b3d91;color:#fff!important;text-decoration:none;font-weight:800;font-size:.72rem;line-height:1.2;white-space:nowrap}",
+      ".fx-carte-actions{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-start;margin:0 0 2px 54px}",
+      "a.fx-set-carte{display:inline-flex;align-items:center;justify-content:center;padding:4px 10px;border-radius:999px;background:#0b3d91;color:#fff!important;text-decoration:none;font-weight:800;font-size:.72rem;line-height:1.2;white-space:nowrap}",
       "a.fx-set-carte:hover,a.fx-set-carte:focus-visible{background:#072e6e;outline:2px solid #f5b400;outline-offset:2px}",
       "button.fx-row{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid #e3e3e3;border-radius:10px;background:#fafafa;padding:5px 8px;cursor:pointer;font:inherit;color:#111;content-visibility:auto;contain-intrinsic-size:auto 66px}",
       "button.fx-row:hover,button.fx-row:focus-visible{border-color:#0b3d91;background:#f4f7fc}",
@@ -374,6 +375,19 @@
   var SET_SLUG = { base1: "set-de-base", base2: "jungle", base3: "fossile", base5: "team-rocket", neo1: "neo-genesis", neo2: "neo-discovery", neo3: "neo-revelation", neo4: "neo-destiny", ecard1: "expedition", ecard2: "aquapolis", ecard3: "skyridge", bw2: "pouvoirs-emergents" };
   var SET_PAGES = {"ecard2":"aquapolis.html","me04":"chaos-ascendant.html","sv07":"couronne-stellaire.html","sv04.5":"destinees-de-paldea.html","sv03.5":"ecarlate-violet-151.html","sv01":"ecarlate-violet.html","me03":"equilibre-parfait.html","sv08":"etincelles-deferlantes.html","sv02":"evolutions-paldea.html","sv08.5":"evolutions-prismatiques.html","ecard1":"expedition.html","sv06.5":"fable-nebuleuse.html","sv04":"faille-paradoxe.html","sv10.5w":"flamme-blanche.html","sv03":"flammes-obsidiennes.html","sv05":"forces-temporelles.html","base3":"fossile.html","sv10.5b":"foudre-noire.html","me02":"heros-fantasmagoriques.html","me02.5":"heros-transcendants.html","base2":"jungle.html","sv06":"mascarade-crepusculaire.html","neo4":"neo-destiny.html","neo2":"neo-discovery.html","neo1":"neo-genesis.html","neo3":"neo-revelation.html","bw2":"pouvoirs-emergents.html","me06":"regne-delta.html","sv10":"rivalites-destinees.html","base1":"set-de-base.html","ecard3":"skyridge.html","base5":"team-rocket.html","30th":"trentieme-anniversaire.html","sv09":"aventures-ensemble.html"};
   function pageDuSet(sid){var p=sid&&SET_PAGES[sid];return p||('index.html?set='+encodeURIComponent(sid||'')+'#accueil-extensions');}
+
+  function requeteNom(nom){return String(nom||"").replace(/\s+/g," ").trim();}
+  function lienArchive365(nom,numero,set){
+    var p="q="+encodeURIComponent(requeteNom(nom));
+    if(numero)p+="&numero="+encodeURIComponent(String(numero).trim());
+    if(set)p+="&set="+encodeURIComponent(String(set).trim());
+    return "archive-ventes.html?"+p;
+  }
+  function lienVentesPassees(nom,numero,set){
+    var parts=[requeteNom(nom),String(numero||"").trim(),String(set||"").trim()].filter(Boolean);
+    return "registre.html?q="+encodeURIComponent(parts.join(" "));
+  }
+
   var RAR_FR = {"ACE SPEC Rare":"HIGH-TECH rare","Amazing Rare":"Magnifique","Black White Rare":"Rare Noir Blanc","Classic Collection":"Collection Classique","Common":"Commune","Crown":"Couronne","Four Diamond":"Quatre Diamants","Full Art Trainer":"Dresseur Full Art","LEGEND":"LÉGENDE","Mega Hyper Rare":"Méga Hyper Rare","None":"Sans Rareté","One Diamond":"Un Diamant","One Shiny":"Un Chromatique","One Star":"Une Étoile","Radiant Rare":"Radieux Rare","Rare PRIME":"Rare Prime","Secret Rare":"Magnifique rare","Shiny Ultra Rare":"Chromatique ultra rare","Special illustration rare":"Illustration spéciale rare","Three Diamond":"Trois Diamants","Three Star":"Trois Étoiles","Two Diamond":"Deux Diamants","Two Shiny":"Deux Chromatiques","Two Star":"Deux Étoiles","Uncommon":"Peu Commune"};
 
   function coteSite(rec, slug, numero) {
@@ -593,7 +607,11 @@
         return '<li data-r="' + esc(c.rar) + '" data-f="' + c.mask + '"><button type="button" class="fx-row" data-i="' + c.i + '" aria-label="Voir la carte ' + esc(c.nom) + " " + esc(c.num) + '">' + im +
           "<span><b>" + esc(c.nom) + (c.nomEn ? ' <small>(nom anglais)</small>' : "") + "</b><small>n° " + esc(c.num) + "</small></span>" +
           "<span>" + (c.rar ? '<span class="fx-rar">' + esc(c.rar) + "</span>" : "") + badgesFin(c.mask) + (c.cote ? '<span class="fx-cote">' + euro(c.cote) + "</span>" : "") + "</span></button>" +
-          '<a class="fx-set-carte" href="' + esc(pageDuSet(c.sid)) + '">Set de la carte</a></li>';
+          '<div class="fx-carte-actions">' +
+          '<a class="fx-set-carte" href="' + esc(pageDuSet(c.sid)) + '">Set de la carte</a>' +
+          '<a class="fx-set-carte" href="' + esc(lienArchive365(c.nom, c.num, g.setNom)) + '">Ventes 365 jours</a>' +
+          '<a class="fx-set-carte" href="' + esc(lienVentesPassees(c.nom, c.num, g.setNom)) + '">Ventes passées</a>' +
+          "</div></li>";
       }).join("") + "</ul></details>";
     });
     h += "</div>";

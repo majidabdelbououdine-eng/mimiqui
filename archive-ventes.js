@@ -14,6 +14,20 @@
   function norm(s) {
     return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
   }
+  function numeroCorrespond(a, b) {
+    function n(s) { return norm(String(s || "")); }
+    var na = n(a), nb = n(b);
+    if (!na || !nb) return false;
+    if (na === nb) return true;
+    var pa = (na.split("/")[0] || "").replace(/^0+/, "") || "0";
+    var pb = (nb.split("/")[0] || "").replace(/^0+/, "") || "0";
+    var fa = na.split("/")[1] || "";
+    var fb = nb.split("/")[1] || "";
+    if (pa !== pb) return false;
+    if (fa && fb) return fa === fb;
+    return true;
+  }
+
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function iso(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
   function dateOk(d) { return /^\d{4}-\d{2}-\d{2}$/.test(d || ""); }
@@ -702,6 +716,17 @@
 
     function prepareFiltres(payload) {
       remplit($("av-set"), payload.sets || [], "Tous les sets", function (s) { return s; });
+      if (setUrl && $("av-set")) {
+        if ($("av-set").value !== setUrl) {
+          if (![].some.call($("av-set").options, function (o) { return o.value === setUrl; })) {
+            var o = document.createElement("option");
+            o.value = setUrl;
+            o.textContent = setUrl;
+            $("av-set").appendChild(o);
+          }
+          $("av-set").value = setUrl;
+        }
+      }
       remplit($("av-langue"), payload.langues || [], "Toutes", langueLabel);
       remplit($("av-mois"), payload.mois || [], "Tous les mois", moisLabel);
       sourcesTable(payload.sources || {}, payload.total || 0);
@@ -737,6 +762,16 @@
     var params = new URLSearchParams(location.search);
     if (params.get("q")) $("av-q").value = params.get("q");
     if (params.get("onglet")) ongletActif = params.get("onglet");
+    var setUrl = (params.get("set") || "").trim();
+    var numeroUrl = (params.get("numero") || params.get("num") || "").trim();
+    var qUrl = (params.get("q") || "").trim();
+    if (setUrl && $("av-set")) {
+      var opt = document.createElement("option");
+      opt.value = setUrl;
+      opt.textContent = setUrl;
+      $("av-set").appendChild(opt);
+      $("av-set").value = setUrl;
+    }
 
     function listeActive() { return derniere; }
 
@@ -900,7 +935,11 @@
         return;
       }
       derniere = (payload && payload.ventes) || [];
+      if (numeroUrl) {
+        derniere = derniere.filter(function (v) { return numeroCorrespond(v.numero, numeroUrl); });
+      }
       prepareFiltres(payload || { sets: [], langues: [], mois: [], sources: {}, total: 0 });
+      if (setUrl && $("av-set") && !$("av-set").value) $("av-set").value = setUrl;
       rendOnglets(payload);
       var compte = $("av-compte");
       var vide = $("av-vide");
@@ -944,6 +983,7 @@
       var langue = $("av-langue") && $("av-langue").value;
       var mois = $("av-mois") && $("av-mois").value;
       if (set) url += "&set=" + encodeURIComponent(set);
+      if (numeroUrl) url += "&numero=" + encodeURIComponent(numeroUrl);
       if (langue) url += "&langue=" + encodeURIComponent(langue);
       if (mois) url += "&mois=" + encodeURIComponent(mois);
       var og = onglet === undefined ? ongletActif : onglet;
@@ -1001,6 +1041,7 @@
           if (mon !== requete) return;
           if (!data || data.abonne === true) { charger(); return; }
           derniere = derniere.concat(data.ventes || []);
+          if (numeroUrl) derniere = derniere.filter(function (v) { return numeroCorrespond(v.numero, numeroUrl); });
           p.ventes = derniere;
           p.suivant = data.suivant;
           p.visible = derniere.length;
@@ -1018,7 +1059,10 @@
       minuterie = setTimeout(function () { ongletActif = ""; charger(); }, 160);
     }
     var minuterie = null;
-    $("av-q").addEventListener("input", afficheBientot);
+    $("av-q").addEventListener("input", function () {
+      if ($("av-q").value.trim() !== qUrl) { numeroUrl = ""; }
+      afficheBientot();
+    });
     $("av-q").addEventListener("change", function () { ongletActif = ""; charger(); });
     ["input", "change"].forEach(function (ev) {
       $("av-set").addEventListener(ev, function () { charger(); });
@@ -1033,6 +1077,9 @@
       $("av-set").value = "";
       $("av-langue").value = "";
       $("av-mois").value = "";
+      setUrl = "";
+      numeroUrl = "";
+      qUrl = "";
       ongletActif = "";
       charger();
     });

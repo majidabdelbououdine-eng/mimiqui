@@ -260,3 +260,31 @@ test("abonnement résilié retire l'accès", async () => {
   const moi = await req("http://127.0.0.1:8787/api/moi", { headers: { cookie } }, env);
   assert.equal((await moi.json()).abonne, false);
 });
+
+test("filtre numero et set isolent la carte, sans exposer les prix aux non-abonnés", () => {
+  const ventes = [
+    vente({ id: "100000000001", prix: 500, date: "2026-11-01", carte: "Dracaufeu", numero: "4/102", set: "Set de Base" }),
+    vente({ id: "100000000002", prix: 40, date: "2026-11-02", carte: "Dracaufeu ex", numero: "199/165", set: "151" }),
+    vente({ id: "100000000003", prix: 80, date: "2026-11-03", carte: "Dracaufeu", numero: "14/102", set: "Set de Base" }),
+  ];
+  const p = buildPayload({
+    pack: { slug: "dracaufeu", nom: "Dracaufeu", ventes },
+    filtre: { set: "Set de Base", numero: "4/102" },
+    abonne: false,
+    q: "Dracaufeu",
+  });
+  assert.equal(p.total, 1);
+  assert.equal(p.ventes.length, 1);
+  assert.equal(p.ventes[0].numero, "4/102");
+  assert.equal(p.ventes[0].set, "Set de Base");
+  assert.equal(p.prix_reserves, true);
+  assert.equal("prix" in p.ventes[0], false);
+  const p2 = buildPayload({
+    pack: { slug: "dracaufeu", nom: "Dracaufeu", ventes },
+    filtre: { numero: "4" },
+    abonne: false,
+    q: "Dracaufeu",
+  });
+  assert.equal(p2.total, 1);
+  assert.equal(p2.ventes[0].numero, "4/102");
+});
