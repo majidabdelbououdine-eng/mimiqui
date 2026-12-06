@@ -896,3 +896,29 @@ html body .mq-compte button[type=submit]{
 html body .mq-compte .mq-note{
   color:var(--mq-muted)!important;
 }
+
+/* Libellés du menu principal : texte et flèche blancs sur le fond sombre,
+   au survol ou lorsque le sous-menu est ouvert. */
+html body nav ul.menu-principal>li:hover>a,
+html body nav ul.menu-principal>li:focus-within>a,
+html body nav ul.menu-principal>li.ouvert>a,
+html body header nav ul.menu-principal>li:hover>a,
+html body header nav ul.menu-principal>li:focus-within>a,
+html body header nav ul.menu-principal>li.ouvert>a,
+html body header.wrap:first-of-type nav>ul>li:hover>a,
+html body header.wrap:first-of-type nav>ul>li:focus-within>a,
+html body header.wrap:first-of-type nav>ul>li.ouvert>a,
+html body header.site nav>ul>li:hover>a,
+html body header.site nav>ul>li:focus-within>a,
+html body header.site nav>ul>li.ouvert>a{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  text-shadow:none!important;
+  background:#0b1220!important;
+}
+html body nav ul.menu-principal>li:hover>.ouvre-sous,
+html body nav ul.menu-principal>li:focus-within>.ouvre-sous,
+html body nav ul.menu-principal>li.ouvert>.ouvre-sous{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
