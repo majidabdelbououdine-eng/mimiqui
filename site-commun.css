@@ -1322,3 +1322,114 @@ html body a.logo span{
   color:#0b3d91!important;
   -webkit-text-fill-color:#0b3d91!important;
 }
+
+
+/* Lecteur Wild Card : bouton replié dans le coin (2026-12-06) */
+html body #mini-teaser .mt-ouvrir{display:none!important}
+html body #mini-teaser.mt-replie,
+html body #mini-teaser.mt-replie:hover,
+html body #mini-teaser.mt-replie:not(.mt-grand),
+html body #mini-teaser.mt-replie:not(.mt-grand):hover,
+html body div#mini-teaser.mt-replie:not(.mt-grand){
+  display:block!important;
+  position:fixed!important;
+  width:auto!important;
+  max-width:min(220px,calc(100vw - 24px))!important;
+  height:auto!important;
+  right:12px!important;
+  bottom:max(12px,env(safe-area-inset-bottom,0px))!important;
+  left:auto!important;
+  top:auto!important;
+  transform:none!important;
+  padding:0!important;
+  margin:0!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  opacity:1!important;
+  animation:none!important;
+  overflow:visible!important;
+  z-index:9000!important;
+}
+html body #mini-teaser.mt-replie::before,
+html body #mini-teaser.mt-replie::after,
+html body #mini-teaser.mt-replie .mt-barre,
+html body #mini-teaser.mt-replie .mt-video,
+html body #mini-teaser.mt-replie .mt-fermer,
+html body #mini-teaser.mt-replie .mt-grand-btn,
+html body #mini-teaser.mt-replie .mt-taille,
+html body #mini-teaser.mt-replie .mt-play,
+html body #mini-teaser.mt-replie .mt-poster,
+html body #mini-teaser.mt-replie video{
+  display:none!important;
+}
+html body #mini-teaser.mt-replie .mt-ouvrir{
+  display:inline-flex!important;
+  align-items:center;
+  gap:.4rem;
+  width:auto!important;
+  max-width:100%;
+  margin:0;
+  padding:.45rem .9rem .45rem .7rem;
+  border:0!important;
+  border-radius:999px!important;
+  background:#0b3d91!important;
+  color:#fff!important;
+  font:800 .82rem/1.2 system-ui,-apple-system,Segoe UI,sans-serif;
+  letter-spacing:.01em;
+  cursor:pointer;
+  box-shadow:0 4px 14px rgba(11,61,145,.4)!important;
+  text-shadow:none!important;
+  white-space:nowrap;
+}
+html body #mini-teaser.mt-replie .mt-ouvrir:hover,
+html body #mini-teaser.mt-replie .mt-ouvrir:focus-visible{
+  background:#082e6e!important;
+  color:#fff!important;
+  outline:2px solid #fff;
+  outline-offset:2px;
+}
+html body #mini-teaser.mt-replie .mt-ouvrir-ico{
+  display:inline-block;
+  width:0;
+  height:0;
+  border-style:solid;
+  border-width:6px 0 6px 10px;
+  border-color:transparent transparent transparent #fff;
+  margin-right:.1rem;
+}
+html body #mini-teaser:not(.mt-replie):not(.mt-grand) .mt-fermer{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  margin-left:.25rem;
+  padding:.2rem .6rem!important;
+  border:0!important;
+  border-radius:999px!important;
+  background:#0b3d91!important;
+  color:#fff!important;
+  font:800 .72rem/1.2 system-ui,-apple-system,Segoe UI,sans-serif!important;
+  text-shadow:none!important;
+  box-shadow:none!important;
+  cursor:pointer;
+}
+html body #mini-teaser:not(.mt-replie):not(.mt-grand) .mt-fermer:hover,
+html body #mini-teaser:not(.mt-replie):not(.mt-grand) .mt-fermer:focus-visible{
+  background:#082e6e!important;
+  color:#fff!important;
+}
+@media (max-width:600px){
+  html body #mini-teaser.mt-replie,
+  html body #mini-teaser.mt-replie:hover,
+  html body #mini-teaser.mt-replie:not(.mt-grand){
+    width:auto!important;
+    max-width:min(200px,calc(100vw - 24px))!important;
+    right:10px!important;
+    bottom:max(10px,env(safe-area-inset-bottom,0px))!important;
+  }
+  html body #mini-teaser.mt-replie .mt-ouvrir{
+    padding:.4rem .75rem .4rem .6rem;
+    font-size:.78rem!important;
+  }
+}

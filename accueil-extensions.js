@@ -6,6 +6,7 @@
   var CACHE_CARTES = "mq-ext-cards:v1:fr:";
   /* Correspondance exacte nom TCGdex ↔ page déjà présente sur le site (pas d’invention). */
   var PAGES = {"ecard2":"aquapolis.html","me04":"chaos-ascendant.html","sv07":"couronne-stellaire.html","sv04.5":"destinees-de-paldea.html","sv03.5":"ecarlate-violet-151.html","sv01":"ecarlate-violet.html","me03":"equilibre-parfait.html","sv08":"etincelles-deferlantes.html","sv02":"evolutions-paldea.html","sv08.5":"evolutions-prismatiques.html","ecard1":"expedition.html","sv06.5":"fable-nebuleuse.html","sv04":"faille-paradoxe.html","sv10.5w":"flamme-blanche.html","sv03":"flammes-obsidiennes.html","sv05":"forces-temporelles.html","base3":"fossile.html","sv10.5b":"foudre-noire.html","me02":"heros-fantasmagoriques.html","me02.5":"heros-transcendants.html","base2":"jungle.html","sv06":"mascarade-crepusculaire.html","neo4":"neo-destiny.html","neo2":"neo-discovery.html","neo1":"neo-genesis.html","neo3":"neo-revelation.html","bw2":"pouvoirs-emergents.html","me06":"regne-delta.html","sv10":"rivalites-destinees.html","base1":"set-de-base.html","ecard3":"skyridge.html","base5":"team-rocket.html","30th":"trentieme-anniversaire.html","sv09":"aventures-ensemble.html"};
+  function pageDuSet(id){var p=id&&PAGES[id];return p||('index.html?set='+encodeURIComponent(id||'')+'#accueil-extensions');}
   var root = document.getElementById("accueil-extensions");
   var box = document.getElementById("accueil-extensions-box");
   var liste = document.getElementById("accueil-extensions-liste");
@@ -251,7 +252,7 @@
       var liste = g.sets.filter(function (s) { return parSet[s.id]; });
       if (!liste.length) return;
       liste = liste.slice().sort(function (a, b) {
-        return parSet[b.id].length - parSet[a.id].length || (a.date || "").localeCompare(b.date || "");
+        return (a.date || "9999").localeCompare(b.date || "9999");
       });
       liste.forEach(function (s) { used[s.id] = true; });
       var nCartes = liste.reduce(function (n, s) { return n + parSet[s.id].length; }, 0);
@@ -261,7 +262,9 @@
       }, true, function (s) { return renduSet(s, { n: parSet[s.id].length, label: label }); });
     });
     var orphelins = ids.filter(function (id) { return !used[id]; }).sort(function (a, b) {
-      return parSet[b].length - parSet[a].length || a.localeCompare(b);
+      var da = (etat.parId[a] && etat.parId[a].date) || "9999";
+      var db = (etat.parId[b] && etat.parId[b].date) || "9999";
+      return da.localeCompare(db) || a.localeCompare(b);
     }).map(function (id) {
       return etat.parId[id] || {
         id: id,
@@ -440,11 +443,12 @@
           setId: id
         });
         var hit = !!matchIds[c.id];
-        return '<button type="button" class="mq-ext-carte' + (hit ? " mq-ext-carte-match" : "") + '" data-json="' + escapeAttr(payload) + '">' +
+        return '<div class="mq-ext-carte-bloc"><button type="button" class="mq-ext-carte' + (hit ? " mq-ext-carte-match" : "") + '" data-json="' + escapeAttr(payload) + '">' +
           (img ? '<img src="' + escapeAttr(img) + '" alt="" loading="lazy" width="96" height="134">' : "") +
           (hit ? '<span class="mq-ext-carte-match-tag">Correspondance</span>' : "") +
           "<b>" + escapeHtml(c.name || "") + "</b>" +
-          "<small>n° " + escapeHtml(String(c.localId || "")) + "</small></button>";
+          "<small>n° " + escapeHtml(String(c.localId || "")) + "</small></button>" +
+          '<a class="mq-ext-set-carte" href="' + escapeAttr(pageDuSet(id)) + '">Set de la carte</a></div>';
       }).join("");
     }).catch(function () {
       if (matches.length) {
@@ -454,11 +458,12 @@
           var payload = JSON.stringify({
             id: c.id, name: c.name, localId: c.localId, image: c.image || "", set: nom, setId: id
           });
-          return '<button type="button" class="mq-ext-carte mq-ext-carte-match" data-json="' + escapeAttr(payload) + '">' +
+          return '<div class="mq-ext-carte-bloc"><button type="button" class="mq-ext-carte mq-ext-carte-match" data-json="' + escapeAttr(payload) + '">' +
             (img ? '<img src="' + escapeAttr(img) + '" alt="" loading="lazy" width="96" height="134">' : "") +
             '<span class="mq-ext-carte-match-tag">Correspondance</span>' +
             "<b>" + escapeHtml(c.name || "") + "</b>" +
-            "<small>n° " + escapeHtml(String(c.localId || "")) + "</small></button>";
+            "<small>n° " + escapeHtml(String(c.localId || "")) + "</small></button>" +
+            '<a class="mq-ext-set-carte" href="' + escapeAttr(pageDuSet(id)) + '">Set de la carte</a></div>';
         }).join("");
         return;
       }
@@ -543,5 +548,19 @@
     if (!btn) return;
     ouvrirSet(btn.getAttribute("data-set"));
   });
+  function setDepuisUrl() {
+    var id = "";
+    try { id = (new URLSearchParams(location.search).get("set") || "").trim(); } catch (e) { return; }
+    if (!id) return;
+    box.open = true;
+    charger();
+    var n = 0;
+    (function wait() {
+      if (etat.charge) { ouvrirSet(id); return; }
+      if (++n > 80) return;
+      setTimeout(wait, 100);
+    })();
+  }
   if (box.open) charger();
+  setDepuisUrl();
 })();
