@@ -528,7 +528,8 @@
       ".tcg-box{background:#fff;border-radius:16px;border:1px solid #e3e3e3;max-height:92vh;overflow:auto;padding:20px 22px 28px;font:16px/1.5 'Source Sans 3',Helvetica,Arial,sans-serif}",
       ".tcg-box h2{font-family:'Bodoni Moda',Georgia,serif;font-size:1.8rem;margin:0 0 .2rem}",
       ".tcg-fermer{float:right;border:0;background:#111;color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font-weight:700}",
-      ".tcg-meta{margin:.4rem 0 1rem;color:#333}",
+      ".tcg-meta{margin:.4rem 0 .55rem;color:#333}",
+      "#tcg-toutes-slot{margin:0 0 14px}",
       ".tcg-formule{background:#f6f5f2;border-radius:12px;padding:12px 14px;margin:10px 0 16px;font-size:.9rem}",
       ".tcg-onglets{display:flex;gap:8px;margin:12px 0}",
       ".tcg-onglets button{border:1px solid #111;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}",
@@ -799,6 +800,7 @@
     var html = '<div class="tcg-box"><button type="button" class="tcg-fermer" id="tcg-fermer">Fermer</button>';
     html += "<h2>" + esc(rec.nom_fr) + (rec.nom_en ? " <small style='font-size:1rem;color:#5a5a5a'>· " + esc(rec.nom_en) + "</small>" : "") + "</h2>";
     html += '<p class="tcg-meta">n° ' + String(n).padStart(4, "0") + " · <a href='pokemon.html?n=" + n + "'>Fiche complète des cartes</a></p>";
+    html += '<div id="tcg-toutes-slot"><div class="fx-sec" id="fx-toutes-sec"><h3>Toutes ses cartes</h3><p class="fx-etat">Chargement de la liste des cartes…</p></div></div>';
     html += "<p><b>" + esc(lignePremiere(pr)) + "</b>";
     if (pr && pr.source) html += "<br>Source de la date : " + esc(pr.source);
     if (pr && pr.carte_id) html += " · id " + esc(pr.carte_id);

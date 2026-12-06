@@ -36,6 +36,8 @@
     s.id = "fx-css";
     s.textContent = [
       "#tcg-extras{margin:10px 0 14px;display:grid;gap:14px}",
+      "#tcg-toutes-slot{margin:0 0 14px}",
+      "#tcg-toutes-slot .fx-sec h3{font:700 1.15rem 'Source Sans 3',Helvetica,Arial,sans-serif;margin:0 0 8px;color:#0b3d91}",
       ".fx-hero{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:18px;align-items:start;background:#f4f7fc;border:1px solid #c9d7ee;border-radius:14px;padding:14px}",
       ".fx-hero h3,.fx-sec h3,.tcg-h3{font:700 1.15rem 'Source Sans 3',Helvetica,Arial,sans-serif;margin:0 0 6px;color:#0b3d91}",
       ".fx-img{display:block;width:100%;max-width:240px;aspect-ratio:63/88;object-fit:contain;background:#e9edf4;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.2)}",
@@ -652,9 +654,14 @@
   w.mimiquiFicheExtras = function (box, rec, n) {
     if (!box || !rec) return;
     css();
-    box.innerHTML = htmlHero(rec, n) + htmlFilmEtCollection(n) + htmlCinema(n) + htmlEvolutions(n) + htmlHolos(rec, n) + htmlToutes();
+    var slot = d.getElementById("tcg-toutes-slot");
+    if (slot) {
+      slot.innerHTML = htmlToutes();
+      remplirToutes(slot, n, rec);
+    }
+    box.innerHTML = htmlHero(rec, n) + htmlFilmEtCollection(n) + htmlCinema(n) + htmlEvolutions(n) + htmlHolos(rec, n) + (slot ? "" : htmlToutes());
     remplirImage(rec, n, box);
-    remplirToutes(box, n, rec);
+    if (!slot) remplirToutes(box, n, rec);
     var cb = box.querySelector("#fx-jai");
     if (cb && w.mimiquiCollection) cb.addEventListener("change", function () { w.mimiquiCollection.definir(n, cb.checked); });
     box.addEventListener("click", function (e) {
