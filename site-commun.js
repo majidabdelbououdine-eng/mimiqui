@@ -49,7 +49,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
   var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
   if(page==='accueil.html')page='index.html';
 
-  var SITE_CACHE="20261204b";
+  var SITE_CACHE="20261206o";
   var EBAY_ENCOURS="https://www.ebay.fr/sch/i.html?_nkw=carte%20Pok%C3%A9mon&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=encours-menu&toolid=10001&mkevt=1";
   var SERIES_MEGA=[
     {t:"Poings Fluides",s:[["Page du set (à venir, 6 fév. 2027)","poings-fluides.html"]]},
@@ -337,8 +337,23 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
   }
   var SERIES_PAGES={"set-de-base":"set-de-base.html","jungle":"jungle.html","fossile":"fossile.html","team-rocket":"team-rocket.html","neo-genesis":"neo-genesis.html","neo-discovery":"neo-discovery.html","neo-revelation":"neo-revelation.html","neo-destiny":"neo-destiny.html","expedition":"expedition.html","aquapolis":"aquapolis.html","skyridge":"skyridge.html","pouvoirs-emergents":"pouvoirs-emergents.html"};
   var SERIES_LABELS=[["set-de-base","Set de Base"],["jungle","Jungle"],["fossile","Fossile"],["team-rocket","Team Rocket"],["neo-genesis","Neo Genesis"],["neo-discovery","Neo Discovery"],["neo-revelation","Neo Revelation"],["neo-destiny","Neo Destiny"],["expedition","Expedition"],["aquapolis","Aquapolis"],["skyridge","Skyridge"],["pouvoirs-emergents","Pouvoirs Émergents"]];
-  window.SERIES_PAGES=SERIES_PAGES;
-  window.SERIES_LABELS=SERIES_LABELS;
+  if(window.SERIES_PAGES && Object.keys(window.SERIES_PAGES).length>Object.keys(SERIES_PAGES).length){
+    SERIES_PAGES=window.SERIES_PAGES;
+  } else {
+    window.SERIES_PAGES=SERIES_PAGES;
+  }
+  if(window.SERIES_LABELS && window.SERIES_LABELS.length>SERIES_LABELS.length){
+    SERIES_LABELS=window.SERIES_LABELS;
+  } else {
+    window.SERIES_LABELS=SERIES_LABELS;
+  }
+  function appliquerListeSets(){
+    if(window.SERIES_PAGES) SERIES_PAGES=window.SERIES_PAGES;
+    if(window.SERIES_LABELS) SERIES_LABELS=window.SERIES_LABELS;
+    window.SERIES_PAGES=SERIES_PAGES;
+    window.SERIES_LABELS=SERIES_LABELS;
+    if(typeof window.mimiquiRemplirSelects==="function") window.mimiquiRemplirSelects();
+  }
   function chargerScriptRech(src, cb){
     var s=document.createElement("script");
     s.src=src;
@@ -347,14 +362,15 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     document.head.appendChild(s);
   }
   function chargerIndexRecherche(cb){
-    if(window.RECHERCHE_CARTES && window.RECHERCHE_SERIES){ cb(window.RECHERCHE_CARTES); return; }
+    if(window.RECHERCHE_CARTES && window.RECHERCHE_SERIES && window.RECHERCHE_COMPLEMENTS){ cb(window.RECHERCHE_CARTES); return; }
     if(window.__rechChargement){ window.__rechChargement.push(cb); return; }
     window.__rechChargement=[cb];
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261204b");
-    var left=2;
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206o");
+    var left=3;
     function one(){
       if(--left>0) return;
       var fns=window.__rechChargement||[]; window.__rechChargement=null;
+      try{ appliquerListeSets(); }catch(e0){}
       try{ if(window.mimiquiPreparerRecherche) window.mimiquiPreparerRecherche(); }catch(e){}
       fns.forEach(function(fn){ try{fn(window.RECHERCHE_CARTES||{sets:[]});}catch(e2){} });
     }
@@ -362,6 +378,8 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     else chargerScriptRech("recherche-cartes-data.js?v="+v, one);
     if(window.RECHERCHE_SERIES) one();
     else chargerScriptRech("recherche-cartes-series.js?v="+v, one);
+    if(window.RECHERCHE_COMPLEMENTS) one();
+    else chargerScriptRech("data-sets-recherche.js?v="+v, one);
   }
 
 function normRech(s){
@@ -418,21 +436,33 @@ function normRech(s){
   function rechPreparer(){
     var data=window.RECHERCHE_CARTES||{sets:[]};
     var series=(window.RECHERCHE_SERIES&&window.RECHERCHE_SERIES.sets)||[];
+    var extra=(window.RECHERCHE_COMPLEMENTS&&window.RECHERCHE_COMPLEMENTS.sets)||[];
     var src=window.RECH_CARTES||[];
-    var key=((data.sets||[]).length)+":"+series.length+":"+src.length;
+    var key=((data.sets||[]).length)+":"+series.length+":"+extra.length+":"+src.length;
+    function dateDuSet(st){
+      if(st && st.d) return st.d;
+      var dates=window.SERIES_DATES||{};
+      if(st && st.slug && dates[st.slug]) return dates[st.slug];
+      if(st && st.id && dates["id:"+st.id]) return dates["id:"+st.id];
+      var nm=normRech((st && st.s) || "");
+      if(dates["name:"+nm]) return dates["name:"+nm];
+      var b=String((st && st.p) || "").split("?")[0].split("/").pop().replace(/-en\.html$|-ja\.html$|-ventes\.html$|-cartes\.html$|\.html$/i,"");
+      if(b && dates[b]) return dates[b];
+      return "";
+    }
     if(window.__rechPrep && window.__rechPrep.key===key) return window.__rechPrep;
     var items=[], setList=[], st, c, k, n, nom, al, rare, nameParts, setParts, code, i;
-    (data.sets||[]).concat(series).forEach(function(st){
+    (data.sets||[]).concat(series, extra).forEach(function(st){
       code=st.g||rechCodePage(st.p);
       setParts=[st.s,code,st.slug].concat(st.al||[]);
       var setBlob=normRech(setParts.join(" ")), setMots=rechMots(setParts.join(" "));
-      setList.push({type:"set",nom:st.s,n:"",set:st.s,page:st.p,lang:st.l||"",k:"",href:st.p,slug:st.slug||"",setBlob:setBlob,setMots:setMots});
+      setList.push({type:"set",nom:st.s,n:"",set:st.s,page:st.p,lang:st.l||"",k:"",href:st.p,slug:st.slug||"",id:st.id||"",date:dateDuSet(st),setBlob:setBlob,setMots:setMots});
       (st.c||[]).forEach(function(c){
         k=c[0]; n=c[1]; nom=c[2]; al=c[3]||[]; rare=c[4]||"";
         if(!Array.isArray(al)) al=al?[al]:[];
         nameParts=[nom,n,k,rare].concat(al);
-        items.push({type:"carte",nom:nom,n:n||"",set:st.s,page:st.p,lang:st.l||"",k:k,r:rare,slug:st.slug||"",
-          href:st.p+"?k="+encodeURIComponent(k)+"#carte-"+String(k).replace(/[^A-Za-z0-9_-]+/g,"-"),
+        items.push({type:"carte",nom:nom,n:n||"",set:st.s,page:st.p,lang:st.l||"",k:k,r:rare,slug:st.slug||"",id:st.id||"",date:dateDuSet(st),
+          href:st.p+(st.p.indexOf("?")>=0?"&":"?")+"k="+encodeURIComponent(k)+"#carte-"+String(k).replace(/[^A-Za-z0-9_-]+/g,"-"),
           nameBlob:normRech(nameParts.join(" ")), nameMots:rechMots(nameParts.join(" ")),
           setBlob:setBlob, setMots:setMots, fr:st.l==="FR"});
       });
@@ -441,7 +471,7 @@ function normRech(s){
       c=src[i]; al=c.al||[];
       nameParts=[c.nom,c.num,c.id,c.pkmn].concat(al);
       setParts=[c.serie,c.r,c.l];
-      items.push({type:"carte",nom:c.nom||c.pkmn||"Carte",n:c.num||"",set:c.serie||"",page:"",lang:String(c.l||"").toUpperCase(),k:c.id,
+      items.push({type:"carte",nom:c.nom||c.pkmn||"Carte",n:c.num||"",set:c.serie||"",page:"",lang:String(c.l||"").toUpperCase(),k:c.id,date:dateDuSet({s:c.serie||""}),
         href:"carte-pikachu.html?pkmn="+encodeURIComponent(c.pkmn||"pikachu")+"&lang="+encodeURIComponent(c.l||"fr")+"&id="+encodeURIComponent(c.id),
         nameBlob:normRech(nameParts.join(" ")), nameMots:rechMots(nameParts.join(" ")),
         setBlob:normRech(setParts.join(" ")), setMots:rechMots(setParts.join(" ")), fr:String(c.l||"").toLowerCase()==="fr", pkmn:c.pkmn});
@@ -455,8 +485,20 @@ function normRech(s){
     var page=(it.page||"").toLowerCase();
     var slug=(it.slug||"").toLowerCase();
     var setn=normRech(it.set||"");
-    if(SERIES_PAGES[f]) return page===SERIES_PAGES[f] || slug===f;
-    return page===f || page===f+".html" || slug===f || setn===f;
+    var sid=normRech(it.id||"");
+    var labs=window.SERIES_LABELS||SERIES_LABELS||[];
+    var lab=null, i;
+    for(i=0;i<labs.length;i++){
+      if(normRech(labs[i][0])===f || normRech(labs[i][4]||"")===f || normRech(labs[i][1])===f){ lab=labs[i]; break; }
+    }
+    var wantName=lab?normRech(lab[1]):f;
+    var wantId=lab?normRech(lab[4]||""):"";
+    var wantSlug=lab?normRech(lab[0]):f;
+    var wantPage=String((window.SERIES_PAGES||SERIES_PAGES||{})[filtre]||(window.SERIES_PAGES||SERIES_PAGES||{})[f]||"").toLowerCase();
+    if(slug===f || slug===wantSlug || setn===f || setn===wantName || (wantId && (sid===wantId || slug===wantId))) return true;
+    if(wantPage && (page===wantPage || page.split("?")[0]===wantPage.split("?")[0])) return true;
+    if(SERIES_PAGES[f]) return page===String(SERIES_PAGES[f]).toLowerCase() || slug===f;
+    return page===f || page===f+".html";
   }
   function mimiquiChercherCartes(q,max,filtreSet){
     max=max||16;
@@ -500,7 +542,7 @@ function normRech(s){
     for(i=0;i<prep.sets.length;i++){
       it=prep.sets[i];
       sn=scoreParts(it.setMots, it.setBlob, false);
-      if(sn>=70 && matchFiltreSet(it, filtreSet)) hits.push({type:it.type,nom:it.nom,n:"",set:it.set,page:it.page,lang:it.lang,k:"",href:it.href,score:sn+24});
+      if(sn>=70 && matchFiltreSet(it, filtreSet)) hits.push({type:it.type,nom:it.nom,n:"",set:it.set,page:it.page,lang:it.lang,k:"",href:it.href,score:sn+24,date:it.date,slug:it.slug,id:it.id});
     }
     for(i=0;i<prep.items.length;i++){
       it=prep.items[i];
@@ -515,23 +557,36 @@ function normRech(s){
       }
       if(it.fr) sc+=2;
       if(it.page) sc+=3;
-      if(matchFiltreSet(it, filtreSet)) hits.push({type:it.type,nom:it.nom,n:it.n,set:it.set,page:it.page,lang:it.lang,k:it.k,href:it.href,score:sc,pkmn:it.pkmn,r:it.r,slug:it.slug});
+      if(matchFiltreSet(it, filtreSet)) hits.push({type:it.type,nom:it.nom,n:it.n,set:it.set,page:it.page,lang:it.lang,k:it.k,href:it.href,score:sc,pkmn:it.pkmn,r:it.r,slug:it.slug,id:it.id,date:it.date});
     }
     if(!filtreSet && window.mimiquiPremiereCarte && typeof window.mimiquiPremiereCarte.hits==="function"){
       try{
         window.mimiquiPremiereCarte.hits(q).forEach(function(h){ hits.push(h); });
       }catch(e){}
     }
+    function dateHit(h){ return h.date || (window.SERIES_DATES&& (window.SERIES_DATES["name:"+normRech(h.set||"")]||window.SERIES_DATES[h.slug||""]||window.SERIES_DATES["id:"+(h.id||"")])) || "9999-99-99"; }
+    var parNom=toks.length===1 && !/^[0-9]/.test(toks[0]);
     hits.sort(function(a,b){
-      if(b.score!==a.score) return b.score-a.score;
       if((a.type==="set")!==(b.type==="set")) return a.type==="set"?-1:1;
+      if(parNom && a.type==="carte" && b.type==="carte"){
+        var da=dateHit(a), db=dateHit(b);
+        if(da!==db) return da.localeCompare(db);
+        if((a.lang==="FR")!==(b.lang==="FR")) return a.lang==="FR"?-1:1;
+        return String(a.n).localeCompare(String(b.n),"fr",{numeric:true});
+      }
+      if(b.score!==a.score) return b.score-a.score;
       if((a.lang==="FR")!==(b.lang==="FR")) return a.lang==="FR"?-1:1;
-      return String(a.n).localeCompare(String(b.n),"fr");
+      var da=dateHit(a), db=dateHit(b);
+      if(da!==db) return da.localeCompare(db);
+      return String(a.n).localeCompare(String(b.n),"fr",{numeric:true});
     });
     var out=[], seen={};
     for(i=0;i<hits.length;i++){
-      it=hits[i]; if(!it.href||seen[it.href]) continue;
-      seen[it.href]=1; out.push(it); if(out.length>=max) break;
+      it=hits[i];
+      if(!it.href) continue;
+      var key=it.type==="set" ? ("set|"+(it.page||it.href)) : (normRech((it.lang||"")+"|"+(it.set||"")+"|"+(it.nom||"")+"|"+(it.n||"")));
+      if(seen[key]) continue;
+      seen[key]=1; out.push(it); if(out.length>=max) break;
     }
     return out;
   }
@@ -1143,7 +1198,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     return "carte-pikachu.html?pkmn="+encodeURIComponent(c.pkmn||"pikachu")+"&lang="+encodeURIComponent(c.l||"fr")+"&id="+encodeURIComponent(c.id);
   }
   function filtrer(q){
-    if(typeof window.mimiquiChercherCartes==="function") return window.mimiquiChercherCartes(q,16, window.mimiquiSetRecherche||"");
+    if(typeof window.mimiquiChercherCartes==="function") return window.mimiquiChercherCartes(q,300, window.mimiquiSetRecherche||"");
     q=norm(q);
     if(!q||q.length<1) return [];
     var src=window.RECH_CARTES||[];
@@ -1163,12 +1218,13 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     window.__barreRechercheChargement=[cb];
     function fini(){
       window.__rechCartesPret=1;
+      try{ appliquerListeSets(); }catch(e0){}
       try{ if(window.mimiquiPreparerRecherche) window.mimiquiPreparerRecherche(); }catch(e){}
       var q=window.__barreRechercheChargement||[];
       window.__barreRechercheChargement=null;
       q.forEach(function(fn){ try{fn();}catch(e){} });
     }
-    var left=3;
+    var left=4;
     function one(){ if(--left<=0) fini(); }
     function load(src, next){
       var s=document.createElement("script");
@@ -1176,7 +1232,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       s.onload=next; s.onerror=next;
       document.head.appendChild(s);
     }
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261204b");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206o");
     if(window.RECHERCHE_CARTES){ one(); }
     else {
       load("recherche-cartes-data.js?v="+v, one);
@@ -1184,6 +1240,10 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
     if(window.RECHERCHE_SERIES){ one(); }
     else {
       load("recherche-cartes-series.js?v="+v, one);
+    }
+    if(window.RECHERCHE_COMPLEMENTS){ one(); }
+    else {
+      load("data-sets-recherche.js?v="+v, function(){ try{ appliquerListeSets(); }catch(e){} one(); });
     }
     if(window.RECH_CARTES && window.RECH_CARTES.length){ one(); }
     else {
@@ -1310,14 +1370,44 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
 
   function remplirSelectSets(sel, current){
     if(!sel) return;
+    var labels=window.SERIES_LABELS||SERIES_LABELS||[];
+    var groupes=window.SERIES_GROUPES||[];
     sel.innerHTML="";
     sel.appendChild(el("option",{value:""},"Tous les sets"));
-    (window.SERIES_LABELS||[]).forEach(function(it){
+    function addOpt(parent, it){
       var o=el("option",{value:it[0]},it[1]);
       if(current && current===it[0]) o.selected=true;
-      sel.appendChild(o);
+      parent.appendChild(o);
+    }
+    if(!groupes.length){
+      labels.forEach(function(it){ addOpt(sel, it); });
+      return;
+    }
+    var by={}, i, g, list, og, leftover;
+    labels.forEach(function(it){ var k=it[2]||"misc"; (by[k]=by[k]||[]).push(it); });
+    groupes.forEach(function(g){
+      list=by[g.id];
+      if(!list||!list.length) return;
+      og=document.createElement("optgroup");
+      og.label=g.name||g.id;
+      list.forEach(function(it){ addOpt(og, it); });
+      sel.appendChild(og);
+      delete by[g.id];
+    });
+    leftover=Object.keys(by);
+    leftover.forEach(function(k){
+      og=document.createElement("optgroup");
+      og.label=k;
+      by[k].forEach(function(it){ addOpt(og, it); });
+      sel.appendChild(og);
     });
   }
+  window.mimiquiRemplirSelects=function(){
+    var curAcc=document.getElementById("accueil-set");
+    var curBar=document.getElementById("barre-recherche-set");
+    if(curAcc) remplirSelectSets(curAcc, curAcc.value||window.mimiquiSetRecherche||"");
+    if(curBar) remplirSelectSets(curBar, curBar.value||window.mimiquiSetRecherche||"");
+  };
   function brancherRechercheAccueil(){
     var page=(location.pathname.split("/").pop()||"").toLowerCase();
     if(page!=="index.html" && page!=="" && page!=="accueil.html") return;
@@ -1353,7 +1443,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       if(!String(q).trim()){ fermer(); return; }
       chargerIndexRecherche(function(){
         if(input && input.value!==q) return;
-        var res=(typeof mimiquiChercherCartes==="function")?mimiquiChercherCartes(q,16, sel.value||""):[];
+        var res=(typeof mimiquiChercherCartes==="function")?mimiquiChercherCartes(q,300, sel.value||""):[];
         liste.innerHTML="";
         if(!res.length){
           liste.appendChild(el("div",{"class":"brs-vide"},"Aucune carte ne correspond dans ce set."));
@@ -1389,7 +1479,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
         location.href=pageDuSet();
         return;
       }
-      var res=String(q).trim() && typeof mimiquiChercherCartes==="function" ? mimiquiChercherCartes(q,16, sel.value||"") : [];
+      var res=String(q).trim() && typeof mimiquiChercherCartes==="function" ? mimiquiChercherCartes(q,300, sel.value||"") : [];
       if(res.length===1){
         e.preventDefault();
         location.href=res[0].href;
