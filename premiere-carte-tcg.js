@@ -381,12 +381,9 @@
     return s;
   }
   function ligneCote(rec) {
-    if (!rec || rec.cote == null) return "Cote : non disponible · non classé";
-    var d = rec.vente_poids && rec.vente_poids.vente && dateFR(rec.vente_poids.vente.date);
-    var s = "Cote : " + euro(rec.cote);
-    if (d) s += " · " + d;
-    if (rec.rang) s += " · Rang " + rec.rang + "/" + rec.total_classes + " · Indice " + rec.indice + "/10 · " + rec.avis.t;
-    return s;
+    /* Plus d’affichage de montant : le classement reste calculé en interne. */
+    if (!rec || rec.rang == null) return "Non classé";
+    return "Rang " + rec.rang + "/" + rec.total_classes + " · Indice " + rec.indice + "/10 · " + (rec.avis && rec.avis.t ? rec.avis.t : "");
   }
   function lignePremiere(pr) {
     if (!pr || !pr.date) return "1re carte TCG : non trouvé";
@@ -1240,8 +1237,8 @@
   function htmlSuggestion(h, featured) {
     var n = +h.n;
     var rec = recDeHit(h);
-    var cote = rec.cote != null ? "Cote : " + euro(rec.cote) : "";
-    var meta = ["n° " + String(n).padStart(4, "0"), cote].filter(Boolean).join(" · ");
+    var classmt = rec.rang != null ? ("Rang " + rec.rang + "/" + rec.total_classes + " · Indice " + rec.indice + "/10") : "non classé";
+    var meta = ["n° " + String(n).padStart(4, "0"), classmt].filter(Boolean).join(" · ");
     var vente = ligneVenteMax(rec);
     var kicker = featured ? '<span class="tcg-sugg-kicker">Plus grosse vente</span>' : "";
     return '<div class="tcg-sugg' + (featured ? " tcg-sugg-top" : "") + '" role="option" id="tcg-sugg-' + (featured ? "top-" : "") + n + '" data-n="' + n + '">' +
