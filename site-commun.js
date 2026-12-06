@@ -40,7 +40,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
 /* effets holographiques (holo.css / holo.js) */
 (function(){if(document.getElementById('holo-css'))return;var v='20261203i';var l=document.createElement('link');l.id='holo-css';l.rel='stylesheet';l.href='holo.css?v='+v;(document.head||document.documentElement).appendChild(l);var s=document.createElement('script');s.id='holo-js';s.src='holo.js?v='+v;s.defer=true;(document.head||document.documentElement).appendChild(s);})();
 /* maquette-pro : surcharge chargee apres holo.css */
-(function(){var v='20261203i';function go(){if(document.getElementById('maquette-pro-css'))return;var l=document.createElement('link');l.id='maquette-pro-css';l.rel='stylesheet';l.href='maquette-pro.css?v='+v;var h=document.getElementById('holo-css');if(h&&h.parentNode){if(h.nextSibling)h.parentNode.insertBefore(l,h.nextSibling);else h.parentNode.appendChild(l);}else{(document.head||document.documentElement).appendChild(l);}}go();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);setTimeout(go,50);})();
+(function(){var v='20261206p';function go(){if(document.getElementById('maquette-pro-css'))return;var l=document.createElement('link');l.id='maquette-pro-css';l.rel='stylesheet';l.href='maquette-pro.css?v='+v;var h=document.getElementById('holo-css');if(h&&h.parentNode){if(h.nextSibling)h.parentNode.insertBefore(l,h.nextSibling);else h.parentNode.appendChild(l);}else{(document.head||document.documentElement).appendChild(l);}}go();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);setTimeout(go,50);})();
 /* i18n FR / EN / JA */
 (function(){if(document.getElementById('i18n-js'))return;var v='20261203i';var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();var lang='fr';try{var q=new URLSearchParams(location.search);var l=q.get('uilang')||((page!=='carte-pikachu.html')?q.get('lang'):'')||localStorage.getItem('mimiqui-lang')||'fr';if(/^(fr|en|ja)$/.test(l))lang=l;}catch(e){}document.documentElement.setAttribute('lang',lang==='ja'?'ja':lang==='en'?'en':'fr');if(lang!=='fr'){var h=document.createElement('style');h.id='i18n-hide';h.textContent='html:not(.i18n-ready) body{opacity:0}';(document.head||document.documentElement).appendChild(h);setTimeout(function(){var x=document.getElementById('i18n-hide');if(x&&x.parentNode)x.parentNode.removeChild(x);document.documentElement.classList.add('i18n-ready');},400);}function add(src,id){var s=document.createElement('script');s.id=id;s.src=src;s.async=false;(document.head||document.documentElement).appendChild(s);}if(lang==='en')add('i18n-en.js?v='+v,'i18n-en');if(lang==='ja')add('i18n-ja.js?v='+v,'i18n-ja');add('i18n.js?v='+v,'i18n-js');})();
 
@@ -49,7 +49,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
   var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
   if(page==='accueil.html')page='index.html';
 
-  var SITE_CACHE="20261206o";
+  var SITE_CACHE="20261206p";
   var EBAY_ENCOURS="https://www.ebay.fr/sch/i.html?_nkw=carte%20Pok%C3%A9mon&mkcid=1&mkrid=709-53476-19255-0&siteid=71&campid=5339225196&customid=encours-menu&toolid=10001&mkevt=1";
   var SERIES_MEGA=[
     {t:"Poings Fluides",s:[["Page du set (à venir, 6 fév. 2027)","poings-fluides.html"]]},
@@ -365,7 +365,7 @@ var __acc=/(\/|\/index\.html?)$/i.test(location.pathname);
     if(window.RECHERCHE_CARTES && window.RECHERCHE_SERIES && window.RECHERCHE_COMPLEMENTS){ cb(window.RECHERCHE_CARTES); return; }
     if(window.__rechChargement){ window.__rechChargement.push(cb); return; }
     window.__rechChargement=[cb];
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206o");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206p");
     var left=3;
     function one(){
       if(--left>0) return;
@@ -1232,7 +1232,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
       s.onload=next; s.onerror=next;
       document.head.appendChild(s);
     }
-    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206o");
+    var v=(typeof SITE_CACHE==="string"?SITE_CACHE:"20261206p");
     if(window.RECHERCHE_CARTES){ one(); }
     else {
       load("recherche-cartes-data.js?v="+v, one);
